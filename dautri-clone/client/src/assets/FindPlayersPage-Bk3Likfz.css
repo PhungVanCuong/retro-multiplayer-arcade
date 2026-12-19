@@ -1,0 +1,165 @@
+.find-players {
+  align-content: start;
+  gap: 12px;
+  width: min(560px, 100%);
+}
+.find-players-field {
+  background: var(--pp-panel);
+  color: #fdf5ea;
+  width: 100%;
+  height: 46px;
+  font: inherit;
+  border: 1px solid #ffffff38;
+  border-radius: 6px;
+  padding: 0 14px;
+  font-size: 16px;
+}
+.find-players-field::placeholder {
+  color: var(--pp-muted);
+}
+.find-players-field:focus {
+  border-color: var(--pp-gold);
+  outline: none;
+}
+.find-players-list {
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+.find-players-row {
+  background: var(--pp-panel);
+  width: 100%;
+  min-height: 60px;
+  box-shadow: none;
+  color: #fdf5ea;
+  font: inherit;
+  text-align: left;
+  border: 0;
+  border-radius: 6px;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 8px 12px;
+  display: flex;
+}
+button.find-players-row {
+  cursor: pointer;
+}
+:is(button.find-players-row:hover, button.find-players-row:focus-visible) {
+  background: var(--pp-row);
+}
+.find-players-avatar {
+  background: #222838;
+  border-radius: 4px;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  font-weight: 700;
+  display: grid;
+  overflow: hidden;
+}
+.find-players-avatar img {
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  display: block;
+}
+.find-players-who {
+  min-width: 0;
+  display: grid;
+}
+.find-players-who > * {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.find-players-who small {
+  color: var(--pp-muted);
+  font-size: 0.85rem;
+}
+.find-players-gate {
+  background: var(--pp-panel);
+  text-align: center;
+  border-radius: 6px;
+  justify-items: center;
+  gap: 12px;
+  padding: 28px 16px;
+  display: grid;
+}
+.find-players-gate p {
+  margin: 0;
+}
+.find-players-note {
+  color: var(--pp-muted);
+  text-align: center;
+  margin: 8px 0;
+}
+.find-players-note--error {
+  color: #f2867a;
+}
+.find-players-more {
+  justify-self: center;
+}
+.find-players-suggested {
+  gap: 6px;
+  display: grid;
+}
+.find-players-suggested .profile-panel-title {
+  margin: 8px 0 2px;
+}
+.find-players-suggestion {
+  background: var(--pp-panel);
+  border-radius: 6px;
+  align-items: center;
+  gap: 8px;
+  padding-right: 12px;
+  display: flex;
+}
+.find-players-suggestion .find-players-row {
+  background: 0 0;
+  flex: 1;
+  min-width: 0;
+}
+.find-players-suggestion:has(.find-players-row:hover, .find-players-row:focus-visible) {
+  background: var(--pp-row);
+}
+.find-players-face {
+  flex: none;
+  display: grid;
+  position: relative;
+}
+.find-players-face[data-online]:after {
+  content: "";
+  border: 2px solid var(--pp-panel);
+  background: #46a758;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  position: absolute;
+  bottom: -3px;
+  right: -3px;
+}
+.find-players-add {
+  flex: none;
+}
+span.find-players-add {
+  cursor: default;
+}
+@media (max-width: 480px) {
+  .find-players-add {
+    justify-content: center;
+    width: 44px;
+    padding: 0;
+  }
+  .find-players-add-word {
+    clip-path: inset(50%);
+    white-space: nowrap;
+    width: 1px;
+    height: 1px;
+    position: absolute;
+    overflow: hidden;
+  }
+}

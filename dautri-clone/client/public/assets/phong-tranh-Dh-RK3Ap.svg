@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c28989"/><stop offset=".5" stop-color="#a8627c"/><stop offset="1" stop-color="#7c4861"/></linearGradient><pattern id="damask" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 12L12 0L24 12L12 24Z" fill="none" stroke="#f2b457" stroke-opacity="0.22"/><path d="M12 6L18 12L12 18L6 12Z" fill="none" stroke="#1d1224" stroke-opacity="0.154"/><circle cx="12" cy="12" r="1.2" fill="#f2b457" fill-opacity="0.35200000000000004"/></pattern><radialGradient id="vig" cx="172" cy="178" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1d1224" stop-opacity="0.24"/><stop offset="1" stop-color="#1d1224" stop-opacity="0"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a78b8"/><stop offset=".55" stop-color="#e8a0a0"/><stop offset="1" stop-color="#f8d098"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5058"/><stop offset="1" stop-color="#3a2238"/></linearGradient>
+<pattern id="herring" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 8L8 0L16 8L8 16Z" fill="none" stroke="#1d1224" stroke-opacity=".35" stroke-width="1.2"/></pattern>
+<clipPath id="pic"><rect x="58" y="32" width="76" height="70"/></clipPath>
+<clipPath id="floorClip"><rect y="150" width="192" height="42"/></clipPath></defs>
+<rect width="192" height="192" fill="url(#wall)"/>
+<rect width="192" height="150" fill="url(#damask)"/>
+<!-- Light: daylight from a skylight above, as parallel slanted bars on the wall -->
+<g fill="#fff0c8" fill-opacity=".12"><path d="M-14 0H4L26 150H8Z"/><path d="M12 0H22L38 150H28Z"/><path d="M150 0H168L190 150H172Z"/><path d="M176 0H186L202 150H192Z"/></g>
+<!-- floor and rail -->
+<rect y="150" width="192" height="42" fill="url(#floor)"/><rect y="150" width="192" height="42" fill="url(#herring)"/>
+<rect x="-2" y="146" width="196" height="6" fill="#e0a845" stroke="#1d1224" stroke-width="2"/>
+<g clip-path="url(#floorClip)"><path d="M40 152H154L206 192H98Z" fill="#1d1224" fill-opacity=".34"/></g>
+<!-- frame shadow and the stepped gilt frame -->
+<rect x="52" y="22" width="96" height="92" fill="#1d1224" fill-opacity=".3" transform="translate(8 6)"/>
+<path d="M44 14H148V114H44Z" fill="#d9a43a" stroke="#1d1224" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M50 20H142V108H50Z" fill="#a8741f" stroke="#1d1224" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M54 24H138V104H54Z" fill="#f2c866" stroke="#1d1224" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 14L54 24M148 14L138 24M44 114L54 104M148 114L138 104" stroke="#1d1224" stroke-width="1.8"/>
+<g fill="#f2b457" stroke="#1d1224" stroke-width="1.4"><path d="M44 14H56L44 26Z"/><path d="M148 14H136L148 26Z"/><path d="M44 114H56L44 102Z"/><path d="M148 114H136L148 102Z"/></g>
+<!-- the painting: pines under a dusk sky -->
+<rect x="58" y="32" width="76" height="70" fill="url(#sky)"/>
+<g clip-path="url(#pic)">
+  <circle cx="108" cy="66" r="14" fill="#fff0c0" fill-opacity=".8"/>
+  <path d="M58 76L74 58L84 68L102 50L120 70L134 60V102H58Z" fill="#8a72b0"/>
+  <path d="M58 86L80 70L98 82L118 68L134 80V102H58Z" fill="#5f4a8a"/>
+  <path d="M58 96C80 88 108 92 134 90V102H58Z" fill="#2e5a48"/>
+  <path d="M70 66L75.78 81.3H72.89L78.092 93.2H73.468L81.56 100H58.44L66.532 93.2H61.908L67.11 81.3H64.22Z" fill="#1f4a3a"/><path d="M84 76L88.08 86.8H86.04L89.712 95.2H86.448L92.16 100H75.84L81.552 95.2H78.288L81.96 86.8H79.92Z" fill="#2a5a46"/><path d="M122 70L127.1 83.5H124.55L129.14 94H125.06L132.2 100H111.8L118.94 94H114.86L119.45 83.5H116.9Z" fill="#1f4a3a"/>
+  <rect x="94" y="88" width="12" height="9" fill="#4a2a3a"/><path d="M92 88L100 81L108 88Z" fill="#3a2230"/><rect x="98" y="91" width="4" height="4" fill="#ffd270"/>
+  <path d="M58 32H134V44C110 40 84 44 58 40Z" fill="#fff" fill-opacity=".1"/>
+</g>
+<rect x="58" y="32" width="76" height="70" fill="none" stroke="#1d1224" stroke-width="2"/>
+<!-- easel with a sheeted canvas -->
+<path d="M160 150L168 70L176 150M168 70V150" fill="none" stroke="#1d1224" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M160 150L168 70L176 150M168 70V150" fill="none" stroke="#b9854a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152 64H184V120H152Z" fill="#f4ead2" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M152 64H184V120H152Z" fill="none"/><path d="M158 66C160 84 156 100 160 118M170 66C172 82 168 104 172 118M180 68C182 84 178 100 182 118" fill="none" stroke="#b8a888" stroke-opacity=".7" stroke-width="1.4"/>
+<path d="M174 64H184V120H178Z" fill="#1d1224" fill-opacity=".22"/>
+<rect x="150" y="122" width="36" height="5" fill="#b9854a" stroke="#1d1224" stroke-width="2"/>
+<!-- velvet bench -->
+<path d="M44 154H146" stroke="#1d1224" stroke-width="0"/>
+<path d="M40 134H148C152 134 154 138 154 142V150H34V142C34 138 36 134 40 134Z" fill="#2f7470" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M34 142H154V150H34Z" fill="#1d1224" fill-opacity=".28"/><path d="M40 134H148L146 139H42Z" fill="#6ac0b0" fill-opacity=".6"/>
+<g stroke="#1d1224" stroke-width="3.6" stroke-linecap="round"><path d="M44 150V160M144 150V160"/></g><g stroke="#f2b457" stroke-width="1.6" stroke-linecap="round"><path d="M44 150V160M144 150V160"/></g>
+<!-- plinth, urn and reeds -->
+<g fill="none" stroke-linecap="round"><path d="M17 82C15 66 13 54 11 42M18 82C18 64 19 50 21 38M19 82C21 68 25 58 28 50" stroke="#1d1224" stroke-width="3"/><path d="M17 82C15 66 13 54 11 42M18 82C18 64 19 50 21 38M19 82C21 68 25 58 28 50" stroke="#c9a46c" stroke-width="1.2"/></g>
+<g fill="#c9a46c" stroke="#1d1224" stroke-width="1.4"><ellipse cx="11" cy="42" rx="2.2" ry="5"/><ellipse cx="21" cy="38" rx="2.2" ry="5"/><ellipse cx="28" cy="50" rx="2.2" ry="5" transform="rotate(20 28 50)"/></g>
+<path d="M10 100H26L28 96C30 88 24 84 22 80V78H14V80C12 84 6 88 8 96Z" fill="#f1e4c4" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" /><path d="M10 90H25" stroke="#f2b457" stroke-width="1.8"/><path d="M12 82C10 86 8 90 9 95" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="1.4" stroke-linecap="round"/><path d="M22 80C24 84 29 88 27 96L26 100H21C24 92 24 86 22 80Z" fill="#1d1224" fill-opacity=".2"/>
+<path d="M7 100H29V146H7Z" fill="#ece0c8" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" /><path d="M7 100H12V146H7Z" fill="#fff" fill-opacity=".5"/><path d="M23 100H29V146H23Z" fill="#1d1224" fill-opacity=".22"/><path d="M14 104V142M18 104V142" stroke="#1d1224" stroke-opacity=".3" stroke-width="1.2"/>
+<path d="M4 140H32V150H4Z" fill="#e0a845" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect width="192" height="192" fill="url(#vig)"/>
+
+</svg>

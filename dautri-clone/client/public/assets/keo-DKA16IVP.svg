@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a2a597"/><stop offset=".5" stop-color="#7a8a8f"/><stop offset="1" stop-color="#5b5865"/></linearGradient><pattern id="lattice" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 12L12 0L24 12L12 24Z" fill="none" stroke="#f2b457" stroke-opacity="0.3"/><path d="M12 6L18 12L12 18L6 12Z" fill="none" stroke="#1d1224" stroke-opacity="0.21"/><circle cx="12" cy="12" r="1.2" fill="#f2b457" fill-opacity="0.48"/></pattern><radialGradient id="vig" cx="172" cy="178" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1d1224" stop-opacity="0.24"/><stop offset="1" stop-color="#1d1224" stop-opacity="0"/></radialGradient>
+<radialGradient id="pool" cx="100" cy="144" r="104" gradientUnits="userSpaceOnUse" gradientTransform="translate(100 144) scale(1 .4) translate(-100 -144)"><stop offset="0" stop-color="#ffe6a8" stop-opacity=".95"/><stop offset=".55" stop-color="#f2b457" stop-opacity=".5"/><stop offset="1" stop-color="#f2b457" stop-opacity="0"/></radialGradient>
+<clipPath id="deskClip"><rect y="116" width="192" height="52"/></clipPath>
+<clipPath id="stageClip"><rect width="192" height="168"/></clipPath></defs>
+<rect width="192" height="192" fill="url(#wall)"/><rect width="192" height="116" fill="url(#lattice)"/>
+<rect x="6" y="20" width="60" height="7" fill="#8a6a4a" stroke="#1d1224" stroke-width="2"/><path d="M8 22H64" stroke="#d9b080" stroke-opacity=".6" stroke-width="1.2"/>
+<g fill="#f2b457" stroke="#1d1224" stroke-width="1.4"><circle cx="16" cy="31" r="2.6"/><circle cx="36" cy="31" r="2.6"/><circle cx="55" cy="31" r="2.6"/></g>
+<rect x="13.5" y="33" width="5" height="15" rx="2" fill="#b9854a" stroke="#1d1224" stroke-width="1.8"/>
+<path d="M11 49H21C22 58 20 64 16 69C12 64 10 58 11 49Z" fill="#c4d2d8" stroke="#1d1224" stroke-width="2" stroke-linejoin="round"/><path d="M13.4 52C13.2 57 14 61 15.6 64" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M36 33V40" stroke="#1d1224" stroke-width="1.6"/><circle cx="36" cy="49" r="9" fill="#d8c090" stroke="#1d1224" stroke-width="2.2"/><path d="M28 46Q36 52 44 46M28.4 51Q36 57 43.6 51M31 42Q36 46 41 42" fill="none" stroke="#1d1224" stroke-opacity=".55" stroke-width="1.3"/>
+<path d="M49 36H61V47C63 48 64 51 62 54L60 60H50Z" fill="#4cb07a" stroke="#1d1224" stroke-width="2" stroke-linejoin="round"/><path d="M52 40V56" stroke="#a8e0bc" stroke-opacity=".7" stroke-width="1.4" stroke-linecap="round"/>
+<rect y="116" width="192" height="52" fill="#48394b"/>
+<g clip-path="url(#deskClip)" fill="none" stroke="#1d1224" stroke-opacity=".28" stroke-width="1.2"><path d="M0 126Q60 122 192 130M0 140Q80 136 192 144M0 154Q70 152 192 158M0 166Q90 166 192 170"/></g>
+<rect y="116" width="192" height="52" fill="url(#pool)"/>
+<g clip-path="url(#stageClip)"><g fill="#fff0c8" fill-opacity=".14"><path d="M-6 6L200 52V60L-6 14Z"/><path d="M-6 23L200 69V77L-6 31Z"/><path d="M-6 40L200 86V94L-6 48Z"/><path d="M-6 57L200 103V111L-6 65Z"/><path d="M-6 74L200 120V128L-6 82Z"/><path d="M-6 91L200 137V145L-6 99Z"/><path d="M-6 108L200 154V162L-6 116Z"/><path d="M-6 125L200 171V179L-6 133Z"/></g></g>
+<path d="M0 116H192" stroke="#1d1224" stroke-width="2.4"/>
+<rect y="168" width="192" height="6" fill="#e6c78e" stroke="#1d1224" stroke-width="2"/>
+<rect y="174" width="192" height="18" fill="#3a2040"/>
+<path d="M12 180H180V189H12Z" fill="none" stroke="#f2b457" stroke-opacity=".75" stroke-width="1.2"/>
+<path d="M92 182H100L104 186L96 192L88 186Z" fill="#f2b457" fill-opacity=".85" stroke="#1d1224" stroke-width="1"/>
+<path d="M24 160H128L186 168H70Z" fill="#1d1224" fill-opacity=".36"/>
+<!-- cut sprig -->
+<g stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"><path d="M138 150C150 142 160 138 176 140" fill="none" stroke-width="4"/><path d="M138 150C150 142 160 138 176 140" fill="none" stroke="#3a8a5c" stroke-width="2"/><path d="M148 145C144 134 152 130 158 134C158 140 154 144 148 145Z" fill="#4cb07a"/><path d="M160 141C158 130 168 126 172 132C170 138 166 141 160 141Z" fill="#3a8a5c"/><path d="M152 144C158 150 168 150 172 146C168 142 160 142 152 144Z" fill="#52c386"/></g>
+<g transform="translate(100 120) rotate(-36) scale(.86)">
+  <!-- blade: long, curved, with a bright edge -->
+  <path d="M-4 -5L66 -3C76 -2 0 0 0 0Z" fill="none"/>
+  <path d="M-2 -7H46C62 -6 76 -1 80 3L-2 6Z" fill="#c4d2d8" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M6 -4H60C68 -3 74 -1 77 2" fill="none" stroke="#fff" stroke-opacity="0.9" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M-2 1H70" stroke="#1d1224" stroke-opacity=".28" stroke-width="1.4"/>
+  <!-- tang and handle: crossing to the far side of the pivot -->
+  <path d="M0 -6L-22 9L-70 12C-80 12 -82 22 -70 23L-18 21L8 6Z" fill="#c24a50" stroke="#1d1224" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M-22 12L-68 14" stroke="#ffb0a8" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+  </g><g transform="translate(100 120) rotate(-14) scale(.86)">
+  <!-- blade: long, curved, with a bright edge -->
+  <path d="M-4 5L66 3C76 2 0 0 0 0Z" fill="none"/>
+  <path d="M-2 7H46C62 6 76 1 80 -3L-2 -6Z" fill="#8fa2ac" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M6 4H60C68 3 74 1 77 -2" fill="none" stroke="#fff" stroke-opacity="0.4" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M-2 -1H70" stroke="#1d1224" stroke-opacity=".28" stroke-width="1.4"/>
+  <!-- tang and handle: crossing to the far side of the pivot -->
+  <path d="M0 6L-22 -9L-70 -12C-80 -12 -82 -22 -70 -23L-18 -21L8 -6Z" fill="#8a2f3a" stroke="#1d1224" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M-22 -12L-68 -14" stroke="#ffb0a8" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round"/>
+  </g>
+<circle cx="100" cy="120" r="6.4" fill="#f2b457" stroke="#1d1224" stroke-width="2.6"/><circle cx="98" cy="118" r="1.8" fill="#fff6dc"/><path d="M96 121H104" stroke="#1d1224" stroke-width="1.4"/>
+<rect width="192" height="192" fill="url(#vig)"/>
+
+</svg>

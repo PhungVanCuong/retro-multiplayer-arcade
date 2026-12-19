@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bd8371"/><stop offset=".5" stop-color="#a05a5a"/><stop offset="1" stop-color="#6d3e49"/></linearGradient><pattern id="lattice" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 12L12 0L24 12L12 24Z" fill="none" stroke="#f2b457" stroke-opacity="0.3"/><path d="M12 6L18 12L12 18L6 12Z" fill="none" stroke="#1d1224" stroke-opacity="0.21"/><circle cx="12" cy="12" r="1.2" fill="#f2b457" fill-opacity="0.48"/></pattern><radialGradient id="vig" cx="172" cy="178" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1d1224" stop-opacity="0.24"/><stop offset="1" stop-color="#1d1224" stop-opacity="0"/></radialGradient>
+<radialGradient id="pool" cx="76" cy="146" r="104" gradientUnits="userSpaceOnUse" gradientTransform="translate(76 146) scale(1 .4) translate(-76 -146)"><stop offset="0" stop-color="#ffd6a0" stop-opacity=".95"/><stop offset=".55" stop-color="#e8783a" stop-opacity=".5"/><stop offset="1" stop-color="#e8783a" stop-opacity="0"/></radialGradient>
+<clipPath id="deskClip"><rect y="116" width="192" height="52"/></clipPath>
+<clipPath id="stageClip"><rect width="192" height="168"/></clipPath><radialGradient id="fire" cx="-10" cy="150" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff8a3a" stop-opacity=".55"/><stop offset=".6" stop-color="#ff8a3a" stop-opacity=".14"/><stop offset="1" stop-color="#ff8a3a" stop-opacity="0"/></radialGradient><clipPath id="env"><path d="M36 124H140V162H36Z"/></clipPath></defs>
+<rect width="192" height="192" fill="url(#wall)"/><rect width="192" height="116" fill="url(#lattice)"/>
+<rect x="98" y="14" width="80" height="62" fill="#6a3a2a" stroke="#1d1224" stroke-width="2.6"/>
+<g fill="#3a1e1e" stroke="#1d1224" stroke-width="1.6"><rect x="102" y="18" width="22" height="26"/><rect x="127" y="18" width="22" height="26"/><rect x="152" y="18" width="22" height="26"/><rect x="102" y="47" width="22" height="25"/><rect x="127" y="47" width="22" height="25"/><rect x="152" y="47" width="22" height="25"/></g>
+<g stroke="#1d1224" stroke-width="1.4" stroke-linejoin="round"><path d="M104 44V30L114 26L122 30V44Z" fill="#f6e6c3"/><path d="M129 44V34H147V44Z" fill="#e8dcc0"/><path d="M154 44V24L164 22L172 26V44Z" fill="#fbf2d8"/><path d="M104 72V58H122V72Z" fill="#e8dcc0"/><path d="M154 72V54L170 56V72Z" fill="#f6e6c3"/></g>
+<g fill="#b2303a" stroke="#1d1224" stroke-width="1"><circle cx="113" cy="36" r="2.4"/><circle cx="163" cy="34" r="2.4"/></g>
+<rect y="116" width="192" height="52" fill="#502e3f"/>
+<g clip-path="url(#deskClip)" fill="none" stroke="#1d1224" stroke-opacity=".28" stroke-width="1.2"><path d="M0 126Q60 122 192 130M0 140Q80 136 192 144M0 154Q70 152 192 158M0 166Q90 166 192 170"/></g>
+<rect y="116" width="192" height="52" fill="url(#pool)"/>
+<g clip-path="url(#stageClip)"><path d="M-20 168L-20 40L120 168Z" fill="url(#fire)"/></g>
+<path d="M0 116H192" stroke="#1d1224" stroke-width="2.4"/>
+<rect y="168" width="192" height="6" fill="#e6c78e" stroke="#1d1224" stroke-width="2"/>
+<rect y="174" width="192" height="18" fill="#3a2040"/>
+<path d="M12 180H180V189H12Z" fill="none" stroke="#f2b457" stroke-opacity=".75" stroke-width="1.2"/>
+<path d="M92 182H100L104 186L96 192L88 186Z" fill="#f2b457" fill-opacity=".85" stroke="#1d1224" stroke-width="1"/>
+<!-- the envelope, its flap slit open, the seal broken in two -->
+<path d="M40 162H144L170 168H66Z" fill="#1d1224" fill-opacity=".36"/>
+<path d="M36 124H140V162H36Z" fill="#f4e8cc" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<g clip-path="url(#env)"><path d="M36 162L88 136L140 162Z" fill="#e6d6b0" stroke="#1d1224" stroke-width="1.6"/><path d="M120 124H140V162H112Z" fill="#1d1224" fill-opacity=".14"/></g>
+<path d="M36 124L88 146L140 124" fill="none" stroke="#1d1224" stroke-width="1.8"/>
+<path d="M36 124L40 118L136 118L140 124" fill="#fbf2d8" stroke="#1d1224" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M44 121H132" stroke="#1d1224" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M82 140C80 136 84 132 88 134L90 142C86 144 82 144 82 140Z" fill="#a82430" stroke="#1d1224" stroke-width="1.6"/><path d="M92 136C96 134 100 138 98 142L94 146L92 140Z" fill="#a82430" stroke="#1d1224" stroke-width="1.6"/>
+<path d="M56 130H76M56 134H70" stroke="#8a7a6a" stroke-width="1.4"/>
+<!-- the opener's long shadow, then the opener -->
+<path d="M52 160L160 134L168 140L64 168Z" fill="#1d1224" fill-opacity=".3"/>
+<g transform="translate(100 142) rotate(-16)">
+  <!-- slim blade with a bright edge -->
+  <path d="M0 -3H44C52 -3 58 -1 62 0C58 1 52 3 44 3H0Z" fill="#c4d2d8" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M4 -1.2H46L58 0" fill="none" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-opacity=".9"/>
+  <!-- a small Deco collar instead of a guard: it opens letters, not men -->
+  <path d="M-4 -7L4 -5V5L-4 7Z" fill="#f2b457" stroke="#1d1224" stroke-width="2" stroke-linejoin="round"/>
+  <!-- brass grip, ridged, and a round pommel -->
+  <path d="M-46 -6H-8V6H-46Z" fill="#c8903a" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M-40 -6V6M-32 -6V6M-24 -6V6M-16 -6V6" stroke="#1d1224" stroke-opacity=".5" stroke-width="1.4"/>
+  <path d="M-44 -3.4H-10" stroke="#fff0c0" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".8"/>
+  <circle cx="-52" cy="0" r="8" fill="#f2b457" stroke="#1d1224" stroke-width="2.4"/><circle cx="-52" cy="0" r="3.4" fill="#b2303a" stroke="#1d1224" stroke-width="1.4"/><circle cx="-55" cy="-3" r="1.4" fill="#fff6dc"/>
+</g>
+<rect width="192" height="192" fill="url(#vig)"/>
+
+</svg>

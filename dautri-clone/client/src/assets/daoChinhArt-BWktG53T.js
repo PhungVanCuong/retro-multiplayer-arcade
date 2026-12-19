@@ -1,0 +1,55 @@
+function e(e, t) {
+  let n = t.find((t) => t === e.localPlayer?.seat);
+  if (n) return n;
+  let r = e.follow ? e.players.find((t) => t.username === e.follow)?.seat : void 0;
+  return t.find((e) => e === r) ?? t.find((t) => e.players.some((e) => e.seat === t)) ?? t[0];
+}
+var t = `/assets/back-BxzcyNw9.webp`,
+  n = `/assets/coin-B46Q17JT.webp`,
+  r = `/assets/duke-BJ86K8b8.webp`,
+  i = `/assets/move-income-H9wZnlUF.webp`,
+  a = `/assets/ambassador-Dk2ALCP0.webp`,
+  o = `/assets/assassin-sTpOVU1v.webp`,
+  s = `/assets/captain-DC0Tq9qo.webp`,
+  c = `/assets/contessa-BYy3LhqG.webp`,
+  l = `/assets/move-coup-BVEpe8DU.webp`,
+  u = `/assets/move-foreignAid-Do19ENtZ.webp`,
+  d = `/assets/seal-ambassador-BhHV5mb0.webp`,
+  f = `/assets/seal-assassin-DH9PhBLH.webp`,
+  p = `/assets/seal-captain-BaYZf_Ey.webp`,
+  m = `/assets/seal-contessa-B3lfswqq.webp`,
+  h = `/assets/seal-duke-C5ok7mOq.webp`,
+  g = { duke: r, assassin: o, captain: s, ambassador: a, contessa: c },
+  _ = { duke: h, assassin: f, captain: p, ambassador: d, contessa: m },
+  v = { income: i, foreignAid: u, coup: l, tax: h, assassinate: f, steal: p, exchange: d },
+  y = {
+    income: `+1 vàng`,
+    foreignAid: `+2 vàng`,
+    coup: `Một người mất 1 lá`,
+    tax: `+3 vàng`,
+    assassinate: `Một người mất 1 lá`,
+    steal: `Lấy 2 vàng của một người`,
+    exchange: `Rút 2 lá, giữ lại số lá như cũ`,
+  };
+export {
+  r as _,
+  h as a,
+  e as b,
+  f as c,
+  l as d,
+  c as f,
+  i as g,
+  a as h,
+  _ as i,
+  d as l,
+  o as m,
+  v as n,
+  m as o,
+  s as p,
+  g as r,
+  p as s,
+  y as t,
+  u,
+  n as v,
+  t as y,
+};

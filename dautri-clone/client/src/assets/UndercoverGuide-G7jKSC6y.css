@@ -1,0 +1,143 @@
+.undercover-guide {
+  --ug-board: #16142a;
+  --ug-panel: #221f3d;
+  --ug-line: #5a5490;
+  --ug-text: #ecebf7;
+  --ug-muted: #a9a6c9;
+  --ug-gold: #ffd166;
+  color: var(--ug-text);
+  gap: 22px;
+  padding: 4px;
+  line-height: 1.45;
+}
+.modal:has(> .modal-body > .undercover-guide) {
+  max-width: 720px;
+}
+.modal-body:has(> .undercover-guide) {
+  overflow-x: hidden;
+}
+.undercover-guide p {
+  margin: 0;
+}
+.undercover-guide-heading {
+  border: 3px solid var(--ug-gold);
+  background: var(--ug-board);
+  text-align: center;
+  padding: 16px 18px;
+}
+.undercover-guide-heading h2 {
+  margin: 0 0 8px;
+  font-size: clamp(1.9rem, 6vw, 3rem);
+  line-height: 1;
+}
+.undercover-guide-section {
+  border: 2px solid var(--ug-line);
+  background: var(--ug-panel);
+  gap: 10px;
+  padding: 14px;
+  display: grid;
+}
+.undercover-guide-section h3 {
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 1.05rem;
+  display: flex;
+}
+.undercover-guide-section h3 span {
+  background: var(--ug-gold);
+  width: 26px;
+  height: 26px;
+  color: var(--ug-board);
+  flex: none;
+  place-items: center;
+  font-weight: 800;
+  display: grid;
+}
+.undercover-guide-words {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  display: flex;
+}
+.undercover-guide-word {
+  border: 2px solid var(--ug-gold);
+  background: var(--ug-board);
+  max-width: 200px;
+  color: var(--ug-gold);
+  border-radius: 10px;
+  flex: 130px;
+  justify-items: center;
+  padding: 6px 12px;
+  display: grid;
+}
+.undercover-guide-word[data-faded] {
+  border-style: dashed;
+  border-color: var(--ug-line);
+  color: var(--ug-muted);
+}
+.undercover-guide-word small {
+  color: var(--ug-muted);
+}
+.undercover-guide-seats {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));
+  gap: 8px;
+  display: grid;
+}
+.undercover-guide-seat {
+  border: 2px solid var(--ug-line);
+  background: var(--ug-board);
+  border-radius: 10px;
+  align-content: start;
+  justify-items: start;
+  gap: 3px;
+  padding: 8px;
+  font-size: 0.85rem;
+  display: grid;
+}
+.undercover-guide-seat[data-out] {
+  border-color: var(--ug-gold);
+}
+.undercover-guide-mark {
+  background: var(--ug-panel);
+  color: var(--ug-gold);
+  border-radius: 999px;
+  padding: 1px 7px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.undercover-guide-mark[data-role] {
+  background: var(--ug-gold);
+  color: var(--ug-board);
+}
+.undercover-guide-wins {
+  gap: 6px;
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+}
+.undercover-guide-wins em {
+  color: var(--ug-gold);
+  font-style: normal;
+  font-weight: 800;
+}
+.undercover-guide-deals {
+  gap: 4px;
+  margin: 0;
+  display: grid;
+}
+.undercover-guide-deals > div {
+  background: var(--ug-board);
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 12px;
+  padding: 4px 8px;
+  display: flex;
+}
+.undercover-guide-deals dt {
+  font-weight: 700;
+}
+.undercover-guide-deals dd {
+  color: var(--ug-muted);
+  margin: 0;
+}

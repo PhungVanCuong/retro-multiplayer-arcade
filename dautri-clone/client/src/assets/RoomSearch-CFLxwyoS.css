@@ -1,0 +1,62 @@
+.room-search {
+  z-index: 900;
+  box-sizing: border-box;
+  color: #fdf5ea;
+  background: #1f2433;
+  align-items: center;
+  gap: 10px;
+  width: min(440px, 100vw - 32px);
+  padding: 8px 10px;
+  display: flex;
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translate(-50%);
+}
+.room-search-text {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-weight: 700;
+}
+.room-search-clock {
+  font-variant-numeric: tabular-nums;
+}
+.room-search .btn {
+  white-space: nowrap;
+  flex: none;
+}
+.room-offer {
+  align-items: center;
+  gap: 14px;
+  display: flex;
+}
+.room-offer img {
+  flex: none;
+}
+.room-offer-text {
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  display: flex;
+}
+.room-offer-text strong {
+  font-size: 1.1rem;
+}
+.room-offer-timer {
+  background: #fdf5ea1f;
+  height: 6px;
+}
+.room-offer-timer > div {
+  transform-origin: 0;
+  background: #f0b84a;
+  height: 100%;
+  animation-name: room-offer-time;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+@keyframes room-offer-time {
+  to {
+    transform: scaleX(0);
+  }
+}

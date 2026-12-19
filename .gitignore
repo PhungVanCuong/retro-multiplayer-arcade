@@ -1,0 +1,28 @@
+# Reverse-engineering & local tooling (excluded from repository)
+/tools/
+
+# Dependencies
+**/node_modules/
+
+# Environment & secrets (NEVER commit real credentials)
+**/.env
+**/.env.local
+**/.env.*.local
+!**/.env.example
+
+# Generated build output (auto-built by start.bat or npm run build)
+**/client/dist/
+
+# Local runtime databases
+**/server/data/*.sqlite
+**/server/data/*.sqlite-shm
+**/server/data/*.sqlite-wal
+**/server/data/*.db
+
+# Logs & OS/editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

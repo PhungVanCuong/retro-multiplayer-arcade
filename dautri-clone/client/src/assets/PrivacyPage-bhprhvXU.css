@@ -1,0 +1,73 @@
+.privacy-page .profile-panel {
+  gap: 12px;
+  max-width: 760px;
+  line-height: 1.55;
+  display: grid;
+}
+.privacy-page p {
+  margin: 0;
+}
+.privacy-page .profile-panel-title {
+  margin: 12px 0 0;
+}
+.privacy-note {
+  color: var(--pp-muted);
+  font-size: 0.9rem;
+}
+.privacy-list {
+  gap: 4px;
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+}
+.privacy-table-wrap {
+  overflow-x: auto;
+}
+.privacy-table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 520px;
+  font-size: 0.9rem;
+}
+.privacy-table th,
+.privacy-table td {
+  border-bottom: 1px solid var(--pp-line);
+  text-align: left;
+  vertical-align: top;
+  padding: 8px 10px;
+}
+.privacy-table th {
+  color: var(--pp-muted);
+  font-weight: 600;
+}
+@media (max-width: 560px) {
+  .privacy-table {
+    min-width: 0;
+  }
+  .privacy-table thead {
+    display: none;
+  }
+  .privacy-table tbody,
+  .privacy-table tr,
+  .privacy-table td {
+    display: block;
+  }
+  .privacy-table tr {
+    border-bottom: 1px solid var(--pp-line);
+    padding: 10px 0;
+  }
+  .privacy-table td {
+    border-bottom: 0;
+    padding: 2px 0;
+  }
+  .privacy-table td:first-child {
+    font-weight: 600;
+  }
+  .privacy-table td[data-label]:before {
+    content: attr(data-label) ": ";
+    color: var(--pp-muted);
+  }
+}
+.privacy-link {
+  color: var(--pp-gold);
+}

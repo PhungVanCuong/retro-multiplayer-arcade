@@ -1,0 +1,145 @@
+.oaq-theme {
+  --oaq-south: #e6a64a;
+  --oaq-north: #7fb7a8;
+  --oaq-accent: #eef0e6;
+  --oaq-ink: #1c1f26;
+  --ui-panel: #1e1e26;
+  --ui-panel-empty: #1e1e26b3;
+  --ui-field: #24242c;
+  --ui-line: #2e2e38;
+  --ui-line-strong: #454550;
+  --ui-text: #ececf1;
+  --ui-text-muted: #8f8f9d;
+  --ui-accent: var(--oaq-accent);
+  --ui-ink: var(--oaq-ink);
+  --ui-font: var(--font-body);
+  --ui-font-time: "JetBrains Mono", ui-monospace, monospace;
+  --ui-tile: #8d8fa0;
+  --ui-ready: #6fbf8a;
+  --ui-danger: #e8705f;
+  --ui-radius: 2px;
+  color: var(--ui-text);
+  font-family: var(--ui-font);
+}
+.oaq-stage {
+  background: #6e5136;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.oaq-board canvas {
+  display: block;
+}
+.oaq-overlays {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+.oaq-overlays > * {
+  pointer-events: auto;
+}
+.oaq-hud {
+  pointer-events: none;
+  grid-template-columns: repeat(2, minmax(0, 18rem));
+  justify-content: center;
+  gap: 8px;
+  display: grid;
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  right: 14px;
+}
+.oaq-hud > * {
+  pointer-events: auto;
+}
+.oaq-hud[data-sideways] {
+  grid-template-columns: repeat(2, 10rem);
+  justify-content: space-between;
+}
+.oaq-action-bar {
+  box-sizing: border-box;
+  background: var(--ui-panel);
+  border-radius: 10px;
+  justify-self: center;
+  align-items: center;
+  gap: 14px;
+  max-width: 100%;
+  min-height: 62px;
+  padding: 10px;
+  display: flex;
+}
+.oaq-action-bar[data-empty] {
+  visibility: hidden;
+}
+.oaq-action-text:only-child {
+  padding: 0 6px;
+}
+.oaq-theme .seat-card {
+  border-radius: 10px;
+}
+.oaq-action-text {
+  gap: 1px;
+  min-width: 0;
+  display: grid;
+}
+.oaq-action-error {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--ui-danger);
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  overflow: hidden;
+}
+.oaq-theme :focus-visible {
+  outline: 2px solid var(--oaq-accent);
+  outline-offset: 2px;
+}
+@media (max-width: 700px) {
+  .oaq-hud {
+    top: 8px;
+    left: 8px;
+    right: 8px;
+  }
+  .oaq-action-bar {
+    gap: 10px;
+    min-height: 54px;
+    padding: 8px;
+  }
+  .oaq-action-bar .game-btn {
+    white-space: nowrap;
+    flex: none;
+    padding-inline: 12px;
+  }
+  .oaq-action-error {
+    white-space: normal;
+    font-size: 0.74rem;
+    line-height: 1.25;
+  }
+}
+.oaq-theme {
+  --ui-me: #ffd24a;
+  --lobby-muted: var(--ui-text-muted);
+  --lobby-me: var(--ui-me);
+  --lobby-line: var(--ui-line-strong);
+  --lobby-panel: var(--ui-panel);
+  --lobby-text: var(--ui-text);
+  --lobby-accent: var(--oaq-accent);
+  --lobby-accent-ink: var(--oaq-ink);
+  --lobby-table: #1e1e26d1;
+  --lobby-danger: var(--ui-danger);
+  --roster-ready: var(--ui-ready);
+}
+.oaq-board,
+.oaq-hud {
+  transition:
+    filter 0.2s,
+    opacity 0.2s;
+}
+.oaq-stage.is-lobby .oaq-board {
+  filter: brightness(0.6);
+}
+.oaq-stage.is-lobby .oaq-hud {
+  opacity: 0.45;
+  filter: brightness(0.7);
+}

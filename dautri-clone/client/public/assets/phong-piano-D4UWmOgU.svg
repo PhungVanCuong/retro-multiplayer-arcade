@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#988aa2"/><stop offset=".5" stop-color="#6c64a0"/><stop offset="1" stop-color="#574874"/></linearGradient><pattern id="fans" width="24" height="24" patternUnits="userSpaceOnUse"><g fill="none" stroke="#1d1224" stroke-opacity="0.24" stroke-width="1"><path d="M0 12A12 12 0 0 1 24 12M4 12A8 8 0 0 1 20 12M8 12A4 4 0 0 1 16 12M-12 24A12 12 0 0 1 12 24M-8 24A8 8 0 0 1 8 24M-4 24A4 4 0 0 1 4 24M12 24A12 12 0 0 1 36 24M16 24A8 8 0 0 1 32 24M20 24A4 4 0 0 1 28 24"/></g></pattern><radialGradient id="vig" cx="172" cy="178" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1d1224" stop-opacity="0.22"/><stop offset="1" stop-color="#1d1224" stop-opacity="0"/></radialGradient>
+<radialGradient id="lid" cx="116" cy="66" r="104" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ece4ff" stop-opacity=".5"/><stop offset=".5" stop-color="#b8a8f0" stop-opacity=".2"/><stop offset="1" stop-color="#b8a8f0" stop-opacity="0"/></radialGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6a8a"/><stop offset="1" stop-color="#3a2a4a"/></linearGradient>
+<clipPath id="floorClip"><rect y="150" width="192" height="42"/></clipPath></defs>
+<rect width="192" height="192" fill="url(#wall)"/>
+<rect width="192" height="150" fill="url(#fans)"/>
+<!-- Light: the open lid throws the glow -->
+<rect width="192" height="150" fill="url(#lid)"/>
+<!-- gilt lyre on the wall -->
+<circle cx="30" cy="40" r="27" fill="#fff0c8" fill-opacity=".14" stroke="#f2b457" stroke-opacity=".55" stroke-width="1.4"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20C13 36 18 50 30 54C42 50 47 36 44 20" stroke="#1d1224" stroke-width="5.4"/><path d="M16 20C13 36 18 50 30 54C42 50 47 36 44 20" stroke="#f2b457" stroke-width="2.6"/>
+<path d="M12 20H48" stroke="#1d1224" stroke-width="5"/><path d="M12 20H48" stroke="#f2b457" stroke-width="2.2"/><path d="M22 23V47M27 23V50M33 23V50M38 23V47" stroke="#1d1224" stroke-width="1.6"/><path d="M30 54V60" stroke="#1d1224" stroke-width="4"/><path d="M30 54V60" stroke="#f2b457" stroke-width="1.6"/></g>
+<g fill="#f2b457" stroke="#1d1224" stroke-width="1.6"><circle cx="12" cy="18" r="3.2"/><circle cx="48" cy="18" r="3.2"/><path d="M24 60H36L34 64H26Z" stroke-linejoin="round"/></g>
+<!-- floor, rail, shadows -->
+<rect y="150" width="192" height="42" fill="url(#floor)"/>
+<g clip-path="url(#floorClip)"><g stroke="#1d1224" stroke-opacity=".3" stroke-width="1.2" fill="none"><path d="M0 160H192M0 172H192M0 184H192M30 150V192M70 150V192M110 150V192M150 150V192"/></g><path d="M36 152H162L210 180H90Z" fill="#1d1224" fill-opacity=".4"/><path d="M8 152H36L52 176H20Z" fill="#1d1224" fill-opacity=".3"/></g>
+<rect x="-2" y="146" width="196" height="6" fill="#e0a845" stroke="#1d1224" stroke-width="2"/>
+<!-- the grand: lid, case, legs -->
+<path d="M56 100L80 32L154 44C168 62 172 82 170 100Z" fill="#2c2240" stroke="#1d1224" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M56 100L80 32L96 35L74 100Z" fill="#8a80c0" fill-opacity=".55"/><path d="M104 38L122 41L96 100H78Z" fill="#fff" fill-opacity=".13"/><path d="M154 44C168 62 172 82 170 100H160C162 82 158 62 148 46Z" fill="#1d1224" fill-opacity=".4"/>
+<path d="M126 100L134 46" stroke="#1d1224" stroke-width="4" stroke-linecap="round"/><path d="M126 100L134 46" stroke="#f2b457" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M34 100H146C164 100 176 106 176 114C176 122 164 126 150 126H34Z" fill="#2c2240" stroke="#1d1224" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M36 102H146C156 102 164 104 170 108" fill="none" stroke="#a89ad8" stroke-opacity=".85" stroke-width="2.2" stroke-linecap="round"/><path d="M40 120H150" stroke="#1d1224" stroke-opacity=".5" stroke-width="1.6"/><path d="M110 108H176V126H100Z" fill="#1d1224" fill-opacity=".35"/>
+<g stroke-linejoin="round"><path d="M38 126H52L50 148H40Z" fill="#3a2e52" stroke="#1d1224" stroke-width="2.4"/><path d="M144 126H158L156 148H146Z" fill="#241a38" stroke="#1d1224" stroke-width="2.4"/></g>
+<circle cx="45" cy="151" r="3.4" fill="#f2b457" stroke="#1d1224" stroke-width="1.8"/><circle cx="151" cy="151" r="3.4" fill="#f2b457" stroke="#1d1224" stroke-width="1.8"/>
+<!-- keyboard -->
+<path d="M12 98H40V108H12Z" fill="#f6e6c3" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" /><rect x="16" y="98" width="2.4" height="5" fill="#1d1224"/><rect x="20.2" y="98" width="2.4" height="5" fill="#1d1224"/><rect x="24.4" y="98" width="2.4" height="5" fill="#1d1224"/><rect x="28.6" y="98" width="2.4" height="5" fill="#1d1224"/><rect x="32.8" y="98" width="2.4" height="5" fill="#1d1224"/><rect x="37" y="98" width="2.4" height="5" fill="#1d1224"/>
+<path d="M12 106H40" stroke="#1d1224" stroke-opacity=".4" stroke-width="1.2"/>
+<!-- sheet music on the desk -->
+<path d="M26 96L35 70L54 73L48 96Z" fill="#f4ead2" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<g stroke="#1d1224" stroke-opacity=".6" stroke-width=".9"><path d="M31 82L50 84M30 86L49 88M29 90L48 92"/></g><g fill="#1d1224"><circle cx="38" cy="81" r="1.5"/><circle cx="44" cy="87" r="1.5"/><circle cx="36" cy="88" r="1.5"/></g>
+<!-- stool -->
+<g stroke="#1d1224" stroke-width="4" stroke-linecap="round"><path d="M12 138L8 154M32 138L36 154"/></g><g stroke="#b9854a" stroke-width="1.6" stroke-linecap="round"><path d="M12 138L8 154M32 138L36 154"/></g>
+<path d="M7 132C7 126 37 126 37 132C37 138 7 138 7 132Z" fill="#9a2f46" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" /><path d="M9 131C12 128 20 127 24 128" fill="none" stroke="#e8788a" stroke-width="1.6" stroke-linecap="round"/>
+<rect width="192" height="192" fill="url(#vig)"/>
+
+</svg>

@@ -1,0 +1,36 @@
+.seat-avatar-pick {
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: var(--ui-radius, 4px);
+  min-width: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+  background: 0 0;
+  border: 0;
+  flex: none;
+  place-items: center;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  position: relative;
+}
+.seat-avatar-pick:after {
+  content: "";
+  inset: var(--seat-pick-reach, -8px);
+  position: absolute;
+}
+.seat-avatar-pick:focus-visible {
+  outline: 2px solid var(--ui-accent, #f2c23a);
+  outline-offset: 2px;
+}
+.seat-avatar-pick:active > * {
+  filter: brightness(1.3);
+}
+@media (hover: hover) {
+  .seat-avatar-pick:hover > * {
+    filter: brightness(1.15);
+  }
+}

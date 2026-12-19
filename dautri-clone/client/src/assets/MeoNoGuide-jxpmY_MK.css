@@ -1,0 +1,46 @@
+.mn-guide h2 {
+  margin: 0 0 12px;
+  font-size: 1.125rem;
+}
+.mn-guide h3 {
+  margin: 16px 0 8px;
+  font-size: 0.9375rem;
+}
+.mn-guide p {
+  margin: 6px 0 0;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+.mn-guide-row {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  display: flex;
+}
+.mn-guide-then {
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+.mn-guide-card {
+  width: 62px;
+  margin: 0;
+  position: relative;
+}
+.mn-guide-card img,
+.mn-guide-back {
+  border-radius: 6px;
+  width: 62px;
+  display: block;
+  box-shadow: 0 2px 6px #00000040;
+}
+.mn-guide-card figcaption {
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.mn-guide-grid {
+  grid-template-columns: repeat(auto-fill, minmax(62px, 1fr));
+  gap: 8px;
+  display: grid;
+}

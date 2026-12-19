@@ -1,0 +1,9 @@
+{
+  "name": "dautri-clone-shared",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@colyseus/schema": "^5.0.53"
+  }
+}

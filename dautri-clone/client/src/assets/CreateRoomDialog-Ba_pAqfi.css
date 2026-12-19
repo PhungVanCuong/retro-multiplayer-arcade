@@ -1,0 +1,20 @@
+.create-room-title {
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+}
+.create-room-title img {
+  image-rendering: pixelated;
+}
+.create-room-form {
+  margin-top: -8px;
+  padding-bottom: 12px;
+}
+.create-room-form .settings > .settings-row:nth-child(-n + 2) {
+  min-height: 38px;
+  padding: 2px 0;
+}
+.create-room-form .settings-heading {
+  margin-top: 10px;
+  padding-top: 12px;
+}

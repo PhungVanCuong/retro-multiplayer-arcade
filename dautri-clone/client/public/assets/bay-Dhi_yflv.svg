@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e4a551"/><stop offset=".5" stop-color="#d98a2b"/><stop offset="1" stop-color="#8a5632"/></linearGradient><pattern id="fans" width="24" height="24" patternUnits="userSpaceOnUse"><g fill="none" stroke="#1d1224" stroke-opacity="0.24" stroke-width="1"><path d="M0 12A12 12 0 0 1 24 12M4 12A8 8 0 0 1 20 12M8 12A4 4 0 0 1 16 12M-12 24A12 12 0 0 1 12 24M-8 24A8 8 0 0 1 8 24M-4 24A4 4 0 0 1 4 24M12 24A12 12 0 0 1 36 24M16 24A8 8 0 0 1 32 24M20 24A4 4 0 0 1 28 24"/></g></pattern><radialGradient id="vig" cx="172" cy="178" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1d1224" stop-opacity="0.24"/><stop offset="1" stop-color="#1d1224" stop-opacity="0"/></radialGradient>
+  <pattern id="check" width="9" height="9" patternUnits="userSpaceOnUse">
+    <rect width="9" height="9" fill="#f1dfb4"/>
+    <rect width="4.5" height="9" fill="#b2473a" fill-opacity=".62"/>
+    <rect width="9" height="4.5" fill="#b2473a" fill-opacity=".62"/>
+  </pattern>
+  <clipPath id="hatClip"><path d="M96 10L24 70C40 79 70 84 96 84C122 84 152 79 168 70Z"/></clipPath>
+  <clipPath id="faceClip"><path d="M70 74V100C71 118 80 131 96 135C112 131 121 118 122 100V74Z"/></clipPath>
+  <clipPath id="shirtClip"><path d="M8 192V176C12 158 36 150 66 144H126C156 150 180 158 184 176V192Z"/></clipPath>
+  <clipPath id="towelClip"><path id="towelShape" d="M60 144C72 164 120 164 132 144L136 155C120 177 72 177 56 155Z"/></clipPath>
+</defs>
+<rect width="192" height="192" fill="url(#wall)"/><rect width="192" height="192" fill="url(#fans)" opacity="1"/><path d="M96 108L393.1 149.8L372.2 225.2ZM96 108L332.4 292.7L276.5 347.6ZM96 108L208.4 386.2L132.6 405.8ZM96 108L54.2 405.1L-21.2 384.2ZM96 108L-88.7 344.4L-143.6 288.5ZM96 108L-182.2 220.4L-201.8 144.6ZM96 108L-201.1 66.2L-180.2 -9.2ZM96 108L-140.4 -76.7L-84.5 -131.6ZM96 108L-16.4 -170.2L59.4 -189.8ZM96 108L137.8 -189.1L213.2 -168.2ZM96 108L280.7 -128.4L335.6 -72.5ZM96 108L374.2 -4.4L393.8 71.4Z" fill="#ffd27a" fill-opacity="0.18"/><g fill="none" stroke="#ffd98a" stroke-opacity=".45" stroke-width="1.3"><circle cx="96" cy="112" r="86"/><circle cx="96" cy="112" r="92" stroke-opacity=".28"/></g><g fill="#ffe0a0"><circle cx="22" cy="12" r="170" fill-opacity="0.06"/><circle cx="22" cy="12" r="118" fill-opacity="0.08"/><circle cx="22" cy="12" r="66" fill-opacity="0.1"/></g>
+<g transform="matrix(1.25 0 0 1.25 -24 -8)">
+<!-- long cast shadow of the figure, thrown down-right (light from the upper left) -->
+<g fill="#1d1224" fill-opacity=".3" transform="translate(20 9)">
+  <path d="M96 10L24 70C40 79 70 84 96 84C122 84 152 79 168 70Z"/>
+  <path d="M8 192V176C12 158 36 150 66 144H126C156 150 180 158 184 176V192Z"/>
+</g>
+
+<!-- shirt -->
+<path d="M8 192V176C12 158 36 150 66 144H126C156 150 180 158 184 176V192Z" fill="#2f7470"/>
+<g clip-path="url(#shirtClip)">
+  <path d="M112 144L184 160V192H100Z" fill="#1d1224" fill-opacity=".42"/>
+  <path d="M8 176C12 158 36 150 66 144L60 150C40 156 24 164 8 186Z" fill="#4a8f86" fill-opacity=".6"/>
+  <path d="M96 168V192" stroke="#1d1224" stroke-opacity=".5" stroke-width="1.5"/>
+  <circle cx="96" cy="186" r="2" fill="#f6e6c3"/>
+</g>
+<path d="M8 192V176C12 158 36 150 66 144H126C156 150 180 158 184 176V192" fill="none" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+
+<!-- neck -->
+<path d="M79 124V148C88 158 104 158 113 148V124Z" fill="#b97f50" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M96 126L113 124V148C108 153 102 156 96 156Z" fill="#1d1224" fill-opacity=".4"/>
+
+<!-- ears -->
+<ellipse cx="69" cy="102" rx="5" ry="8.5" fill="#cf9560" stroke="#1d1224" stroke-width="2.2"/>
+<ellipse cx="123" cy="102" rx="5" ry="8.5" fill="#9a6040" stroke="#1d1224" stroke-width="2.2"/>
+
+<!-- face -->
+<path d="M70 74V100C71 118 80 131 96 135C112 131 121 118 122 100V74Z" fill="#e0aa70"/>
+<g clip-path="url(#faceClip)">
+  <path d="M106 74C112 98 108 122 94 136L130 136V74Z" fill="#8a5240" fill-opacity=".62"/>
+  <path d="M64 74L128 74V95Q96 109 64 92Z" fill="#1d1224" fill-opacity=".7"/>
+  <!-- weathered lines -->
+  <g fill="none" stroke="#6a3c30" stroke-width="1.3" stroke-linecap="round">
+    <path d="M87 103C82 109 81 115 84 121"/><path d="M105 103C110 109 111 115 108 121"/>
+    <path d="M73 92L77 94M74 97L78 98M119 92L115 94M118 97L114 98"/>
+    <path d="M76 108C78 114 82 120 88 126"/>
+  </g>
+</g>
+<path d="M70 74V100C71 118 80 131 96 135C112 131 121 118 122 100V74" fill="none" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round"/>
+
+<!-- rim light, upper left -->
+<path d="M71.5 86C71.2 100 73 114 80 124" fill="none" stroke="#fff0c8" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".75"/>
+<path d="M92.5 95L90.5 106" fill="none" stroke="#fff0c8" stroke-width="1.4" stroke-linecap="round" stroke-opacity=".7"/>
+<!-- nose -->
+<path d="M97 92L103 106Q100 110 94 109.5L96 101Z" fill="#8a5240" fill-opacity=".75"/>
+<path d="M94.5 93C93 98 91.5 103 90.5 107Q93 110.5 98 110" fill="none" stroke="#1d1224" stroke-width="1.7" stroke-linecap="round"/>
+
+<!-- eyes: shadowed, glancing sideways -->
+<path d="M76 90Q82 86 89 90Q82 93.5 76 90Z" fill="#efdcb0" stroke="#1d1224" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M103 90Q110 86 116 90Q110 93.5 103 90Z" fill="#efdcb0" stroke="#1d1224" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="86.2" cy="89.8" r="2.3" fill="#1d1224"/><circle cx="113.4" cy="89.8" r="2.3" fill="#1d1224"/>
+<path d="M74 86L90 88.5M118 86L102 88.5" stroke="#d2c9b6" stroke-width="3" stroke-linecap="round"/>
+
+<!-- moustache + goatee, grey -->
+<path d="M96 112C90 108.5 80 110 75 117C82 119.5 90 118 96 115.5C102 118 110 119.5 117 117C112 110 102 108.5 96 112Z" fill="#d8d0bf" stroke="#1d1224" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M96 112C102 108.5 112 110 117 117C110 119.5 102 118 96 115.5Z" fill="#1d1224" fill-opacity=".28"/>
+<path d="M90 121Q96 123.5 102 121" fill="none" stroke="#5a2f28" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M87 124C85 134 91 146 96 152C101 146 107 134 105 124C101 127 91 127 87 124Z" fill="#d8d0bf" stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M96 126V150C101 146 106 135 105 124C103 126 100 127 96 127Z" fill="#1d1224" fill-opacity=".3"/>
+<path d="M92 130L93 140M99 131L99 143" stroke="#8a8272" stroke-width="1" stroke-linecap="round"/>
+
+<!-- hat ribbons -->
+<path d="M70.5 84C70 108 80 129 94 136M121.5 84C122 108 112 129 98 136" fill="none" stroke="#b2473a" stroke-width="1.8" stroke-linecap="round"/>
+
+<!-- towel round the neck: checked cloth, crescent + two hanging ends -->
+<path d="M78 164L98 167L96 192H72Z" fill="url(#check)" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M104 167L124 163L130 186L108 192Z" fill="url(#check)" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M104 167L124 163L130 186L108 192Z" fill="#1d1224" fill-opacity=".38"/>
+<path d="M98 167L104 167L108 192L96 192Z" fill="#1d1224" fill-opacity=".3"/>
+<path d="M60 144C72 164 120 164 132 144L136 155C120 177 72 177 56 155Z" fill="url(#check)"/>
+<g clip-path="url(#towelClip)">
+  <path d="M100 140L140 140L140 180L90 180Z" fill="#1d1224" fill-opacity=".4"/>
+</g>
+<path d="M60 144C72 164 120 164 132 144L136 155C120 177 72 177 56 155Z" fill="none" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round"/>
+
+<!-- hat: conical nón lá, straw weave, brim shadow -->
+<path d="M96 10L24 70C40 79 70 84 96 84C122 84 152 79 168 70Z" fill="#ecd08c"/>
+<g clip-path="url(#hatClip)">
+  <path d="M96 10L168 70C152 79 122 84 104 84C102 52 99 30 96 10Z" fill="#b88a4c"/>
+  <g fill="none" stroke="#8a6234" stroke-opacity=".75" stroke-width="1.1">
+    <path d="M78 25Q96 40 114 25"/>
+    <path d="M60 40Q96 62 132 40"/>
+    <path d="M52 47Q96 72 140 47"/>
+    <path d="M42 56Q96 84 150 56"/>
+    <path d="M33 63Q96 95 159 63"/>
+  </g>
+  <path d="M96 10L70 84M96 10L40 78M96 10L120 84M96 10L150 78" stroke="#8a6234" stroke-opacity=".28" stroke-width="1"/>
+  <path d="M24 70C40 79 70 84 96 84C122 84 152 79 168 70L168 76C152 85 122 90 96 90C70 90 40 85 24 76Z" fill="#1d1224" fill-opacity=".5"/>
+  <path d="M96 10L30 66L44 66L96 20Z" fill="#fff3d0" fill-opacity=".45"/>
+</g>
+<path d="M96 10L24 70C40 79 70 84 96 84C122 84 152 79 168 70Z" fill="none" stroke="#1d1224" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="96" cy="9" r="3" fill="#b88a4c" stroke="#1d1224" stroke-width="2"/>
+</g>
+<rect width="192" height="192" fill="url(#vig)"/>
+
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b89a5b"/><stop offset=".5" stop-color="#9a7a3a"/><stop offset="1" stop-color="#6a4e39"/></linearGradient><radialGradient id="vig" cx="172" cy="178" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1d1224" stop-opacity="0.26"/><stop offset="1" stop-color="#1d1224" stop-opacity="0"/></radialGradient>
+<pattern id="planks" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#6a4a2a"/><path d="M0 0V16" stroke="#1d1224" stroke-opacity=".5" stroke-width="1.6"/><path d="M4 0V16" stroke="#a87a4a" stroke-opacity=".4" stroke-width="1"/></pattern>
+<clipPath id="stall"><rect width="192" height="192"/></clipPath>
+<clipPath id="head"><path d="M84 40C92 30 108 30 118 38C130 50 136 70 132 96C130 108 122 116 112 116C104 116 100 110 98 102C94 86 86 72 80 62C76 54 78 46 84 40Z"/></clipPath></defs>
+<rect width="192" height="192" fill="url(#planks)"/>
+<rect width="192" height="192" fill="url(#wall)" opacity=".45"/>
+<!-- dawn through the gaps between planks -->
+<g clip-path="url(#stall)" fill="#ffe0a0" fill-opacity=".22"><path d="M10 0H16L80 192H70Z"/><path d="M42 0H48L112 192H102Z"/><path d="M150 0H156L220 192H210Z"/></g>
+<g fill="#fff0c0"><rect x="10" y="0" width="6" height="12" fill-opacity=".8"/><rect x="42" y="0" width="6" height="12" fill-opacity=".8"/><rect x="150" y="0" width="6" height="12" fill-opacity=".8"/></g>
+<!-- the stall's dark inside -->
+<path d="M50 16H154V128H50Z" fill="#2a1a20" stroke="#1d1224" stroke-width="2.6"/>
+<path d="M44 12H160V20H44Z" fill="#8a6a3a" stroke="#1d1224" stroke-width="2.2"/>
+<!-- the horse: neck and head over the door -->
+<path d="M70 128C72 104 78 84 86 70L104 100C108 112 116 120 124 128Z" fill="#4a2a20" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M84 40C92 30 108 30 118 38C130 50 136 70 132 96C130 108 122 116 112 116C104 116 100 110 98 102C94 86 86 72 80 62C76 54 78 46 84 40Z" fill="#5a3426"/>
+<g clip-path="url(#head)"><path d="M108 32C124 40 136 60 134 90L140 120H110C120 96 120 64 108 32Z" fill="#1d1224" fill-opacity=".4"/><path d="M86 42C82 50 84 58 90 66" fill="none" stroke="#a8704a" stroke-width="3" stroke-linecap="round"/></g>
+<path d="M84 40C92 30 108 30 118 38C130 50 136 70 132 96C130 108 122 116 112 116C104 116 100 110 98 102C94 86 86 72 80 62C76 54 78 46 84 40Z" fill="none" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+<!-- white blaze down the face, nostril, eye, ears, mane -->
+<path d="M106 44C110 58 116 78 118 98C116 104 112 106 110 102C108 84 104 62 102 46Z" fill="#f6e6c3" stroke="#1d1224" stroke-width="1.4"/>
+<ellipse cx="122" cy="104" rx="3" ry="4.4" fill="#1d1224" transform="rotate(-20 122 104)"/>
+<ellipse cx="96" cy="58" rx="4.2" ry="3.2" fill="#1a1014" stroke="#1d1224" stroke-width="1.2"/><circle cx="95" cy="57" r="1" fill="#f6e6c3"/>
+<path d="M88 38L82 20L96 32Z" fill="#5a3426" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round"/><path d="M104 32L106 14L114 34Z" fill="#4a2a20" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M82 46C74 56 70 70 68 86C66 100 66 114 68 126" fill="none" stroke="#1d1224" stroke-width="8" stroke-linecap="round"/><path d="M82 46C74 56 70 70 68 86C66 100 66 114 68 126" fill="none" stroke="#1e1418" stroke-width="5" stroke-linecap="round"/>
+<!-- halter -->
+<path d="M100 96C108 92 122 90 130 92M96 66L104 96" fill="none" stroke="#1d1224" stroke-width="4.4" stroke-linecap="round"/><path d="M100 96C108 92 122 90 130 92M96 66L104 96" fill="none" stroke="#b2473a" stroke-width="2.2" stroke-linecap="round"/><circle cx="102" cy="94" r="2.6" fill="#f2b457" stroke="#1d1224" stroke-width="1.4"/>
+<!-- the half door -->
+<path d="M40 162H164L188 176H64Z" fill="#1d1224" fill-opacity=".36"/>
+<path d="M44 120H160V164H44Z" fill="#8a5a32" stroke="#1d1224" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 120H58V164H44Z" fill="#c8904a" fill-opacity=".55"/><path d="M136 120H160V164H136Z" fill="#1d1224" fill-opacity=".3"/>
+<path d="M48 124L156 160M48 160L156 124" stroke="#1d1224" stroke-width="5" stroke-linecap="round"/><path d="M48 124L156 160M48 160L156 124" stroke="#a87040" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M40 116H164V124H40Z" fill="#a87040" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="146" y="136" width="10" height="6" fill="#f2b457" stroke="#1d1224" stroke-width="1.6"/>
+<!-- straw on the floor and a bale -->
+<rect y="164" width="192" height="28" fill="#c8a050"/>
+<path d="M0 164H192" stroke="#1d1224" stroke-width="2.2"/>
+<g stroke="#8a6a2a" stroke-width="1.4" stroke-linecap="round"><path d="M6 172L18 168M22 180L36 176M50 174L60 170M70 184L86 180M120 176L134 172M150 186L164 182M170 172L184 168M100 170L112 168"/></g>
+<g stroke="#f4dc8a" stroke-width="1.2" stroke-linecap="round" stroke-opacity=".9"><path d="M12 178L24 174M40 170L52 168M90 178L104 174M140 170L150 168M176 180L188 176"/></g>
+<path d="M166 132H192V164H166Z" fill="#d8b05a" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" /><path d="M166 142H192M166 154H192" stroke="#8a6a2a" stroke-width="1.6"/><path d="M176 132V164" stroke="#b2473a" stroke-width="2"/>
+<!-- the fallen horseshoe -->
+<path d="M30 180C22 180 18 174 20 168C22 162 30 160 36 162" fill="none" stroke="#1d1224" stroke-width="7" stroke-linecap="round"/><path d="M30 180C22 180 18 174 20 168C22 162 30 160 36 162" fill="none" stroke="#a8b0b8" stroke-width="3.4" stroke-linecap="round"/>
+<g fill="#1d1224"><circle cx="22" cy="172" r="1"/><circle cx="26" cy="164" r="1"/></g>
+<rect width="192" height="192" fill="url(#vig)"/>
+
+</svg>

@@ -1,0 +1,480 @@
+.scoundrel-guide {
+  --sg-ink: #05070b;
+  --sg-panel: #111821;
+  --sg-line: #3d5268;
+  --sg-text: #eef2f6;
+  --sg-muted: #a7b4c3;
+  --sg-gold: #ffd166;
+  --sg-blood: #ff5a4e;
+  --sg-steel: #8cc4ff;
+  --sg-potion: #7ff0a8;
+  --sg-card: 106px;
+  --sg-card-small: 53px;
+  color: var(--sg-text);
+  overflow-wrap: break-word;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 22px;
+  padding: 4px;
+  line-height: 1.45;
+  display: grid;
+}
+.modal:has(> .modal-body > .scoundrel-guide) {
+  border-radius: 0;
+  max-width: 760px;
+  max-height: min(92dvh, 880px);
+}
+.modal:has(> .modal-body > .scoundrel-guide) > .modal-header {
+  display: none;
+}
+.modal-body:has(> .scoundrel-guide) {
+  overflow-x: hidden;
+}
+.scoundrel-guide-title {
+  text-align: center;
+  justify-items: center;
+  gap: 4px;
+  margin: 4px 0 2px;
+  font-weight: 900;
+  line-height: 1.15;
+  display: grid;
+}
+.scoundrel-guide-title span:first-child {
+  color: var(--sg-steel);
+  letter-spacing: 0.3em;
+  font-size: 1.72rem;
+}
+.scoundrel-guide-title span:last-child {
+  color: var(--sg-gold);
+  letter-spacing: 0.16em;
+  text-shadow:
+    3px 3px 0 var(--sg-ink),
+    0 4px 0 #7a5520;
+  font-size: 2.5rem;
+}
+.scoundrel-guide p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+.scoundrel-guide small {
+  color: var(--sg-muted);
+  font-size: 0.8rem;
+  line-height: 1.3;
+}
+.scoundrel-guide b,
+.scoundrel-guide strong {
+  font-weight: 900;
+}
+.scoundrel-guide .is-pixel {
+  image-rendering: pixelated;
+}
+.scoundrel-guide-section {
+  gap: 10px;
+  display: grid;
+}
+.scoundrel-guide-section h3 {
+  color: var(--sg-gold);
+  letter-spacing: 0.08em;
+  text-shadow: 2px 2px 0 var(--sg-ink);
+  text-transform: uppercase;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0 0;
+  font-size: 1.5rem;
+  font-weight: 900;
+  display: flex;
+}
+.scoundrel-guide-section h3:after {
+  content: "";
+  background: repeating-linear-gradient(90deg, var(--sg-line) 0 8px, transparent 8px 12px);
+  flex: 1;
+  height: 4px;
+}
+.scoundrel-guide-panel {
+  margin: 4px;
+  padding: 12px;
+}
+.scoundrel-guide-panel > p + *,
+.scoundrel-guide-panel > * + p {
+  margin-top: 10px;
+}
+.scoundrel-guide-note {
+  border-left: 4px solid var(--sg-gold);
+  color: #f3e6c8;
+  background: #ffd16614;
+  padding: 8px 12px;
+}
+.scoundrel-guide-card {
+  width: var(--sg-card);
+  aspect-ratio: 53/75;
+  flex: none;
+  line-height: 0;
+  display: inline-block;
+  position: relative;
+}
+.scoundrel-guide-card[data-small] {
+  width: var(--sg-card-small);
+}
+.scoundrel-guide-card-crop {
+  width: 100%;
+  height: 100%;
+  box-shadow: 4px 4px 0 var(--sg-ink);
+  display: block;
+  overflow: hidden;
+}
+.scoundrel-guide-card img {
+  width: calc(var(--sg-card) * 1.5);
+  aspect-ratio: 53/75;
+  max-width: none;
+  display: block;
+}
+.scoundrel-guide-card[data-small] .scoundrel-guide-card-crop {
+  box-shadow: 2px 2px 0 var(--sg-ink);
+}
+.scoundrel-guide-card[data-small] img {
+  width: calc(var(--sg-card-small) * 1.5);
+}
+.scoundrel-guide-card[data-mark="ok"] .scoundrel-guide-card-crop {
+  outline: 4px solid var(--sg-potion);
+}
+.scoundrel-guide-card[data-mark="no"] .scoundrel-guide-card-crop {
+  outline: 4px solid var(--sg-blood);
+}
+.scoundrel-guide-card[data-mark="no"] img {
+  filter: grayscale(0.8) brightness(0.6);
+}
+.scoundrel-guide-card[data-mark="dim"] .scoundrel-guide-card-crop {
+  opacity: 0.4;
+  box-shadow: none;
+  outline: 4px dashed var(--sg-line);
+}
+.scoundrel-guide-badge,
+.scoundrel-guide-mark {
+  border: 3px solid var(--sg-ink);
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  font-size: 0.95rem;
+  font-weight: 900;
+  line-height: 1;
+  display: grid;
+  position: absolute;
+}
+.scoundrel-guide-badge {
+  background: var(--sg-gold);
+  color: var(--sg-ink);
+  top: -12px;
+  left: -12px;
+}
+.scoundrel-guide-mark {
+  color: var(--sg-ink);
+  bottom: -12px;
+  right: -12px;
+}
+[data-mark="ok"] > .scoundrel-guide-mark {
+  background: var(--sg-potion);
+}
+[data-mark="no"] > .scoundrel-guide-mark {
+  background: var(--sg-blood);
+  color: #fff;
+}
+.scoundrel-guide-hp {
+  flex-direction: column;
+  flex: none;
+  align-items: center;
+  min-width: 64px;
+  display: inline-flex;
+}
+.scoundrel-guide-hp img {
+  width: 64px;
+  height: 64px;
+}
+.scoundrel-guide-hp b {
+  text-shadow: 2px 2px 0 var(--sg-ink);
+  margin-top: -4px;
+  font-size: 1.6rem;
+  line-height: 1;
+}
+.scoundrel-guide-hp small {
+  margin-top: 2px;
+}
+.scoundrel-guide-hp[data-tone="hurt"] b {
+  color: var(--sg-blood);
+}
+.scoundrel-guide-hp[data-tone="heal"] b {
+  color: var(--sg-potion);
+}
+.scoundrel-guide-hp[data-tone="safe"] b {
+  color: var(--sg-steel);
+}
+.scoundrel-guide-slot {
+  width: var(--sg-card);
+  aspect-ratio: 53/75;
+  border: 4px dashed var(--sg-line);
+  background: #00000059;
+  flex-direction: column;
+  flex: none;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  display: inline-flex;
+}
+.scoundrel-guide-slot img {
+  width: 48px;
+  height: 48px;
+}
+.scoundrel-guide-slot small {
+  white-space: nowrap;
+  font-weight: 800;
+}
+.scoundrel-guide-slot[data-small] {
+  aspect-ratio: auto;
+  border-width: 3px;
+  gap: 2px;
+  width: 72px;
+  height: 72px;
+}
+.scoundrel-guide-slot[data-small] img {
+  width: 32px;
+  height: 32px;
+}
+.scoundrel-guide-slot[data-small] small {
+  font-size: 0.68rem;
+}
+.scoundrel-guide-op {
+  color: var(--sg-muted);
+  flex: none;
+  font-size: 1.8rem;
+  font-weight: 900;
+  line-height: 1;
+}
+.scoundrel-guide-chip {
+  box-shadow:
+    0 -3px 0 0 #5d7590 inset,
+    3px 3px 0 0 var(--sg-ink);
+  color: #fff7e0;
+  white-space: nowrap;
+  background: #2a3a4c;
+  flex: none;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  font-weight: 900;
+  display: inline-block;
+}
+.scoundrel-guide-fan {
+  flex: none;
+  display: inline-flex;
+}
+.scoundrel-guide-fan > * + * {
+  margin-left: calc(var(--sg-card) * -0.45);
+  margin-top: 12px;
+}
+.scoundrel-guide-fan > [data-small] + [data-small] {
+  margin-top: 6px;
+  margin-left: -26px;
+}
+.scoundrel-guide-goal {
+  --panel-edge: var(--sg-blood);
+  background-color: var(--sg-panel);
+  align-items: center;
+  gap: 16px;
+  display: flex;
+}
+.scoundrel-guide-goal p {
+  font-size: 1.05rem;
+}
+.scoundrel-guide-goal-heart {
+  flex: none;
+  place-items: center;
+  display: grid;
+  position: relative;
+}
+.scoundrel-guide-goal-heart img {
+  width: 64px;
+  height: 64px;
+}
+.scoundrel-guide-goal-heart b {
+  color: #fff;
+  text-shadow: 2px 2px 0 var(--sg-ink);
+  padding-bottom: 6px;
+  font-size: 1.2rem;
+  position: absolute;
+}
+.scoundrel-guide-roles {
+  gap: 10px;
+  display: grid;
+}
+.scoundrel-guide-role {
+  --panel-edge: var(--role);
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  margin: 4px;
+  padding: 0;
+  display: grid;
+  overflow: hidden;
+}
+.scoundrel-guide-role-cards {
+  --role-card: 159px;
+  background: var(--sg-ink);
+  align-items: flex-start;
+  width: 159px;
+  height: 112px;
+  display: flex;
+  overflow: hidden;
+}
+.scoundrel-guide-role-cards img {
+  width: var(--role-card);
+  aspect-ratio: 53/75;
+  flex: none;
+}
+.scoundrel-guide-role-cards[data-count="2"] {
+  --role-card: 106px;
+}
+.scoundrel-guide-role-cards img + img {
+  margin-left: calc(159px - var(--role-card) * 2);
+  box-shadow: -4px 0 0 var(--sg-ink);
+}
+.scoundrel-guide-role figcaption {
+  gap: 4px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  display: grid;
+}
+.scoundrel-guide-role strong {
+  color: var(--role);
+  text-shadow: 2px 2px 0 var(--sg-ink);
+  font-size: 1.2rem;
+}
+.scoundrel-guide-carry {
+  text-align: center;
+  justify-items: center;
+  gap: 8px;
+  margin-left: auto;
+  display: grid;
+}
+.scoundrel-guide-stack {
+  flex: none;
+  display: inline-flex;
+}
+.scoundrel-guide-stack > * + * {
+  margin-left: -38px;
+}
+.scoundrel-guide-eq {
+  align-items: center;
+  gap: 18px;
+  display: flex;
+}
+.scoundrel-guide-eq-row {
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  display: flex;
+}
+.scoundrel-guide-eq p {
+  flex: 1;
+  margin: 0 !important;
+}
+.scoundrel-guide-blunt {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  display: flex;
+}
+.scoundrel-guide-kills,
+.scoundrel-guide-pick {
+  text-align: center;
+  justify-items: center;
+  gap: 10px;
+  max-width: 180px;
+  display: grid;
+}
+.scoundrel-guide-pick {
+  max-width: var(--sg-card);
+  padding-top: 12px;
+}
+.scoundrel-guide-pick small {
+  margin-top: 4px;
+}
+.scoundrel-guide-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  display: grid;
+}
+.scoundrel-guide-score {
+  align-content: start;
+  gap: 10px;
+  display: grid;
+}
+.scoundrel-guide-score[data-tone="win"] {
+  --panel-edge: var(--sg-potion);
+}
+.scoundrel-guide-score[data-tone="lose"] {
+  --panel-edge: var(--sg-blood);
+}
+.scoundrel-guide-score strong {
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+.scoundrel-guide-score-sum {
+  align-items: center;
+  gap: 10px;
+  min-height: 90px;
+  display: flex;
+}
+.scoundrel-guide-score-sum > b {
+  white-space: nowrap;
+  text-shadow: 2px 2px 0 var(--sg-ink);
+  font-size: 1.3rem;
+}
+.scoundrel-guide-score[data-tone="win"] .scoundrel-guide-score-sum > b {
+  color: var(--sg-potion);
+}
+.scoundrel-guide-score[data-tone="lose"] .scoundrel-guide-score-sum > b {
+  color: var(--sg-blood);
+}
+.scoundrel-guide-controls {
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+.scoundrel-guide-controls li {
+  align-items: center;
+  gap: 14px;
+  font-size: 0.95rem;
+  display: flex;
+}
+.scoundrel-guide-controls li > :first-child {
+  flex: none;
+  justify-content: center;
+  width: 72px;
+  display: flex;
+}
+@media (max-width: 640px) {
+  .scoundrel-guide {
+    --sg-card: 80px;
+    gap: 18px;
+  }
+  .scoundrel-guide-roles,
+  .scoundrel-guide-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .scoundrel-guide-eq {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .scoundrel-guide-eq-row {
+    gap: 6px;
+  }
+  .scoundrel-guide-hp {
+    min-width: 56px;
+  }
+  .scoundrel-guide-op {
+    font-size: 1.4rem;
+  }
+  .scoundrel-guide-carry {
+    margin-left: 0;
+  }
+}

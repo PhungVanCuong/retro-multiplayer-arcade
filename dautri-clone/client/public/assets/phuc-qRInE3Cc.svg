@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6da56f"/><stop offset=".5" stop-color="#2e8b57"/><stop offset="1" stop-color="#345748"/></linearGradient><pattern id="arch" width="20" height="28" patternUnits="userSpaceOnUse"><g fill="none" stroke="#1d1224" stroke-opacity="0.26" stroke-width="1.1"><path d="M2 28V12A8 8 0 0 1 18 12V28M6 28V13A4 4 0 0 1 14 13V28"/></g></pattern><radialGradient id="vig" cx="172" cy="178" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1d1224" stop-opacity="0.24"/><stop offset="1" stop-color="#1d1224" stop-opacity="0"/></radialGradient></defs>
+<rect width="192" height="192" fill="url(#wall)"/><rect width="192" height="192" fill="url(#arch)" opacity="1"/><path d="M96 98L393.1 139.8L372.2 215.2ZM96 98L332.4 282.7L276.5 337.6ZM96 98L208.4 376.2L132.6 395.8ZM96 98L54.2 395.1L-21.2 374.2ZM96 98L-88.7 334.4L-143.6 278.5ZM96 98L-182.2 210.4L-201.8 134.6ZM96 98L-201.1 56.2L-180.2 -19.2ZM96 98L-140.4 -86.7L-84.5 -141.6ZM96 98L-16.4 -180.2L59.4 -199.8ZM96 98L137.8 -199.1L213.2 -178.2ZM96 98L280.7 -138.4L335.6 -82.5ZM96 98L374.2 -14.4L393.8 61.4Z" fill="#ffd27a" fill-opacity="0.18"/><g fill="none" stroke="#ffd98a" stroke-opacity=".45" stroke-width="1.3"><circle cx="96" cy="102" r="86"/><circle cx="96" cy="102" r="92" stroke-opacity=".28"/></g><g fill="#ffe0a0"><circle cx="22" cy="12" r="170" fill-opacity="0.06"/><circle cx="22" cy="12" r="118" fill-opacity="0.08"/><circle cx="22" cy="12" r="66" fill-opacity="0.1"/></g>
+<g transform="translate(96 120) scale(1.18) translate(-96 -120)"><clipPath id="pSh"><path d="M-6 200V180C-2 166 30 158 66 154H126C162 158 194 166 198 180V200Z"/></clipPath><path d="M-6 200V180C-2 166 30 158 66 154H126C162 158 194 166 198 180V200Z" fill="#2a1e36"/><g clip-path="url(#pSh)"><path d="M116 154L198 172V200H96Z" fill="#1d1224" fill-opacity="0.32"/><path d="M-6 180C-2 166 30 158 66 154L56 162C34 168 16 178 -6 198Z" fill="#9a7ab0" fill-opacity=".26"/></g><path d="M-6 200V180C-2 166 30 158 66 154H126C162 158 194 166 198 180V200Z" fill="none" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+<clipPath id="pClip"><path d="M67 64V104C68 128 81.5 145 96 150C110.5 145 124 128 125 104V64Z"/></clipPath>
+<ellipse cx="66" cy="108" rx="5.5" ry="9" fill="#dcab7c" stroke="#1d1224" stroke-width="2.4"/>
+<ellipse cx="126" cy="108" rx="5.5" ry="9" fill="#9a6350" stroke="#1d1224" stroke-width="2.4"/>
+<path d="M82 130V172C90 182 102 182 110 172V130Z" fill="#dcab7c" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M96 130H110V172C105 179 100 181 96 181Z" fill="#1d1224" fill-opacity=".4"/>
+<path d="M67 64V104C68 128 81.5 145 96 150C110.5 145 124 128 125 104V64Z" fill="#f2cca0"/>
+<g clip-path="url(#pClip)"><path d="M101.8 64C110.5 96 107.6 134 94 154L135 154V64Z" fill="#9a6350" fill-opacity=".62"/><path d="M67 112C73 130 81 140 91 148L63 150Z" fill="#dcab7c" fill-opacity=".5"/></g>
+<path d="M67 64V104C68 128 81.5 145 96 150C110.5 145 124 128 125 104V64Z" fill="none" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+<!-- white hair at the temples -->
+<path d="M67 76C60 82 60 96 65 106L67 92Z M125 76C132 82 132 96 127 106L125 92Z" fill="#e9e3d4" stroke="#1d1224" stroke-width="1.8" stroke-linejoin="round"/>
+<g clip-path="url(#pClip)" fill="none" stroke="#7a4636" stroke-width="1.3" stroke-linecap="round" stroke-opacity=".75"><path d="M86 120C82 126 83 133 86 138M106 120C110 126 109 133 106 138"/><path d="M68 100L72 102M124 100L120 102"/><path d="M76 82Q96 78 116 82" stroke-opacity=".4"/></g>
+<path d="M68.5 90C68.2 104 70 118 77 130" fill="none" stroke="#fff0c8" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".75"/>
+<path d="M97.5 100L103.5 117Q100.5 121 94.5 120.5L96.5 111Z" fill="#9a6350" fill-opacity=".72"/><path d="M94.5 101C93 107 91.5 112 90.4 117Q93 121.5 98 121" fill="none" stroke="#1d1224" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M76.5 101Q82 96.1 87.5 101Q82 104.6 76.5 101Z" fill="#f6ead0" stroke="#1d1224" stroke-width="1.3" stroke-linejoin="round"/><circle cx="80.5" cy="100.8" r="3.1" fill="#1d1224"/><circle cx="79.5" cy="99.7" r="1" fill="#f6e6c3"/><path d="M76.2 101.2Q82 95.6 87.8 101.2" fill="none" stroke="#1d1224" stroke-width="2.1" stroke-linecap="round"/><path d="M104.5 101Q110 96.1 115.5 101Q110 104.6 104.5 101Z" fill="#f6ead0" stroke="#1d1224" stroke-width="1.3" stroke-linejoin="round"/><circle cx="108.5" cy="100.8" r="3.1" fill="#1d1224"/><circle cx="107.5" cy="99.7" r="1" fill="#f6e6c3"/><path d="M104.2 101.2Q110 95.6 115.8 101.2" fill="none" stroke="#1d1224" stroke-width="2.1" stroke-linecap="round"/>
+<!-- round wire glasses -->
+<g fill="none" stroke-linecap="round"><circle cx="82" cy="101" r="10.5" stroke="#1d1224" stroke-width="2.6"/><circle cx="110" cy="101" r="10.5" stroke="#1d1224" stroke-width="2.6"/><circle cx="82" cy="101" r="10.5" stroke="#f2b457" stroke-width="1"/><circle cx="110" cy="101" r="10.5" stroke="#f2b457" stroke-width="1"/>
+<path d="M92.4 98Q96 95.5 99.6 98" stroke="#1d1224" stroke-width="2.2"/><path d="M71.5 99L65 103M120.5 99L127 103" stroke="#1d1224" stroke-width="2"/></g>
+<circle cx="82" cy="101" r="10" fill="#cfeaf2" fill-opacity=".22"/><circle cx="110" cy="101" r="10" fill="#cfeaf2" fill-opacity=".22"/>
+<path d="M75 95Q78 92 83 91.5M103 95Q106 92 111 91.5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".8"/>
+<path d="M70 86L92 89M122 86L100 89" stroke="#e9e3d4" stroke-width="3.6" stroke-linecap="round"/>
+<!-- long drooping white moustache -->
+<path d="M96 120C89 116 79 118 73 126C68 134 67 146 66 160C73 152 80 142 87 134C91 130 94 128 96 127Z" fill="#e9e3d4" stroke="#1d1224" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M96 120C103 116 113 118 119 126C124 134 125 146 126 160C119 152 112 142 105 134C101 130 98 128 96 127Z" fill="#e9e3d4" stroke="#1d1224" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M96 121C103 117 113 119 119 126C124 134 125 146 126 160C119 152 112 142 105 134C101 130 98 128 96 127Z" fill="#1d1224" fill-opacity=".26"/>
+<path d="M84 134C80 140 77 148 74 156M108 134C112 140 115 148 118 156" fill="none" stroke="#a89f8c" stroke-width="1" stroke-linecap="round"/>
+<path d="M91 134Q96 136.5 101 134" fill="none" stroke="#6a3c30" stroke-width="1.6" stroke-linecap="round"/>
+<!-- collar of the black áo dài, inner shirt line, buttons -->
+<path d="M77 154C79 171 113 171 115 152L119 166C111 183 81 183 73 166Z" fill="#33243f" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M80 154C84 166 108 166 112 154" fill="none" stroke="#f6e6c3" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M96 168C101 169 110 162 115 152L119 166C115 172 108 177 100 179Z" fill="#1d1224" fill-opacity=".4"/>
+<path d="M79 172C72 179 62 187 52 198" fill="none" stroke="#1d1224" stroke-width="3.8" stroke-linecap="round"/><path d="M79 172C72 179 62 187 52 198" fill="none" stroke="#5a3552" stroke-width="1.6" stroke-linecap="round"/>
+<g fill="#f2b457" stroke="#1d1224" stroke-width="1.4"><circle cx="77.5" cy="174" r="2.3"/><circle cx="69" cy="181" r="2.3"/><circle cx="61" cy="188" r="2.3"/></g>
+<!-- khăn đóng: tall wrapped turban -->
+<path d="M61 76C57 57 58 40 74 33C86 28 106 28 118 33C134 40 135 57 131 76C118 82 74 82 61 76Z" fill="#2a1a34" stroke="#1d1224" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M112 30C128 36 136 54 131 76C126 78 122 79 116 80Z" fill="#1d1224" fill-opacity=".4"/>
+<g fill="none" stroke-linecap="round"><path d="M62 67Q96 77 130 67M61 58Q96 68 131 58M62 49Q96 58 130 49M66 41Q96 49 126 41" stroke="#5a3552" stroke-width="2"/><path d="M64 70C64 58 64 46 72 37" stroke="#b896d0" stroke-opacity=".5" stroke-width="1.6"/></g></g>
+<rect width="192" height="192" fill="url(#vig)"/>
+
+</svg>

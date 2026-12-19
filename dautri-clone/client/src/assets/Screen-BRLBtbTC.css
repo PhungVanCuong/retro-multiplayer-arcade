@@ -1,0 +1,48 @@
+.chess-theme {
+  --chess-white: #f2efe4;
+  --chess-black: #a99be0;
+  --duel-accent: #eef0e6;
+  --duel-ink: #1c1f26;
+  --ui-panel: #1e1e26;
+  --ui-panel-empty: #1e1e26b3;
+  --ui-field: #24242c;
+  --ui-line: #2e2e38;
+  --ui-line-strong: #454550;
+  --ui-text: #ececf1;
+  --ui-text-muted: #8f8f9d;
+  --ui-accent: var(--duel-accent);
+  --ui-ink: var(--duel-ink);
+  --ui-font: var(--font-body);
+  --ui-font-time: "JetBrains Mono", ui-monospace, monospace;
+  --ui-tile: #8d8fa0;
+  --ui-ready: #6fbf8a;
+  --ui-danger: #e8705f;
+  --ui-radius: 2px;
+  color: var(--ui-text);
+  font-family: var(--font-body);
+}
+.chess-promotion {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  display: grid;
+}
+.chess-promotion-option {
+  border: 1px solid var(--modal-border, #3d3d4c);
+  background: var(--modal-btn, #2c2c38);
+  color: var(--modal-text, #ecebf2);
+  font: inherit;
+  cursor: pointer;
+  box-shadow: none;
+  border-radius: 0;
+  justify-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 10px 4px 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  display: grid;
+}
+.chess-promotion-option:hover {
+  background: var(--modal-btn-hover, #383846);
+  border-color: #eef0e6;
+}

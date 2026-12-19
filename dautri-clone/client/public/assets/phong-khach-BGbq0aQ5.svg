@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cda371"/><stop offset=".5" stop-color="#b8875a"/><stop offset="1" stop-color="#865f4c"/></linearGradient><pattern id="flute" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0V16" fill="none" stroke="#1d1224" stroke-opacity="0.42" stroke-width="1.2"/><path d="M8 0V16" fill="none" stroke="#f2b457" stroke-opacity="0.33" stroke-width=".8"/></pattern><radialGradient id="vig" cx="172" cy="178" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1d1224" stop-opacity="0.26"/><stop offset="1" stop-color="#1d1224" stop-opacity="0"/></radialGradient>
+<pattern id="tuft" width="16" height="14" patternUnits="userSpaceOnUse"><path d="M0 7L8 0L16 7L8 14Z" fill="none" stroke="#1d1224" stroke-opacity=".42" stroke-width="1.2"/><circle cx="8" cy="7" r="1.7" fill="#f2b457" stroke="#1d1224" stroke-width=".8"/></pattern>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe8e2"/><stop offset="1" stop-color="#3d8a86"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a4a46"/><stop offset="1" stop-color="#3a2238"/></linearGradient>
+<clipPath id="mir"><circle cx="108" cy="50" r="18.5"/></clipPath>
+<clipPath id="floorClip"><rect y="150" width="192" height="42"/></clipPath>
+<clipPath id="backClip"><path d="M40 132V104C40 96 46 92 54 92H138C146 92 152 96 152 104V132Z"/></clipPath></defs>
+<rect width="192" height="192" fill="url(#wall)"/>
+<rect width="192" height="112" fill="url(#flute)"/>
+<!-- Light: the gilt mirror catches it and gives it back -->
+<g fill="#ffe0a0"><circle cx="108" cy="46" r="78" fill-opacity=".07"/><circle cx="108" cy="46" r="52" fill-opacity=".1"/></g>
+<g transform="translate(30 98) rotate(-176)"><path d="M0 0Q23 -4.6 46 0Q23 4.6 0 0Z" fill="#3d8a86" stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"/><path d="M3 0H42" stroke="#bfe8e2" stroke-opacity=".5" stroke-width="1"/></g><g transform="translate(30 98) rotate(-158)"><path d="M0 0Q26 -4.6 52 0Q26 4.6 0 0Z" fill="#2f7470" stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"/><path d="M3 0H48" stroke="#bfe8e2" stroke-opacity=".5" stroke-width="1"/></g><g transform="translate(30 98) rotate(-140)"><path d="M0 0Q29 -4.6 58 0Q29 4.6 0 0Z" fill="#25605e" stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"/><path d="M3 0H54" stroke="#bfe8e2" stroke-opacity=".5" stroke-width="1"/></g><g transform="translate(30 98) rotate(-122)"><path d="M0 0Q23 -4.6 46 0Q23 4.6 0 0Z" fill="#3d8a86" stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"/><path d="M3 0H42" stroke="#bfe8e2" stroke-opacity=".5" stroke-width="1"/></g><g transform="translate(30 98) rotate(-104)"><path d="M0 0Q26 -4.6 52 0Q26 4.6 0 0Z" fill="#2f7470" stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"/><path d="M3 0H48" stroke="#bfe8e2" stroke-opacity=".5" stroke-width="1"/></g><g transform="translate(30 98) rotate(-86)"><path d="M0 0Q29 -4.6 58 0Q29 4.6 0 0Z" fill="#25605e" stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"/><path d="M3 0H54" stroke="#bfe8e2" stroke-opacity=".5" stroke-width="1"/></g><g transform="translate(30 98) rotate(-68)"><path d="M0 0Q23 -4.6 46 0Q23 4.6 0 0Z" fill="#3d8a86" stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"/><path d="M3 0H42" stroke="#bfe8e2" stroke-opacity=".5" stroke-width="1"/></g><g transform="translate(30 98) rotate(-50)"><path d="M0 0Q26 -4.6 52 0Q26 4.6 0 0Z" fill="#2f7470" stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"/><path d="M3 0H48" stroke="#bfe8e2" stroke-opacity=".5" stroke-width="1"/></g><g transform="translate(30 98) rotate(-32)"><path d="M0 0Q29 -4.6 58 0Q29 4.6 0 0Z" fill="#25605e" stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"/><path d="M3 0H54" stroke="#bfe8e2" stroke-opacity=".5" stroke-width="1"/></g><g transform="translate(30 98) rotate(-14)"><path d="M0 0Q23 -4.6 46 0Q23 4.6 0 0Z" fill="#3d8a86" stroke="#1d1224" stroke-width="1.9" stroke-linejoin="round"/><path d="M3 0H42" stroke="#bfe8e2" stroke-opacity=".5" stroke-width="1"/></g>
+<!-- wainscot and rail -->
+<rect y="112" width="192" height="38" fill="#7e5238"/>
+<path d="M12 120H60V144H12ZM68 120H124V144H68ZM132 120H180V144H132Z" fill="none" stroke="#1d1224" stroke-opacity=".55" stroke-width="1.6"/>
+<path d="M14 122H58M70 122H122M134 122H178" stroke="#ffd98a" stroke-opacity=".35" stroke-width="1.2"/>
+<rect x="-2" y="108" width="196" height="6" fill="#e0a845" stroke="#1d1224" stroke-width="2"/>
+<!-- Deco sunburst mirror -->
+<g transform="translate(108 44) scale(.86) translate(-108 -50)"><path d="M130.8 47.2L144.9 52.2L130.1 56.3ZM130.2 56.2L141.3 66.1L126.0 64.3ZM126.1 64.2L132.6 77.6L119.2 70.1ZM119.3 70.0L120.1 85.0L110.7 72.8ZM110.8 72.8L105.8 86.9L101.7 72.1ZM101.8 72.2L91.9 83.3L93.7 68.0ZM93.8 68.1L80.4 74.6L87.9 61.2ZM88.0 61.3L73.0 62.1L85.2 52.7ZM85.2 52.8L71.1 47.8L85.9 43.7ZM85.8 43.8L74.7 33.9L90.0 35.7ZM89.9 35.8L83.4 22.4L96.8 29.9ZM96.7 30.0L95.9 15.0L105.3 27.2ZM105.2 27.2L110.2 13.1L114.3 27.9ZM114.2 27.8L124.1 16.7L122.3 32.0ZM122.2 31.9L135.6 25.4L128.1 38.8ZM128.0 38.7L143.0 37.9L130.8 47.3Z" fill="#f2b457" stroke="#1d1224" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="108" cy="50" r="24" fill="#e0a845" stroke="#1d1224" stroke-width="2.6"/>
+<circle cx="108" cy="50" r="20.5" fill="#b8791f" stroke="#1d1224" stroke-width="1.4"/>
+<circle cx="108" cy="50" r="18.5" fill="url(#glass)" stroke="#1d1224" stroke-width="1.8"/>
+<g clip-path="url(#mir)"><path d="M92 40L102 30L84 62Z M100 52L114 32L110 62Z" fill="#fff" fill-opacity=".35"/></g></g>
+<!-- floor, rug, long shadow -->
+<rect y="150" width="192" height="42" fill="url(#floor)"/>
+<path d="M18 160H174L190 192H2Z" fill="#8a3340" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M30 165H162L175 188H17Z" fill="none" stroke="#f2b457" stroke-width="1.6"/>
+<path d="M44 170H148L156 184H36Z" fill="#1d1224" fill-opacity=".18"/>
+<g clip-path="url(#floorClip)"><path d="M14 152H182L230 182H64Z" fill="#1d1224" fill-opacity=".42"/></g>
+<path d="M152 98H168L188 112V150H152Z" fill="#1d1224" fill-opacity=".3"/>
+<!-- the sofa -->
+<g transform="translate(96 154) scale(1.17) translate(-96 -154)"><path d="M40 132V104C40 96 46 92 54 92H138C146 92 152 96 152 104V132Z" fill="#8e2f3f" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<g clip-path="url(#backClip)"><rect x="36" y="88" width="120" height="48" fill="url(#tuft)"/><path d="M110 90H156V134H96Z" fill="#1d1224" fill-opacity=".32"/><path d="M40 108C42 98 48 94 58 93H80L40 118Z" fill="#ffb0a0" fill-opacity=".32"/></g>
+<path d="M40 132V104C40 96 46 92 54 92H138C146 92 152 96 152 104V132" fill="none" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M24 154V112C24 103 30 99 37 99C44 99 49 105 49 114V154Z" fill="#b24a52" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M143 154V114C143 105 148 99 155 99C162 99 168 103 168 112V154Z" fill="#8e2f3f" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M143 154V114C143 105 148 99 155 99C162 99 168 103 168 112V154Z" fill="#1d1224" fill-opacity=".28"/>
+<ellipse cx="37" cy="102" rx="11" ry="6" fill="#d4676c" stroke="#1d1224" stroke-width="2.2"/><ellipse cx="155" cy="102" rx="11" ry="6" fill="#a8404c" stroke="#1d1224" stroke-width="2.2"/>
+<path d="M46 126H146V152H46Z" fill="#a83a48" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M46 126H146L142 136H50Z" fill="#d4676c" stroke="#1d1224" stroke-width="2"/>
+<path d="M96 126V152" stroke="#1d1224" stroke-width="2"/>
+<path d="M96 136H146V152H96Z" fill="#1d1224" fill-opacity=".26"/>
+<g fill="#f2b457" stroke="#1d1224" stroke-width="1.2"><circle cx="36" cy="132" r="1.8"/><circle cx="36" cy="140" r="1.8"/><circle cx="156" cy="132" r="1.8"/><circle cx="156" cy="140" r="1.8"/><circle cx="32" cy="157" r="3.6"/><circle cx="160" cy="157" r="3.6"/><circle cx="62" cy="156" r="3.2"/><circle cx="130" cy="156" r="3.2"/></g>
+<!-- cushions -->
+<path d="M56 110L76 106L80 126L60 130Z" fill="#f1dfb8" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" /><path d="M62 116L74 114" stroke="#c9a46c" stroke-width="1.4"/>
+<path d="M114 112L136 112L134 130L114 130Z" fill="#2f7470" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" /><path d="M124 116L128 121L124 126L120 121Z" fill="#f2b457" stroke="#1d1224" stroke-width="1"/></g>
+<rect width="192" height="192" fill="url(#vig)"/>
+
+</svg>

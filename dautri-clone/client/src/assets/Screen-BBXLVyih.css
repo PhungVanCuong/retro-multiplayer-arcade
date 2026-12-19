@@ -1,0 +1,345 @@
+.caro-theme {
+  --caro-desk: #15171b;
+  --caro-panel: #1e1e26;
+  --caro-field: #24242c;
+  --caro-line: #2e2e38;
+  --caro-line-strong: #454550;
+  --caro-text: #ececf1;
+  --caro-text-muted: #8f8f9d;
+  --caro-paper: #eef0e6;
+  --caro-ink: #1c1f26;
+  --caro-x: #e0574d;
+  --caro-o: #9187e0;
+  --caro-ready: #6fbf8a;
+  --caro-danger: #e8705f;
+  --caro-font: var(--font-body);
+  --caro-radius: 2px;
+  --ui-panel: var(--caro-panel);
+  --ui-panel-empty: #1e1e26b3;
+  --ui-tile: #8d8fa0;
+  --ui-field: var(--caro-field);
+  --ui-line: var(--caro-line);
+  --ui-line-strong: var(--caro-line-strong);
+  --ui-text: var(--caro-text);
+  --ui-text-muted: var(--caro-text-muted);
+  --ui-accent: var(--caro-paper);
+  --ui-ink: var(--caro-ink);
+  --ui-font: var(--caro-font);
+  --ui-ready: var(--caro-ready);
+  --ui-danger: var(--caro-danger);
+  --ui-font-time: "JetBrains Mono", ui-monospace, monospace;
+  --ui-radius: var(--caro-radius);
+  --lobby-muted: var(--caro-text-muted);
+  --lobby-me: #ffd24a;
+  --lobby-line: var(--caro-line-strong);
+  --lobby-panel: var(--caro-panel);
+  --lobby-text: var(--caro-text);
+  --lobby-accent: var(--caro-paper);
+  --lobby-accent-ink: var(--caro-ink);
+  --lobby-table: #15171bc7;
+  --roster-ready: var(--caro-ready);
+  color: var(--caro-text);
+  font-family: var(--caro-font);
+  font-size: 0.92rem;
+}
+.caro-stage {
+  background: var(--caro-paper);
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.caro-board,
+.caro-board canvas {
+  touch-action: none;
+}
+.caro-board canvas {
+  image-rendering: pixelated;
+}
+.caro-theme .seat-card,
+.caro-theme .caro-hud-turn,
+.caro-theme .caro-action-bar {
+  border-radius: 10px;
+}
+.caro-overlays {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+.caro-overlays > * {
+  pointer-events: auto;
+}
+.caro-hud.is-dimmed {
+  opacity: 0.45;
+  filter: brightness(0.7);
+}
+.caro-hud {
+  pointer-events: none;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  width: min(100% - 16px, 620px);
+  display: grid;
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translate(-50%);
+}
+.caro-hud > * {
+  pointer-events: auto;
+}
+.caro-player-slot {
+  min-width: 0;
+  position: relative;
+}
+.caro-player-card {
+  background: var(--caro-panel);
+  min-width: 0;
+  color: var(--caro-text);
+  border-radius: 4px;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  display: flex;
+}
+.caro-player-card.is-right {
+  text-align: right;
+  flex-direction: row-reverse;
+}
+.caro-player-card[data-empty] {
+  opacity: 0.72;
+}
+.caro-player-avatar {
+  background: #ffffff14;
+  border-radius: 4px;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  font-weight: 700;
+  display: grid;
+  overflow: hidden;
+}
+.caro-player-avatar img {
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}
+.caro-player-body {
+  flex: 1;
+  gap: 3px;
+  min-width: 0;
+  display: grid;
+}
+.caro-player-detail {
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  min-height: 16px;
+  display: flex;
+}
+.caro-player-card.is-right .caro-player-detail {
+  flex-direction: row-reverse;
+}
+.caro-player-name {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  overflow: hidden;
+}
+.caro-player-name.is-me {
+  color: #ffd24a;
+}
+.caro-player-clock {
+  color: var(--caro-paper);
+  font-family: var(--ui-font-time);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.caro-player-card[data-away] .caro-player-avatar {
+  opacity: 0.4;
+}
+.caro-player-away[data-waiting] {
+  color: #f0b35e;
+}
+.caro-player-away {
+  color: var(--caro-danger);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.caro-player-clock[data-urgent] {
+  color: var(--caro-danger);
+}
+.caro-player-detail img {
+  object-fit: contain;
+  width: 16px;
+  height: 16px;
+  image-rendering: pixelated;
+}
+.caro-player-detail small {
+  color: var(--caro-text-muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.72rem;
+  overflow: hidden;
+}
+.caro-hud-turn {
+  border-radius: var(--caro-radius);
+  background: var(--caro-panel);
+  text-align: center;
+  align-content: center;
+  justify-items: center;
+  gap: 2px;
+  min-width: 9rem;
+  min-height: 5.2rem;
+  padding: 8px 16px;
+  display: grid;
+}
+.caro-hud-turn-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.caro-hud-turn[data-mine] .caro-hud-turn-label {
+  color: var(--caro-paper);
+}
+.caro-hud-rules {
+  color: var(--caro-text-muted);
+  font-size: 0.74rem;
+}
+.caro-hud--bottom {
+  display: grid;
+  position: static;
+}
+.caro-action-bar {
+  box-sizing: border-box;
+  border-radius: var(--caro-radius);
+  background: var(--caro-panel);
+  justify-self: center;
+  align-items: center;
+  gap: 14px;
+  max-width: 100%;
+  min-height: 62px;
+  padding: 10px;
+  display: flex;
+}
+.caro-action-bar[data-empty] {
+  visibility: hidden;
+}
+.caro-action-text {
+  align-content: center;
+  gap: 1px;
+  min-width: 0;
+  min-height: 42px;
+  display: grid;
+}
+.caro-action-error {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--caro-danger);
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  overflow: hidden;
+}
+.caro-action-bar .game-btn {
+  width: auto;
+  min-width: 9rem;
+}
+.caro-action-hint {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.caro-action-bar.is-choosing {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  display: grid;
+}
+.caro-action-bar.is-choosing .caro-action-text {
+  text-align: center;
+  grid-column: 1/-1;
+  min-height: 0;
+}
+.caro-action-bar.is-choosing .game-btn {
+  white-space: nowrap;
+  width: 100%;
+  min-width: 0;
+  padding-inline: 12px;
+}
+.caro-theme :focus-visible {
+  outline: 2px solid var(--caro-paper);
+  outline-offset: 2px;
+}
+@media (max-width: 700px) {
+  .caro-hud {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 6px;
+    width: calc(100% - 16px);
+    top: 8px;
+    left: 50%;
+    right: auto;
+  }
+  .caro-hud-turn {
+    min-width: 0;
+    min-height: 4.2rem;
+    padding: 6px 10px;
+  }
+  .caro-hud-turn-label,
+  .caro-hud-rules {
+    font-size: 0.7rem;
+  }
+  .caro-hud--top,
+  .caro-hud--bottom {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .caro-action-bar {
+    gap: 10px;
+    min-height: 54px;
+    padding: 8px;
+  }
+  .caro-action-text {
+    min-height: 38px;
+  }
+  .caro-action-bar .game-btn {
+    white-space: nowrap;
+    flex: none;
+    min-width: 0;
+    padding-inline: 12px;
+  }
+  .caro-action-text {
+    flex: 1 1 0;
+  }
+  .caro-action-error {
+    font-size: 0.74rem;
+  }
+}
+.caro-bottom-app {
+  z-index: 5;
+  pointer-events: none;
+  gap: 6px;
+  display: grid;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+.caro-bottom-app > * {
+  pointer-events: auto;
+}
+.caro-bottom-app .caro-hud--bottom {
+  width: auto;
+  margin: 0 8px;
+  transform: none;
+}
+.caro-bottom-app .game-dock {
+  padding: 5px 8px;
+}
+.caro-hud--top,
+.caro-bottom-app .caro-hud--bottom {
+  grid-template-columns: minmax(0, 1fr);
+}
+.caro-bottom-app .caro-hud--bottom.is-dimmed {
+  visibility: hidden;
+}

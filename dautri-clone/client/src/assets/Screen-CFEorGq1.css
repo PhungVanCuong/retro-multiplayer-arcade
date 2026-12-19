@@ -1,0 +1,66 @@
+.ccn-screen {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.ccn-table {
+  --ui-panel: #182a36;
+  --ui-panel-empty: #182a36b3;
+  --ui-tile: #5d8598;
+  --ui-field: #1f3644;
+  --ui-line: #2c4a5a;
+  --ui-line-strong: #43697c;
+  --ui-text: #eef3ea;
+  --ui-text-muted: #a7bcb6;
+  --ui-accent: #f2c23a;
+  --ui-ink: #10181e;
+  --ui-font: var(--font-body);
+  --ui-ready: #7ee08a;
+  --ui-danger: #ff6b5a;
+  --ui-font-time: "JetBrains Mono", ui-monospace, monospace;
+  --ui-radius: 10px;
+  background: #12202a;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.ccn-canvas {
+  position: absolute;
+  inset: 0;
+}
+.ccn-seat-slot {
+  pointer-events: none;
+  position: absolute;
+}
+.ccn-seat-slot .seat-card-name {
+  -webkit-line-clamp: 2;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  line-height: 1.2;
+  display: -webkit-box;
+}
+.ccn-seat-slot[data-gone] {
+  filter: grayscale();
+  opacity: 0.45;
+}
+.ccn-seat-slot[data-corner="2"] .seat-card-bubble,
+.ccn-seat-slot[data-corner="3"] .seat-card-bubble {
+  top: auto;
+  bottom: calc(100% + 10px);
+}
+.ccn-seat-slot[data-corner="2"] .seat-card-bubble:before,
+.ccn-seat-slot[data-corner="3"] .seat-card-bubble:before {
+  border-width: 9px 8px 0;
+  border-color: var(--chat-bubble-ink) transparent transparent;
+  top: 100%;
+  bottom: auto;
+}
+.ccn-seat-slot[data-corner="2"] .seat-card-bubble:after,
+.ccn-seat-slot[data-corner="3"] .seat-card-bubble:after {
+  border-width: 6px 5px 0;
+  border-color: var(--chat-bubble) transparent transparent;
+  top: calc(100% - 3px);
+  bottom: auto;
+}

@@ -1,0 +1,120 @@
+.table-seat-slot {
+  width: max-content;
+  max-width: 100%;
+}
+.table-seat {
+  border-radius: var(--ui-radius, 6px);
+  background: color-mix(in srgb, var(--ui-panel, #1e1e26) 88%, transparent);
+  min-width: 0;
+  max-width: 100%;
+  color: var(--ui-text, #e9e7e2);
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px 3px 3px;
+  transition: background-color 0.16s;
+  display: grid;
+  position: relative;
+  overflow: hidden;
+}
+.table-seat[data-has-clock] {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+}
+.table-seat[data-active] {
+  background: color-mix(
+    in srgb,
+    var(--seat-color) 18%,
+    color-mix(in srgb, var(--ui-panel, #1e1e26) 94%, transparent)
+  );
+}
+.table-seat-avatar {
+  background: #ffffff14;
+  border-radius: 4px;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  font-weight: 800;
+  display: grid;
+  overflow: hidden;
+}
+.table-seat-avatar img {
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}
+.table-seat-text {
+  gap: 1px;
+  min-width: 0;
+  line-height: 1.15;
+  display: grid;
+}
+.table-seat-name {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 0.8rem;
+  overflow: hidden;
+}
+.table-seat[data-you] .table-seat-name {
+  color: var(--ui-accent, #f2c23a);
+}
+.table-seat-sub {
+  min-width: 0;
+  color: var(--ui-text-muted, #a9b6cf);
+  white-space: nowrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  display: flex;
+}
+.table-seat-clock {
+  background: var(--ui-accent, #eef0e6);
+  color: var(--ui-ink, #1c1f26);
+  font: 800 0.7rem var(--ui-font-time, ui-monospace, monospace);
+  white-space: nowrap;
+  border-radius: 3px;
+  align-self: center;
+  padding: 0 5px;
+}
+.table-seat-clock[data-urgent] {
+  background: var(--ui-danger, #e8705f);
+  color: #fff;
+}
+.table-seat-away {
+  color: var(--ui-danger, #e8705f);
+}
+.table-seat-away[data-waiting] {
+  color: #f0b35e;
+}
+.table-seat[data-away] {
+  opacity: 0.75;
+}
+@media (max-width: 700px) {
+  .table-seat {
+    gap: 5px;
+    padding: 2px 6px 2px 2px;
+  }
+  .table-seat-avatar {
+    width: 26px;
+    height: 26px;
+  }
+  .table-seat-name {
+    font-size: 0.72rem;
+  }
+  .table-seat-sub {
+    font-size: 0.64rem;
+  }
+  .table-seat[data-has-clock] {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .table-seat-clock {
+    text-align: center;
+    width: 26px;
+    padding: 0;
+    font-size: 0.58rem;
+    line-height: 1.35;
+    position: absolute;
+    bottom: 4px;
+    left: 2px;
+  }
+}

@@ -1,0 +1,321 @@
+.bs-guide {
+  --g-ink: #0e1a26;
+  --g-panel: #16283a;
+  --g-panel-light: #1f3850;
+  --g-line: #2f5274;
+  --g-text: #ececf1;
+  --g-muted: #9fb3c6;
+  --g-paper: #cfe6f5;
+  --g-hit: #e0574d;
+  --g-aim: #8fd3ff;
+  --c: 30px;
+  color: var(--g-text);
+  gap: 22px;
+  padding: 4px;
+  line-height: 1.4;
+}
+.modal:has(> .modal-body > .bs-guide) {
+  max-width: 760px;
+  max-height: min(92dvh, 940px);
+}
+.modal:has(> .modal-body > .bs-guide) > .modal-header {
+  display: none;
+}
+.modal-body:has(> .bs-guide) {
+  overflow-x: hidden;
+}
+.bs-guide p,
+.bs-guide ol {
+  margin: 0;
+}
+.bs-guide b {
+  color: var(--g-paper);
+}
+.bs-guide small {
+  color: var(--g-muted);
+  font-size: 0.8rem;
+}
+.bs-guide img {
+  image-rendering: pixelated;
+}
+.bs-guide-heading {
+  border: 4px solid var(--g-paper);
+  box-shadow: 0 6px 0 var(--g-ink);
+  text-align: center;
+  background:
+    radial-gradient(at 50% 130%, #e0574d4d, #0000 60%),
+    repeating-linear-gradient(0deg, #0000 0 23px, #cfe6f51a 23px 24px),
+    repeating-linear-gradient(90deg, #0000 0 23px, #cfe6f51a 23px 24px), #10314d;
+  border-radius: 6px;
+  padding: 16px 18px 18px;
+}
+.bs-guide-heading > span {
+  color: var(--g-aim);
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+.bs-guide-heading h2 {
+  color: var(--g-paper);
+  letter-spacing: 0.08em;
+  text-shadow: 3px 3px #7d2a24;
+  margin: 4px 0 6px;
+  font-size: clamp(2.1rem, 7vw, 3.4rem);
+  line-height: 1;
+}
+.bs-guide-heading p {
+  font-size: 0.95rem;
+}
+.bs-guide-heading b {
+  color: var(--g-hit);
+}
+.bs-guide-section {
+  gap: 10px;
+  display: grid;
+}
+.bs-guide-section h3 {
+  color: var(--g-paper);
+  text-transform: uppercase;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  font-size: 1.15rem;
+  display: flex;
+}
+.bs-guide-section h3 span {
+  border: 3px solid var(--g-aim);
+  background: var(--g-ink);
+  width: 32px;
+  height: 32px;
+  color: var(--g-aim);
+  border-radius: 50%;
+  flex: none;
+  place-items: center;
+  font-size: 0.8rem;
+  display: grid;
+}
+.bs-guide-section h3:after {
+  content: "";
+  background: repeating-linear-gradient(90deg, var(--g-line) 0 8px, transparent 8px 12px);
+  flex: 1;
+  height: 4px;
+}
+.bs-guide-panel {
+  padding: 12px;
+}
+.bs-guide-row {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px 18px;
+  display: flex;
+}
+.bs-guide-steps {
+  flex: 240px;
+  gap: 8px;
+  padding-left: 20px;
+  font-size: 0.9rem;
+  display: grid;
+}
+.bs-guide-steps li::marker {
+  color: var(--g-aim);
+  font-weight: 900;
+}
+.bs-guide-note {
+  color: var(--g-muted);
+  font-size: 0.88rem;
+}
+.bs-guide-tag {
+  color: var(--g-aim);
+  letter-spacing: 0.1em;
+  border-radius: 999px;
+  justify-self: start;
+  padding: 2px 8px;
+  font-size: 0.72rem;
+  font-weight: 900;
+}
+.bs-guide-swatch {
+  vertical-align: -2px;
+  border-radius: 2px;
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+}
+.bs-guide-swatch.is-bad {
+  outline: 2px solid var(--g-hit);
+  background: #e0574db3;
+}
+.bs-guide-swatch.is-aim {
+  outline: 2px solid var(--g-aim);
+  box-shadow: inset 0 0 6px var(--g-aim);
+}
+.bs-guide-waters {
+  width: calc(var(--n) * var(--c));
+  aspect-ratio: 1;
+  border: 3px solid var(--g-paper);
+  background-size: calc(10 * var(--c));
+  box-shadow: 0 4px 0 var(--g-ink);
+  image-rendering: pixelated;
+  flex: none;
+  position: relative;
+}
+.bs-guide-waters:before {
+  content: "";
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 calc(var(--c) - 1px),
+      #cfe6f538 calc(var(--c) - 1px) var(--c)
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 calc(var(--c) - 1px),
+      #cfe6f538 calc(var(--c) - 1px) var(--c)
+    );
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+.bs-guide-waters > * {
+  position: absolute;
+}
+.bs-guide-ship {
+  height: var(--c);
+}
+.bs-guide-ship img {
+  width: 100%;
+  height: 100%;
+}
+.bs-guide-ship[data-vertical] {
+  transform-origin: 0 0;
+  rotate: 90deg;
+}
+.bs-guide-ship[data-bad]:after {
+  content: "";
+  outline: 2px solid var(--g-hit);
+  background: #e0574d8c;
+  position: absolute;
+  inset: 0;
+}
+.bs-guide-cell {
+  width: var(--c);
+  height: var(--c);
+}
+.bs-guide-hit {
+  vertical-align: middle;
+  display: inline-block;
+  position: relative;
+}
+.bs-guide-hit img,
+.bs-guide-hit i {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.bs-guide-hit i {
+  image-rendering: pixelated;
+  background-position: 0 0;
+  background-size: 800% 100%;
+}
+.bs-guide-aim {
+  width: var(--c);
+  height: var(--c);
+  outline: 3px solid var(--g-aim);
+  outline-offset: -3px;
+  box-shadow: inset 0 0 10px var(--g-aim);
+  animation: 1s ease-in-out infinite alternate bs-guide-aim;
+}
+@keyframes bs-guide-aim {
+  to {
+    box-shadow: inset 0 0 2px var(--g-aim);
+  }
+}
+.bs-guide-badge {
+  border: 2px solid var(--g-ink);
+  background: var(--g-aim);
+  width: 22px;
+  height: 22px;
+  color: var(--g-ink);
+  border-radius: 50%;
+  place-items: center;
+  font-size: 0.8rem;
+  font-weight: 900;
+  display: grid;
+  translate: 60% -60%;
+}
+.bs-guide-fleets {
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 10px;
+  display: grid;
+}
+.bs-guide-fleet {
+  --c: 22px;
+  grid-template-columns: calc(5 * var(--c)) 1fr auto;
+  align-items: center;
+  gap: 8px 12px;
+  display: grid;
+}
+.bs-guide-fleet.is-on {
+  border-color: var(--g-aim);
+}
+.bs-guide-fleet > .bs-guide-tag {
+  grid-column: 1/-1;
+}
+.bs-guide-fleet-head {
+  border-bottom: 2px solid var(--g-line);
+  color: var(--g-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+.bs-guide-fleet-head.is-end,
+.bs-guide-fleet-ship > b {
+  text-align: right;
+}
+.bs-guide-fleet-ship {
+  display: contents;
+}
+.bs-guide-fleet-ship img {
+  height: var(--c);
+}
+.bs-guide-fleet-ship > b {
+  color: var(--g-aim);
+  white-space: nowrap;
+  font-size: 0.85rem;
+}
+.bs-guide-legend,
+.bs-guide-turns {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  display: flex;
+}
+.bs-guide-legend > span,
+.bs-guide-turn {
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  display: flex;
+}
+.bs-guide-legend-wreck {
+  width: calc(2 * var(--c));
+  height: var(--c);
+}
+.bs-guide-turn > b {
+  font-size: 1rem;
+}
+.bs-guide-rules {
+  gap: 10px;
+  display: grid;
+}
+.bs-guide-rule {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px 12px;
+  font-size: 0.9rem;
+  display: flex;
+}

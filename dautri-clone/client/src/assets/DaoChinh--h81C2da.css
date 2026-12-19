@@ -1,0 +1,642 @@
+.dao-chinh-theme {
+  --dao-chinh-floor: #170a08;
+  --dao-chinh-panel: #2a120e;
+  --dao-chinh-field: #361a14;
+  --dao-chinh-line: #5a2a1e;
+  --dao-chinh-line-strong: #8a4a2a;
+  --dao-chinh-text: #fbecd4;
+  --dao-chinh-text-muted: #cfae8a;
+  --dao-chinh-gold: #ffd166;
+  --dao-chinh-red: #c8282a;
+  --dao-chinh-ink: #1a0c0a;
+  --dao-chinh-ready: #7be0a0;
+  --dao-chinh-danger: #ff6b5a;
+  --ui-panel: var(--dao-chinh-panel);
+  --ui-panel-empty: #2a120eb3;
+  --ui-tile: #8a5a3e;
+  --ui-field: var(--dao-chinh-field);
+  --ui-line: var(--dao-chinh-line);
+  --ui-line-strong: var(--dao-chinh-line-strong);
+  --ui-text: var(--dao-chinh-text);
+  --ui-text-muted: var(--dao-chinh-text-muted);
+  --ui-accent: var(--dao-chinh-gold);
+  --ui-ink: var(--dao-chinh-ink);
+  --ui-font: var(--font-body);
+  --ui-ready: var(--dao-chinh-ready);
+  --ui-danger: var(--dao-chinh-danger);
+  --ui-font-time: "JetBrains Mono", ui-monospace, monospace;
+  --ui-radius: 10px;
+  --lobby-table: #170a08e6;
+  --lobby-panel: var(--dao-chinh-panel);
+  --lobby-line: var(--dao-chinh-line-strong);
+  --lobby-text: var(--dao-chinh-text);
+  --lobby-muted: var(--dao-chinh-text-muted);
+  --lobby-me: var(--dao-chinh-gold);
+  --lobby-accent: var(--dao-chinh-gold);
+  --lobby-accent-ink: var(--dao-chinh-ink);
+}
+.dao-chinh-stage {
+  background: var(--dao-chinh-floor);
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.dao-chinh-board,
+.dao-chinh-board canvas {
+  touch-action: none;
+}
+.dao-chinh-overlays {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+.dao-chinh-overlays > * {
+  pointer-events: auto;
+}
+.dao-chinh-seats {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+.dao-chinh-seat {
+  z-index: 4;
+  pointer-events: auto;
+  max-width: 180px;
+  transition:
+    filter 0.5s,
+    opacity 0.5s,
+    transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+  position: absolute;
+  transform: translate(-50%);
+}
+.dao-chinh-seat[data-place="side"] {
+  transform: translateY(-50%);
+}
+.dao-chinh-seat[data-dim] {
+  filter: brightness(0.55);
+}
+.dao-chinh-seat[data-aside] {
+  filter: brightness(0.72);
+}
+.dao-chinh-seat[data-out] {
+  filter: grayscale() brightness(0.7);
+  opacity: 0.75;
+}
+.dao-chinh-seat[data-passed] {
+  opacity: 0.8;
+}
+.dao-chinh-seat[data-turn] .table-seat {
+  animation: 1.2s ease-in-out infinite dao-chinh-turn;
+}
+@keyframes dao-chinh-turn {
+  0%,
+  to {
+    filter: brightness();
+    box-shadow: 0 0 #ffd16600;
+  }
+  50% {
+    filter: brightness(1.35);
+    box-shadow:
+      0 0 0 3px #ffd16699,
+      0 0 20px 4px #ffd1668c;
+  }
+}
+.dao-chinh-aim {
+  color: inherit;
+  font: inherit;
+  cursor: crosshair;
+  background: 0 0;
+  border: 0;
+  border-radius: 12px;
+  padding: 0;
+  animation: 1.1s ease-in-out infinite dao-chinh-aim;
+  display: block;
+}
+:is(.dao-chinh-aim:hover, .dao-chinh-aim:focus-visible) {
+  outline: 2px solid var(--dao-chinh-gold);
+  outline-offset: 2px;
+  animation: none;
+  transform: translateY(-3px) scale(1.04);
+}
+@keyframes dao-chinh-aim {
+  50% {
+    box-shadow:
+      0 0 0 3px #ffd1668c,
+      0 0 18px #ffd16673;
+  }
+}
+.dao-chinh-claim-column {
+  z-index: 5;
+  pointer-events: none;
+  justify-items: center;
+  gap: 12px;
+  width: max-content;
+  display: grid;
+  position: absolute;
+  transform: translate(-50%);
+}
+.dao-chinh-claim {
+  --claim-color: var(--dao-chinh-gold);
+  border: 1px solid color-mix(in srgb, var(--claim-color) 35%, transparent);
+  border-left: 3px solid var(--claim-color);
+  max-width: 240px;
+  color: var(--dao-chinh-text);
+  pointer-events: none;
+  background: #1a0c0ae0;
+  border-radius: 8px;
+  gap: 1px;
+  padding: 7px 14px 8px 12px;
+  line-height: 1.25;
+  transition: opacity 0.25s;
+  animation: 0.28s ease-out both dao-chinh-claim-in;
+  display: grid;
+  box-shadow: 0 6px 18px #0006;
+}
+.dao-chinh-claim[data-side] {
+  z-index: 5;
+  box-sizing: border-box;
+  max-width: none;
+  animation-name: dao-chinh-claim-beside;
+  position: absolute;
+  transform: translateY(-50%);
+}
+.dao-chinh-claim[data-hidden] {
+  opacity: 0;
+}
+.dao-chinh-claim-title {
+  color: var(--claim-color);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 1.05rem;
+  font-weight: 900;
+}
+.dao-chinh-claim-doing {
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+.dao-chinh-claim-effect {
+  color: var(--dao-chinh-text-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+@keyframes dao-chinh-claim-in {
+  0% {
+    opacity: 0;
+    translate: 0 -6px;
+  }
+}
+@keyframes dao-chinh-claim-beside {
+  0% {
+    opacity: 0;
+    translate: -10px;
+  }
+}
+.dao-chinh-answer {
+  pointer-events: auto;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: calc(100vw - 24px);
+  animation: 0.24s ease-out 0.12s both dao-chinh-claim-in;
+  display: flex;
+}
+.dao-chinh-answer button {
+  min-width: 112px;
+  height: 40px;
+  font: 900 0.95rem var(--font-body);
+  white-space: nowrap;
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 0 18px;
+  transition:
+    filter 0.12s,
+    transform 0.12s,
+    border-color 0.12s;
+}
+:is(.dao-chinh-answer button:hover, .dao-chinh-answer button:focus-visible) {
+  transform: translateY(-2px);
+}
+.dao-chinh-answer button:active {
+  transform: translateY(1px);
+}
+.dao-chinh-answer-doubt {
+  color: #fff2d8;
+  text-transform: uppercase;
+  background: #a81c18;
+  border: 1px solid #ffd166b3;
+  box-shadow: 0 3px #5a0c0a;
+}
+.dao-chinh-answer-doubt:hover {
+  filter: brightness(1.12);
+}
+.dao-chinh-answer-pass {
+  border: 1px solid var(--dao-chinh-line-strong);
+  color: var(--dao-chinh-text);
+  background: #1a0c0ad9;
+}
+:is(.dao-chinh-answer-pass:hover, .dao-chinh-answer-pass:focus-visible) {
+  border-color: var(--dao-chinh-gold);
+}
+.dao-chinh-answer-block {
+  border: 1px solid var(--claim-color, #7cc7ff);
+  background: color-mix(in srgb, var(--claim-color, #7cc7ff) 22%, #1a0c0ae6);
+  color: var(--dao-chinh-text);
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+  box-shadow: 0 3px #00000073;
+}
+.dao-chinh-answer-block img {
+  image-rendering: pixelated;
+}
+.dao-chinh-answer-block:hover {
+  filter: brightness(1.15);
+}
+.dao-chinh-action-bar {
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  display: flex;
+}
+.dao-chinh-action-bar .game-btn {
+  flex: none;
+}
+.dao-chinh-function-button {
+  min-width: 10rem;
+}
+.dao-chinh-function-grid {
+  font-size: 0.86rem;
+}
+.dao-chinh-function-head,
+.dao-chinh-function-item {
+  grid-template-columns: 48px minmax(110px, 0.8fr) minmax(170px, 1.35fr) minmax(125px, 1fr);
+  align-items: center;
+  gap: 10px;
+  display: grid;
+}
+.dao-chinh-function-head {
+  border-bottom: 1px solid var(--modal-border);
+  color: var(--modal-text-muted);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0 0 7px;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.dao-chinh-function-head span:first-child {
+  text-align: center;
+}
+.dao-chinh-function-list {
+  display: grid;
+}
+.dao-chinh-function-item {
+  border-bottom: 1px solid var(--modal-rule);
+  padding: 10px 0;
+}
+.dao-chinh-function-item:last-child {
+  border-bottom: 0;
+}
+.dao-chinh-function-source {
+  color: var(--modal-text-muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+.dao-chinh-function-blocker-label {
+  color: var(--modal-text-muted);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  display: none;
+}
+.dao-chinh-function-icon {
+  object-fit: contain;
+  image-rendering: pixelated;
+  margin: auto;
+  display: block;
+}
+.dao-chinh-function-effect,
+.dao-chinh-function-coins {
+  align-items: center;
+  gap: 5px;
+  display: inline-flex;
+}
+.dao-chinh-function-coins {
+  flex: none;
+  font-weight: 700;
+}
+.dao-chinh-function-coins.is-gain {
+  color: var(--dao-chinh-ready, #7be0a0);
+}
+.dao-chinh-function-coins.is-cost {
+  color: var(--dao-chinh-danger, #ff6b5a);
+}
+.dao-chinh-function-coins img,
+.dao-chinh-function-coin-inline {
+  object-fit: contain;
+  image-rendering: pixelated;
+  vertical-align: middle;
+}
+.dao-chinh-function-coin-inline {
+  margin: 0 2px;
+}
+@media (max-width: 700px) {
+  .dao-chinh-seat {
+    max-width: 124px;
+  }
+  .dao-chinh-answer button {
+    min-width: 96px;
+    height: 38px;
+    padding: 0 12px;
+    font-size: 0.88rem;
+  }
+  .dao-chinh-function-button {
+    white-space: nowrap;
+    min-width: 0;
+    padding-inline: 10px;
+    font-size: 0.9rem;
+  }
+  .dao-chinh-function-full {
+    display: none;
+  }
+  .dao-chinh-function-button:has(.dao-chinh-function-full):after {
+    content: "Chức năng";
+  }
+  .dao-chinh-function-head {
+    display: none;
+  }
+  .dao-chinh-function-item {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 5px 10px;
+  }
+  .dao-chinh-function-icon {
+    grid-row: span 3;
+  }
+  .dao-chinh-function-blocker-label {
+    display: inline;
+  }
+}
+.dao-chinh-guide {
+  overflow-wrap: break-word;
+  grid-template-columns: minmax(0, 1fr);
+}
+.dao-chinh-guide-title {
+  text-align: center;
+  gap: 4px;
+  margin: 4px 0 2px;
+  font-weight: 900;
+  line-height: 1.15;
+}
+.dao-chinh-guide-pixel {
+  image-rendering: pixelated;
+  flex: none;
+}
+.dao-chinh-guide-card {
+  border-radius: 3px;
+  box-shadow: 0 2px #0006;
+}
+.dao-chinh-guide-card.is-glow {
+  box-shadow:
+    0 0 0 2px #ffd166,
+    0 0 16px #ffd166b3;
+}
+.dao-chinh-guide-card.is-broken {
+  filter: grayscale(0.6) brightness(0.8);
+  transform: rotate(-8deg);
+  box-shadow:
+    0 0 0 2px #ff6b5a,
+    0 0 14px #ff6b5a99;
+}
+.dao-chinh-guide-card.is-ringed {
+  box-shadow: 0 0 0 2px #e0302a;
+}
+.dao-chinh-guide p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+.dao-chinh-guide-note {
+  color: #e8dcc4;
+  background: #ffffff0a;
+  border-left: 3px solid #f0c76a;
+  padding: 6px 10px;
+  margin-top: 8px !important;
+}
+.dao-chinh-guide-muted {
+  color: #a8a3b8;
+  font-size: 0.82rem;
+}
+.dao-chinh-guide-start {
+  align-items: center;
+  gap: 12px;
+  display: flex;
+}
+.dao-chinh-guide-fan {
+  flex: none;
+  display: inline-flex;
+}
+.dao-chinh-guide-fan img + img {
+  margin-left: -16px;
+  transform: rotate(8deg);
+}
+.dao-chinh-guide-coins {
+  flex: none;
+  gap: 2px;
+  display: inline-flex;
+}
+.dao-chinh-guide-roles {
+  grid-template-columns: repeat(auto-fill, minmax(min(140px, 100%), 1fr));
+  gap: 8px;
+  display: grid;
+}
+.dao-chinh-guide-role {
+  background: #ffffff0a;
+  gap: 8px;
+  margin: 0;
+  padding: 6px;
+  display: flex;
+}
+.dao-chinh-guide-copies {
+  flex: none;
+  align-self: start;
+  position: relative;
+}
+.dao-chinh-guide-copies b {
+  color: #f4d98a;
+  background: #1a1410;
+  border: 1px solid #e8c060;
+  border-radius: 4px;
+  padding: 0 4px;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+}
+.dao-chinh-guide-role figcaption {
+  align-content: start;
+  gap: 2px;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  display: grid;
+}
+.dao-chinh-guide-role strong {
+  color: var(--role);
+  filter: brightness(1.3);
+  font-size: 0.9rem;
+}
+.dao-chinh-guide-block {
+  color: #a8c8f0;
+}
+.dao-chinh-guide-table {
+  table-layout: fixed;
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.85rem;
+}
+.dao-chinh-guide-table th {
+  color: #cfc8e0;
+  text-align: left;
+  padding: 4px 3px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.dao-chinh-guide-table td {
+  vertical-align: middle;
+  border-top: 1px solid #ffffff14;
+  padding: 4px 3px;
+}
+.dao-chinh-guide-move {
+  color: #fdf5ea;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  display: inline-flex;
+}
+.dao-chinh-guide-move em {
+  color: #ffd166;
+  font-style: normal;
+}
+.dao-chinh-guide-claim {
+  filter: brightness(1.3);
+  font-weight: 700;
+}
+.dao-chinh-guide-blocks th:not(:first-child) {
+  text-align: center;
+  filter: brightness(1.3);
+  font-size: 0.68rem;
+}
+.dao-chinh-guide-cell {
+  text-align: center;
+}
+.dao-chinh-guide-table {
+  overflow-wrap: normal;
+}
+.dao-chinh-guide-th-name {
+  margin-top: 2px;
+  font-size: 0.62rem;
+  line-height: 1.15;
+  display: block;
+}
+.dao-chinh-guide-blocks th:first-child {
+  width: 36%;
+}
+.dao-chinh-guide-move small {
+  color: #a8a3b8;
+  font-size: 0.72rem;
+  font-weight: 400;
+  display: block;
+}
+.dao-chinh-guide-cell .dao-chinh-guide-pixel {
+  max-width: 100%;
+  height: auto;
+}
+.dao-chinh-guide-pixel.is-blocker {
+  border-radius: 4px;
+  box-shadow:
+    0 0 0 2px #7cc7ffb3,
+    0 0 10px #7cc7ff73;
+}
+.dao-chinh-guide-dash {
+  color: #5a5668;
+  font-size: 1.2rem;
+}
+.dao-chinh-guide-outcomes {
+  grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+  gap: 8px;
+  margin-top: 8px;
+  display: grid;
+}
+.dao-chinh-guide-outcome {
+  border-radius: 6px;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 10px;
+  display: flex;
+}
+.dao-chinh-guide-outcome figcaption {
+  gap: 3px;
+  font-size: 0.82rem;
+  display: grid;
+}
+.dao-chinh-guide-outcome[data-tone="truth"] strong {
+  color: #ffd166;
+}
+.dao-chinh-guide-outcome[data-tone="lie"] strong {
+  color: #ff6b5a;
+}
+.dao-chinh-guide-controls {
+  list-style: none;
+  padding-left: 0 !important;
+}
+.dao-chinh-guide-controls li {
+  align-items: center;
+  gap: 10px;
+  display: flex;
+}
+.dao-chinh-guide-icons {
+  flex-wrap: wrap;
+  flex: none;
+  justify-content: center;
+  gap: 3px;
+  width: 84px;
+  display: inline-flex;
+}
+.dao-chinh-guide-chip {
+  color: #d8f0d0;
+  white-space: nowrap;
+  background: #2a3a24;
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+@media (max-width: 520px) {
+  .dao-chinh-guide-th-name {
+    display: none;
+  }
+  .dao-chinh-guide-icons {
+    width: 64px;
+  }
+}
+.dao-chinh-moves-table th:first-child {
+  width: 42%;
+}
+.dao-chinh-moves-table th:nth-child(2) {
+  width: 22%;
+}
+.dao-chinh-moves-blockers {
+  gap: 3px;
+  display: grid;
+}
+.dao-chinh-moves-blocker {
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: inline-flex;
+}
+.dao-chinh-moves-blockers small {
+  color: #a8a3b8;
+  font-size: 0.7rem;
+}

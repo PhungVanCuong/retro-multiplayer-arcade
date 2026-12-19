@@ -1,0 +1,9 @@
+.away-text {
+  position: relative;
+}
+.away-text[data-short] .away-text-full {
+  visibility: hidden;
+  white-space: nowrap;
+  position: absolute;
+  left: 0;
+}

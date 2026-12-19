@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cd7588"/><stop offset=".5" stop-color="#b8467a"/><stop offset="1" stop-color="#793459"/></linearGradient><pattern id="fans" width="24" height="24" patternUnits="userSpaceOnUse"><g fill="none" stroke="#1d1224" stroke-opacity="0.26" stroke-width="1"><path d="M0 12A12 12 0 0 1 24 12M4 12A8 8 0 0 1 20 12M8 12A4 4 0 0 1 16 12M-12 24A12 12 0 0 1 12 24M-8 24A8 8 0 0 1 8 24M-4 24A4 4 0 0 1 4 24M12 24A12 12 0 0 1 36 24M16 24A8 8 0 0 1 32 24M20 24A4 4 0 0 1 28 24"/></g></pattern><radialGradient id="vig" cx="172" cy="178" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1d1224" stop-opacity="0.24"/><stop offset="1" stop-color="#1d1224" stop-opacity="0"/></radialGradient><pattern id="check" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f6e6c3"/><rect width="5" height="10" fill="#b8467a" fill-opacity=".55"/><rect width="10" height="5" fill="#b8467a" fill-opacity=".4"/></pattern></defs>
+<rect width="192" height="192" fill="url(#wall)"/><rect width="192" height="192" fill="url(#fans)" opacity="1"/><path d="M96 98L393.1 139.8L372.2 215.2ZM96 98L332.4 282.7L276.5 337.6ZM96 98L208.4 376.2L132.6 395.8ZM96 98L54.2 395.1L-21.2 374.2ZM96 98L-88.7 334.4L-143.6 278.5ZM96 98L-182.2 210.4L-201.8 134.6ZM96 98L-201.1 56.2L-180.2 -19.2ZM96 98L-140.4 -86.7L-84.5 -141.6ZM96 98L-16.4 -180.2L59.4 -199.8ZM96 98L137.8 -199.1L213.2 -178.2ZM96 98L280.7 -138.4L335.6 -82.5ZM96 98L374.2 -14.4L393.8 61.4Z" fill="#ffd27a" fill-opacity="0.18"/><g fill="none" stroke="#ffd98a" stroke-opacity=".45" stroke-width="1.3"><circle cx="96" cy="102" r="86"/><circle cx="96" cy="102" r="92" stroke-opacity=".28"/></g><g fill="#ffe0a0"><circle cx="22" cy="12" r="170" fill-opacity="0.06"/><circle cx="22" cy="12" r="118" fill-opacity="0.08"/><circle cx="22" cy="12" r="66" fill-opacity="0.1"/></g>
+<g transform="translate(96 120) scale(1.18) translate(-96 -120)"><clipPath id="mSh"><path d="M-6 200V180C-2 166 30 158 66 154H126C162 158 194 166 198 180V200Z"/></clipPath><path d="M-6 200V180C-2 166 30 158 66 154H126C162 158 194 166 198 180V200Z" fill="#5a3a2a"/><g clip-path="url(#mSh)"><path d="M116 154L198 172V200H96Z" fill="#1d1224" fill-opacity="0.38"/><path d="M-6 180C-2 166 30 158 66 154L56 162C34 168 16 178 -6 198Z" fill="#c89a7a" fill-opacity=".26"/></g><path d="M-6 200V180C-2 166 30 158 66 154H126C162 158 194 166 198 180V200Z" fill="none" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+<!-- topknot behind the head, with its wooden pin -->
+<circle cx="96" cy="44" r="16" fill="#2a2030" stroke="#1d1224" stroke-width="2.8"/>
+<path d="M102 30C112 34 114 48 108 56L98 58Z" fill="#1d1224" fill-opacity=".4"/>
+<path d="M86 38C90 33 98 31 104 34M84 46C90 40 100 39 108 42" fill="none" stroke="#9a90a2" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M70 48L124 36" stroke="#1d1224" stroke-width="5.2" stroke-linecap="round"/><path d="M70 48L124 36" stroke="#b07a48" stroke-width="2.6" stroke-linecap="round"/><circle cx="124" cy="36" r="3.4" fill="#f2b457" stroke="#1d1224" stroke-width="1.6"/>
+<clipPath id="mClip"><path d="M66 64V104C67 128 79.2 143 96 148C112.8 143 125 128 126 104V64Z"/></clipPath>
+<ellipse cx="65" cy="108" rx="5.5" ry="9" fill="#c68a58" stroke="#1d1224" stroke-width="2.4"/>
+<ellipse cx="127" cy="108" rx="5.5" ry="9" fill="#8a5240" stroke="#1d1224" stroke-width="2.4"/>
+<path d="M82 128V170C90 180 102 180 110 170V128Z" fill="#c68a58" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M96 128H110V170C105 177 100 179 96 179Z" fill="#1d1224" fill-opacity=".4"/>
+<path d="M66 64V104C67 128 79.2 143 96 148C112.8 143 125 128 126 104V64Z" fill="#e0aa70"/>
+<g clip-path="url(#mClip)"><path d="M102 64C111 96 108 134 94 152L136 152V64Z" fill="#8a5240" fill-opacity=".62"/><path d="M66 112C72 130 80 140 90 146L62 148Z" fill="#c68a58" fill-opacity=".5"/></g>
+<path d="M66 64V104C67 128 79.2 143 96 148C112.8 143 125 128 126 104V64Z" fill="none" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+<!-- the years on her face -->
+<g clip-path="url(#mClip)" fill="none" stroke="#7a4636" stroke-width="1.3" stroke-linecap="round" stroke-opacity=".8">
+  <path d="M84 118C79 125 80 132 85 138M108 118C113 125 112 132 107 138"/>
+  <path d="M67 98L72 100M67 103L72 104M67 108L71 108M125 98L120 100M125 103L120 104"/>
+  <path d="M76 82Q96 78 116 82M80 87Q96 84 112 87" stroke-opacity=".45"/>
+</g>
+<g clip-path="url(#mClip)"><circle cx="76" cy="121" r="6" fill="#d8605a" fill-opacity=".22"/><circle cx="116" cy="121" r="6" fill="#d8605a" fill-opacity=".16"/></g>
+<path d="M67.5 90C67.2 104 69 118 76 130" fill="none" stroke="#fff0c8" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".75"/>
+<path d="M97.5 102L103.5 117Q100.5 121 94.5 120.5L96.5 111Z" fill="#8a5240" fill-opacity=".72"/><path d="M94.5 103C93 109 91.5 112 90.4 117Q93 121.5 98 121" fill="none" stroke="#1d1224" stroke-width="1.8" stroke-linecap="round"/>
+<!-- kind, half-closed eyes -->
+<path d="M76.3 102Q82 97.4 87.8 102Q82 105.4 76.3 102Z" fill="#f6ead0" stroke="#1d1224" stroke-width="1.3" stroke-linejoin="round"/><circle cx="83" cy="101.8" r="3" fill="#1d1224"/><circle cx="82" cy="100.7" r="1" fill="#f6e6c3"/><path d="M76 102.2Q82 96.9 88 102.2" fill="none" stroke="#1d1224" stroke-width="2.1" stroke-linecap="round"/><path d="M104.3 102Q110 97.4 115.8 102Q110 105.4 104.3 102Z" fill="#f6ead0" stroke="#1d1224" stroke-width="1.3" stroke-linejoin="round"/><circle cx="111" cy="101.8" r="3" fill="#1d1224"/><circle cx="110" cy="100.7" r="1" fill="#f6e6c3"/><path d="M104 102.2Q110 96.9 116 102.2" fill="none" stroke="#1d1224" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M75 100.4Q82 96.6 89 100.4M103 100.4Q110 96.6 117 100.4" fill="none" stroke="#1d1224" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M71 92Q81 88 91 91M101 91Q111 88 121 92" fill="none" stroke="#9a90a2" stroke-width="2.6" stroke-linecap="round"/>
+<!-- a small knowing smile, betel-dark lips -->
+<path d="M85 131Q96 138 107 131" fill="none" stroke="#5a2228" stroke-width="2.4" stroke-linecap="round"/><path d="M107 131L109.6 128.6M85 131L82.4 128.6" stroke="#7a4636" stroke-width="1.3" stroke-linecap="round"/>
+<!-- hair pulled back from a middle parting, grey at the temples -->
+<path d="M62 98C57 72 72 54 96 54C120 54 135 72 130 98C127 86 117 78 96 77C75 78 65 86 62 98Z" fill="#2a2030" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M112 56C126 62 134 78 130 98C128 92 124 86 118 82Z" fill="#1d1224" fill-opacity=".38"/>
+<path d="M96 55V76" stroke="#1d1224" stroke-width="1.6"/>
+<path d="M66 90C68 76 78 64 92 60M126 90C124 76 114 64 100 60M70 94C72 84 78 76 86 72" fill="none" stroke="#9a90a2" stroke-width="1.8" stroke-linecap="round"/>
+<!-- jade drops -->
+<g stroke="#1d1224" stroke-width="1.4"><path d="M63 114V119M129 114V119" fill="none"/><ellipse cx="63" cy="124" rx="3.6" ry="4.8" fill="#5fbf9a"/><ellipse cx="129" cy="124" rx="3.6" ry="4.8" fill="#3f9a7a"/></g><circle cx="62" cy="122.4" r="1.1" fill="#e0fff0"/>
+<!-- round collar of the áo bà ba, cloth buttons -->
+<path d="M76 152C79 168 113 168 116 152L120 164C112 180 80 180 72 164Z" fill="#6a4632" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M96 164C104 165 112 159 116 152L120 164C116 170 108 175 100 177Z" fill="#1d1224" fill-opacity=".34"/>
+<path d="M96 178V202" stroke="#1d1224" stroke-width="1.8"/>
+<g fill="#f6e6c3" stroke="#1d1224" stroke-width="1.4"><circle cx="96" cy="182" r="2.6"/><circle cx="96" cy="194" r="2.6"/></g>
+<!-- checked towel over the left shoulder -->
+<path d="M30 168C42 160 58 156 70 158L64 202H36Z" fill="url(#check)" stroke="#1d1224" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M58 157C64 157 68 158 70 158L64 202H54Z" fill="#1d1224" fill-opacity=".26"/>
+<path d="M34 170C44 164 54 161 62 160" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.6" stroke-linecap="round"/></g>
+<rect width="192" height="192" fill="url(#vig)"/>
+
+</svg>

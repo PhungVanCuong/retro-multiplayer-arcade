@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+<defs><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a787d"/><stop offset=".5" stop-color="#6e4a6a"/><stop offset="1" stop-color="#543651"/></linearGradient><pattern id="lattice" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 12L12 0L24 12L12 24Z" fill="none" stroke="#f2b457" stroke-opacity="0.3"/><path d="M12 6L18 12L12 18L6 12Z" fill="none" stroke="#1d1224" stroke-opacity="0.21"/><circle cx="12" cy="12" r="1.2" fill="#f2b457" fill-opacity="0.48"/></pattern><radialGradient id="vig" cx="172" cy="178" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1d1224" stop-opacity="0.24"/><stop offset="1" stop-color="#1d1224" stop-opacity="0"/></radialGradient>
+<radialGradient id="pool" cx="100" cy="144" r="104" gradientUnits="userSpaceOnUse" gradientTransform="translate(100 144) scale(1 .4) translate(-100 -144)"><stop offset="0" stop-color="#e6eeff" stop-opacity=".95"/><stop offset=".55" stop-color="#a8b8e0" stop-opacity=".5"/><stop offset="1" stop-color="#a8b8e0" stop-opacity="0"/></radialGradient>
+<clipPath id="deskClip"><rect y="116" width="192" height="52"/></clipPath>
+<clipPath id="stageClip"><rect width="192" height="168"/></clipPath><linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a60"/><stop offset="1" stop-color="#6a7aa8"/></linearGradient></defs>
+<rect width="192" height="192" fill="url(#wall)"/><rect width="192" height="116" fill="url(#lattice)"/>
+<path d="M8 72V30A24 24 0 0 1 56 30V72Z" fill="#5a4060" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M12 68V30A20 20 0 0 1 52 30V68Z" fill="url(#night)" stroke="#1d1224" stroke-width="1.8"/>
+<circle cx="40" cy="26" r="6" fill="#fffbe8" stroke="#1d1224" stroke-width="1.2"/>
+<path d="M32 10V68M12 40H52" stroke="#1d1224" stroke-width="2.2"/>
+<rect x="4" y="68" width="56" height="5" fill="#e6c78e" stroke="#1d1224" stroke-width="2"/><rect x="104" y="30" width="72" height="8" fill="#6a4a30" stroke="#1d1224" stroke-width="2"/>
+<g fill="none" stroke-linecap="round"><path d="M118 38V48C118 54 126 54 126 48M146 38V48C146 54 154 54 154 48" stroke="#1d1224" stroke-width="4.4"/><path d="M118 38V48C118 54 126 54 126 48M146 38V48C146 54 154 54 154 48" stroke="#f2b457" stroke-width="2"/></g>
+<!-- a felt hat left on one hook -->
+<path d="M140 52C140 42 146 38 152 38C158 38 164 42 164 52Z" fill="#3a2a40" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M134 54C138 50 166 50 170 54C168 58 136 58 134 54Z" fill="#3a2a40" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round"/><path d="M140 49H164" stroke="#b2473a" stroke-width="2.4"/>
+<rect y="116" width="192" height="52" fill="#452b43"/>
+<g clip-path="url(#deskClip)" fill="none" stroke="#1d1224" stroke-opacity=".28" stroke-width="1.2"><path d="M0 126Q60 122 192 130M0 140Q80 136 192 144M0 154Q70 152 192 158M0 166Q90 166 192 170"/></g>
+<rect y="116" width="192" height="52" fill="url(#pool)"/>
+<g clip-path="url(#stageClip)"><g fill="#dce8ff" fill-opacity=".2"><path d="M14 73H30L104 168H74Z"/><path d="M34 73H52L134 168H110Z"/></g></g>
+<path d="M0 116H192" stroke="#1d1224" stroke-width="2.4"/>
+<rect y="168" width="192" height="6" fill="#e6c78e" stroke="#1d1224" stroke-width="2"/>
+<rect y="174" width="192" height="18" fill="#3a2040"/>
+<path d="M12 180H180V189H12Z" fill="none" stroke="#f2b457" stroke-opacity=".75" stroke-width="1.2"/>
+<path d="M92 182H100L104 186L96 192L88 186Z" fill="#f2b457" fill-opacity=".85" stroke="#1d1224" stroke-width="1"/>
+<path d="M20 156L166 132L184 140L38 166Z" fill="#1d1224" fill-opacity=".38"/>
+<!-- gloves -->
+<g transform="translate(140 152) rotate(-10)"><path d="M-14 -6H8C14 -6 18 -2 18 2C18 6 14 8 8 8H-14Z" fill="#e8dcc0" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" /><path d="M8 -6L18 -4M8 0L19 1M8 4L17 6" stroke="#1d1224" stroke-width="1.2" stroke-opacity=".6"/><path d="M-14 -6H-8V8H-14Z" fill="#c8b890"/></g>
+<g transform="rotate(-10 96 140)">
+  <!-- the shaft: black lacquer with a long sheen -->
+  <path d="M28 140H168" stroke="#1d1224" stroke-width="11" stroke-linecap="round"/>
+  <path d="M28 140H168" stroke="#2a1a2a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M40 138H160" stroke="#9a86b0" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".8"/>
+  <!-- brass ferrule at the tip -->
+  <path d="M164 135H176C178 135 178 145 176 145H164Z" fill="#f2b457" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <!-- silver collar and the dented knob -->
+  <path d="M26 134H36V146H26Z" fill="#c8ccd4" stroke="#1d1224" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M28 136V144" stroke="#fff" stroke-width="1.4" stroke-opacity=".8"/>
+  <path d="M26 128C14 128 6 134 6 140C6 148 14 152 26 152C28 148 28 132 26 128Z" fill="#d8dce4" stroke="#1d1224" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M10 134C12 131 16 130 20 130" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M14 146C16 142 20 142 22 146C20 150 16 150 14 146Z" fill="#8a909a" stroke="#1d1224" stroke-width="1.4"/>
+  <path d="M12 140C16 138 22 138 24 140" fill="none" stroke="#8a909a" stroke-width="1.2"/>
+</g>
+<rect width="192" height="192" fill="url(#vig)"/>
+
+</svg>

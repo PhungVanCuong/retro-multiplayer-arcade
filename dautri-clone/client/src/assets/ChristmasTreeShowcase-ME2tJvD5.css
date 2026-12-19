@@ -1,0 +1,255 @@
+.christmas-showcase,
+.christmas-editor-stage {
+  container-type: inline-size;
+}
+.christmas-showcase {
+  background: radial-gradient(circle at 22% 20%, #4173692e, transparent 34%), var(--pp-panel);
+  overflow: hidden;
+}
+.christmas-showcase > .profile-panel-title {
+  color: #f1f3f8;
+  margin: 2px 0 12px;
+}
+.christmas-showcase-kicker,
+.christmas-editor-label {
+  color: var(--pp-muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.christmas-showcase-body {
+  justify-items: center;
+  gap: 22px;
+  display: grid;
+}
+.christmas-tree-wrap {
+  position: relative;
+}
+.christmas-tree-stage {
+  --px: 1px;
+  width: calc(256 * var(--px));
+  height: calc(312 * var(--px));
+  image-rendering: pixelated;
+  touch-action: none;
+  background:
+    radial-gradient(circle at 50% 74%, #ffffff12, #0000 42%), linear-gradient(#111827, #10141e);
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+.christmas-tree-scene {
+  bottom: calc(6 * var(--px));
+  left: calc(11 * var(--px));
+  width: calc(256 * var(--px));
+  aspect-ratio: 3/4;
+  position: absolute;
+}
+.christmas-tree-stage.is-editing {
+  cursor: crosshair;
+  outline: 1px solid #384157;
+}
+.christmas-tree-base {
+  pointer-events: none;
+  image-rendering: pixelated;
+  bottom: calc(10 * var(--px));
+  width: calc(256 * var(--px));
+  height: calc(256 * var(--px));
+  display: block;
+  position: absolute;
+  left: 0;
+}
+.christmas-edit-button {
+  z-index: 60;
+  color: #fdf5ea;
+  cursor: pointer;
+  background: #111621e0;
+  border: 1px solid #ffffff24;
+  border-radius: 6px;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  transition:
+    background-color 0.14s,
+    transform 0.14s;
+  display: grid;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  box-shadow: 0 3px 10px #0000004d;
+}
+.christmas-edit-button:hover {
+  background: #2a3144;
+  transform: translateY(-1px);
+}
+.christmas-tree-lights {
+  z-index: 1;
+  top: calc(85 * var(--px));
+  left: calc(56 * var(--px));
+  width: calc(144 * var(--px));
+  height: calc(192 * var(--px));
+  pointer-events: none;
+  position: absolute;
+  overflow: hidden;
+}
+.christmas-tree-lights img {
+  width: 1400%;
+  max-width: none;
+  height: 100%;
+  image-rendering: pixelated;
+  animation: 2s steps(14, end) infinite christmas-lights;
+  display: block;
+}
+@keyframes christmas-lights {
+  to {
+    transform: translate(-100%);
+  }
+}
+.christmas-ornament,
+.christmas-palette button span {
+  width: 16px;
+  height: 16px;
+  image-rendering: pixelated;
+  background-repeat: no-repeat;
+}
+.christmas-ornament {
+  pointer-events: none;
+  background-color: #0000;
+  border: 0;
+  padding: 0;
+  position: absolute;
+}
+.is-editing .christmas-ornament {
+  cursor: grab;
+  pointer-events: auto;
+}
+.is-editing .christmas-ornament:active {
+  cursor: grabbing;
+}
+.christmas-ornament.is-selected {
+  outline-offset: 3px;
+  outline: 1px dashed #fff;
+}
+.christmas-showcase-info {
+  text-align: center;
+  justify-items: center;
+  gap: 12px;
+  max-width: 44ch;
+  display: grid;
+}
+.christmas-showcase-info p {
+  color: #d6d9e6;
+  margin: 0;
+  line-height: 1.5;
+}
+.christmas-editor {
+  gap: 16px;
+  width: 100%;
+  min-width: 0;
+  display: grid;
+}
+.christmas-editor-row {
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 14px;
+  display: flex;
+}
+.christmas-editor label {
+  color: #c9ccd8;
+  gap: 5px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  display: grid;
+}
+.christmas-editor select {
+  color: #fff;
+  min-height: 38px;
+  font: inherit;
+  background: #141823;
+  border: 1px solid #343b50;
+  border-radius: 4px;
+  padding: 0 30px 0 10px;
+}
+@media (pointer: coarse) {
+  .christmas-editor select {
+    font-size: 16px;
+  }
+}
+.christmas-editor .christmas-light-toggle {
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+  min-height: 38px;
+  display: flex;
+}
+.christmas-palette {
+  grid-template-columns: repeat(auto-fill, 34px);
+  gap: 5px;
+  max-height: 174px;
+  margin-top: 7px;
+  display: grid;
+  overflow-y: auto;
+}
+.christmas-palette button {
+  cursor: pointer;
+  background-color: #111621;
+  border: 1px solid #30374b;
+  border-radius: 4px;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  display: grid;
+}
+.christmas-palette button span {
+  display: block;
+}
+.christmas-palette button:hover {
+  border-color: #e8b44c;
+}
+.christmas-item-controls {
+  background: var(--pp-row);
+  border-radius: 5px;
+  gap: 9px;
+  padding: 10px;
+  display: grid;
+}
+.christmas-item-controls label {
+  grid-template-columns: 72px minmax(0, 1fr);
+  align-items: center;
+}
+.christmas-editor-actions {
+  gap: 8px;
+  display: flex;
+}
+.christmas-editor-error {
+  color: #f08a80;
+  margin: -8px 0 0;
+  font-size: 0.84rem;
+}
+@container (width>=528px) {
+  .christmas-tree-stage {
+    --px: 2px;
+  }
+}
+@container (width<=255.98px) {
+  .christmas-tree-stage {
+    --px: calc(100cqw / 256);
+  }
+}
+.christmas-editor-columns {
+  grid-template-columns: minmax(0, 1fr) 340px;
+  align-items: start;
+  gap: 16px;
+  display: grid;
+}
+.christmas-editor-stage {
+  justify-items: center;
+  display: grid;
+}
+@media (max-width: 760px) {
+  .christmas-editor-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

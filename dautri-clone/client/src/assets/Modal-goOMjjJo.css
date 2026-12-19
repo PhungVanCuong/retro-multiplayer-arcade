@@ -1,0 +1,305 @@
+.modal-overlay {
+  --modal-bg: #1d1d26;
+  --modal-text: #ecebf2;
+  --modal-text-muted: #9896ab;
+  --modal-border: #3d3d4c;
+  --modal-rule: #2c2c37;
+  --modal-btn: #2c2c38;
+  --modal-btn-hover: #383846;
+  --modal-primary: #6d5bd0;
+  --modal-primary-hover: #7d6be0;
+  --modal-danger: #d9534f;
+  --modal-danger-hover: #e4645f;
+  z-index: 1000;
+  pointer-events: auto;
+  background: #08080cb3;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  display: flex;
+  position: fixed;
+  inset: 0;
+}
+.modal-overlay[hidden] {
+  display: none;
+}
+.modal {
+  background: var(--modal-bg);
+  width: 100%;
+  max-height: min(85dvh, 560px);
+  color: var(--modal-text);
+  border-width: 2px;
+  border-color: gray;
+  border-radius: 6px;
+  flex-direction: column;
+  display: flex;
+  overflow: hidden;
+}
+.modal:focus {
+  outline: none;
+}
+.modal--sm {
+  max-width: 320px;
+}
+.modal--md {
+  max-width: 400px;
+}
+.modal--lg {
+  max-width: 680px;
+}
+.modal-header {
+  border-bottom: 1px solid var(--modal-rule);
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px 4px 20px;
+  display: flex;
+}
+.modal-title {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  width: 100%;
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.modal-title[data-aside] {
+  flex: none;
+  width: auto;
+}
+.modal-close {
+  width: 36px;
+  height: 36px;
+  color: var(--modal-text-muted);
+  cursor: pointer;
+  box-shadow: none;
+  background: 0 0;
+  border: 0;
+  border-radius: 0;
+  flex: none;
+  place-items: center;
+  margin: 0;
+  padding: 0;
+  font-size: 1.75rem;
+  line-height: 1;
+  display: inline-grid;
+}
+.modal-close:hover {
+  background: var(--modal-btn);
+  color: var(--modal-text);
+}
+.modal-body {
+  overscroll-behavior: contain;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  display: flex;
+  overflow: auto;
+}
+.modal-message {
+  text-align: center;
+  margin: 0 0 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.modal-actions {
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 8px;
+  display: grid;
+}
+.modal-actions--single {
+  grid-template-columns: 1fr;
+}
+.modal-actions--fit {
+  grid-template-columns: minmax(120px, auto);
+  justify-content: center;
+}
+.signin-prompt-actions {
+  grid-template-columns: auto 1fr;
+}
+.signin-prompt-actions .btn {
+  white-space: nowrap;
+}
+.modal-overlay--sheet {
+  align-items: flex-end;
+  padding: 0;
+}
+.modal--sheet {
+  max-height: min(90dvh, 900px);
+  padding-bottom: max(env(safe-area-inset-bottom), 8px);
+  border-radius: 12px 12px 0 0;
+  transition: transform 0.18s ease-out;
+  animation: 0.22s cubic-bezier(0.2, 0.8, 0.2, 1) modal-sheet-in;
+}
+.modal--sheet.modal--dragging {
+  transition: none;
+}
+.modal--sm.modal--sheet,
+.modal--md.modal--sheet {
+  max-width: 560px;
+}
+.modal--sheet .modal-header {
+  touch-action: none;
+}
+.modal--sheet .modal-close {
+  width: 44px;
+  height: 44px;
+  margin: -4px -4px -4px 0;
+}
+.modal-grip {
+  touch-action: none;
+  cursor: grab;
+  flex: none;
+  place-items: center;
+  height: 20px;
+  display: grid;
+}
+.modal-grip span {
+  background: var(--modal-border);
+  border-radius: 3px;
+  width: 36px;
+  height: 5px;
+}
+@keyframes modal-sheet-in {
+  0% {
+    transform: translateY(100%);
+  }
+}
+.modal-overlay--leaving {
+  pointer-events: none;
+  animation: 0.16s ease-in forwards modal-dim-out;
+}
+.modal--sheet.modal--leaving {
+  animation: 0.16s ease-in forwards modal-sheet-out;
+}
+@keyframes modal-sheet-out {
+  to {
+    transform: translateY(100%);
+  }
+}
+@keyframes modal-dim-out {
+  to {
+    background-color: #0000;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .modal-overlay--leaving {
+    visibility: hidden;
+  }
+}
+.signin-prompt-provider {
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  display: flex;
+}
+.signin-prompt-actions--stacked {
+  grid-template-columns: 1fr;
+}
+.signin-prompt-actions--done {
+  grid-template-columns: auto;
+  justify-content: center;
+}
+.signin-prompt-mark {
+  width: 18px;
+  image-rendering: pixelated;
+}
+.signin-prompt-provider--google.btn {
+  height: 44px;
+  box-shadow: none;
+  color: #1f1f1f;
+  letter-spacing: normal;
+  background: #fff;
+  border-radius: 10px;
+  font:
+    500 1.1rem -apple-system,
+    BlinkMacSystemFont,
+    Segoe UI,
+    Roboto,
+    Helvetica Neue,
+    Arial,
+    sans-serif;
+}
+.signin-prompt-provider--google.btn,
+.signin-prompt-apple {
+  transition: box-shadow 0.12s;
+}
+.signin-prompt-provider--google.btn:hover:not(:disabled),
+.signin-prompt-apple:hover:not(:disabled) {
+  background: #fff;
+  box-shadow: 0 0 0 3px #ffffff40;
+}
+img.provider-mark--brand {
+  image-rendering: auto;
+}
+img.provider-mark--apple {
+  border-radius: 4px;
+}
+.signin-prompt-apple {
+  cursor: pointer;
+  background: #fff;
+  border: 0;
+  border-radius: 10px;
+  grid-column: 1/-1;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 44px;
+  padding: 0;
+  display: flex;
+  overflow: hidden;
+}
+.signin-prompt-apple img {
+  width: auto;
+  height: 100%;
+  display: block;
+}
+.signin-prompt-apple:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.signin-prompt-apple:focus-visible {
+  outline: 2px solid var(--modal-accent, #e8b44c);
+  outline-offset: 2px;
+}
+.signin-prompt-form-action {
+  display: contents;
+}
+.signin-prompt-providers {
+  grid-template-columns: 1fr;
+  gap: 8px;
+  display: grid;
+}
+.signin-prompt-terms {
+  color: var(--modal-text-muted);
+  margin: 12px 0 0;
+  font-size: 0.85rem;
+}
+.signin-prompt-terms a {
+  color: inherit;
+  text-decoration: underline;
+}
+.signin-prompt-in-app {
+  background: #e8b44c1f;
+  border-left: 3px solid #e8b44c;
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+.signin-prompt-or {
+  color: var(--modal-text-muted);
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 0.85rem;
+  display: flex;
+}
+.signin-prompt-or:before,
+.signin-prompt-or:after {
+  content: "";
+  border-top: 1px solid var(--modal-border);
+  flex: 1;
+}

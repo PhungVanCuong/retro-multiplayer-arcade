@@ -1,0 +1,25 @@
+.co-tuong-theme {
+  --co-tuong-red: #e0533f;
+  --co-tuong-black: #d9c9a3;
+  --duel-move-mark-0: #c03028;
+  --duel-move-mark-1: #26282e;
+  --duel-accent: #eef0e6;
+  --duel-ink: #1c1f26;
+  --ui-panel: #1e1e26;
+  --ui-panel-empty: #1e1e26b3;
+  --ui-field: #24242c;
+  --ui-line: #2e2e38;
+  --ui-line-strong: #454550;
+  --ui-text: #ececf1;
+  --ui-text-muted: #8f8f9d;
+  --ui-accent: var(--duel-accent);
+  --ui-ink: var(--duel-ink);
+  --ui-font: var(--font-body);
+  --ui-font-time: "JetBrains Mono", ui-monospace, monospace;
+  --ui-tile: #8d8fa0;
+  --ui-ready: #6fbf8a;
+  --ui-danger: #e8705f;
+  --ui-radius: 2px;
+  color: var(--ui-text);
+  font-family: var(--font-body);
+}

@@ -1,0 +1,3032 @@
+.loto-theme {
+  --loto-night: #12151f;
+  --loto-panel: #1c2233;
+  --loto-field: #252c42;
+  --loto-line: #34405e;
+  --loto-line-strong: #4d5b85;
+  --loto-cream: #fdf1d6;
+  --loto-text: #f2ecdc;
+  --loto-muted: #a9b0c8;
+  --loto-red: #dc302e;
+  --loto-gold: #ffd166;
+  --loto-navy: #2f3c5a;
+  --loto-ink: #1e2438;
+  --loto-blue: #3f78c8;
+  --ui-panel: var(--loto-panel);
+  --ui-panel-empty: #1c2233b3;
+  --ui-tile: #5c6a96;
+  --ui-field: var(--loto-field);
+  --ui-line: var(--loto-line);
+  --ui-line-strong: var(--loto-line-strong);
+  --ui-text: var(--loto-text);
+  --ui-text-muted: var(--loto-muted);
+  --ui-accent: var(--loto-gold);
+  --ui-ink: var(--loto-ink);
+  --ui-font: var(--font-body);
+  --ui-ready: #7be0a0;
+  --ui-danger: #ff6b5a;
+  --ui-font-time: var(--font-body);
+  --ui-radius: 10px;
+  --lobby-table: #12151fe6;
+  --lobby-panel: var(--loto-panel);
+  --lobby-line: var(--loto-line-strong);
+  --lobby-text: var(--loto-text);
+  --lobby-muted: var(--loto-muted);
+  --lobby-me: var(--loto-gold);
+  --lobby-accent: var(--loto-gold);
+  --lobby-accent-ink: var(--loto-ink);
+}
+.loto-room {
+  --loto-focus-veil: #06080ead;
+  --loto-focus-dim: brightness(0.32) saturate(0.6);
+  background: var(--loto-night);
+  color: var(--loto-cream);
+  font-family: var(--font-body);
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.loto-area {
+  isolation: isolate;
+  position: absolute;
+  inset: 0;
+  overflow: hidden auto;
+  container: loto-area/size;
+}
+.loto-table {
+  background: var(--loto-night) var(--loto-bg) center bottom / cover no-repeat;
+  width: min(100cqw, max(178cqh, 783px));
+  min-height: 440px;
+  image-rendering: pixelated;
+  margin-inline: auto;
+  position: absolute;
+  inset: 0;
+  container: loto/size;
+}
+.loto-in {
+  --u: min(1cqw, 1.778cqh);
+  --loto-text: max(13px, calc(var(--u) * 1.35));
+  --loto-veil: #12151feb;
+  font-size: var(--loto-text);
+  -webkit-user-select: none;
+  user-select: none;
+  line-height: 1.25;
+  position: absolute;
+  inset: 0;
+}
+.loto-in p {
+  margin: 0;
+}
+.loto-in img {
+  image-rendering: pixelated;
+}
+.loto-fx {
+  z-index: 4;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+.loto-fx .game-container {
+  background: 0 0;
+}
+.loto-fx canvas {
+  pointer-events: none;
+}
+.loto-overlays {
+  z-index: 5;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+.loto-overlays > * {
+  pointer-events: auto;
+}
+.loto-seats {
+  z-index: 2;
+  pointer-events: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  position: absolute;
+  inset: 0;
+}
+.loto-seat {
+  left: var(--x);
+  top: var(--y);
+  width: calc(var(--u) * 15.4);
+  pointer-events: auto;
+  position: absolute;
+  translate: -50% -50%;
+}
+.loto-seat .table-seat-slot {
+  width: 100%;
+}
+.loto-seat .table-seat {
+  gap: calc(var(--u) * 0.8);
+  padding: calc(var(--u) * 0.6) calc(var(--u) * 0.6) calc(var(--u) * 1.3);
+  outline: 2px solid var(--loto-navy);
+  outline-offset: -2px;
+}
+.loto-seat .table-seat-avatar {
+  width: calc(var(--u) * 4.8);
+  height: calc(var(--u) * 4.8);
+}
+.loto-seat .table-seat-name {
+  font-size: var(--loto-text);
+}
+.loto-seat .table-seat-sub {
+  font-size: var(--loto-text);
+  font-weight: 400;
+}
+.loto-seat[data-caller] .table-seat {
+  outline-color: var(--loto-gold);
+}
+.loto-chip {
+  left: calc(var(--u) * 0.1);
+  top: calc(var(--u) * 4.2);
+  width: calc(var(--u) * 2.2);
+  height: calc(var(--u) * 1.5);
+  border: 1px solid var(--loto-cream);
+  background: var(--loto-night) center / 300% 300%;
+  image-rendering: pixelated;
+  border-radius: 2px;
+  position: absolute;
+}
+.loto-seat-stats {
+  align-items: center;
+  gap: calc(var(--u) * 0.6);
+  font-variant-numeric: tabular-nums;
+  display: flex;
+}
+.loto-seat-stats em {
+  color: var(--loto-cream);
+  font-style: normal;
+  font-weight: 700;
+  animation: 0.3s ease-out loto-pulse;
+  display: inline-block;
+}
+.loto-seat-icons {
+  z-index: 2;
+  white-space: nowrap;
+  gap: 2px;
+  display: flex;
+  position: absolute;
+  top: calc(100% - 6px);
+  left: 50%;
+  translate: -50%;
+}
+.loto-seat-icon {
+  height: max(18px, calc(var(--u) * 2));
+  border: 1px solid var(--loto-gold);
+  background: var(--loto-night);
+  color: var(--loto-cream);
+  font: 700 max(11px, calc(var(--u) * 1.1)) / 1 var(--font-body);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  border-radius: 3px;
+  align-items: center;
+  gap: 2px;
+  padding: 1px 3px;
+  display: inline-flex;
+  position: relative;
+}
+.loto-seat-icon:before {
+  content: "";
+  position: absolute;
+  inset: -5px -1px;
+}
+.loto-seat-icon img {
+  height: 100%;
+  image-rendering: pixelated;
+}
+.loto-seat-icon[data-pixel] {
+  padding-block: 0;
+}
+.loto-seat-icon[data-pixel] img {
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+.loto-seat-icon:focus-visible {
+  outline: 2px solid var(--loto-cream);
+}
+.loto-seat:has(.loto-seat-pick) .loto-seat-icons {
+  pointer-events: none;
+}
+.loto-sheet {
+  z-index: 9;
+  box-sizing: border-box;
+  border: 2px solid var(--loto-gold);
+  width: min(250px, 100% - 12px);
+  color: var(--loto-cream);
+  background: #12151ff7;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 13px;
+  line-height: 1.3;
+  animation: 0.2s ease-out loto-pop;
+  position: absolute;
+}
+.loto-sheet-title {
+  color: var(--loto-gold);
+  margin-bottom: 4px;
+  display: block;
+}
+.loto-sheet ul {
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+.loto-sheet li {
+  grid-template-columns: 28px minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+  display: grid;
+}
+.loto-sheet li img {
+  object-fit: contain;
+  width: 28px;
+  max-height: 40px;
+  image-rendering: pixelated;
+}
+.loto-sheet li[data-pixel] img {
+  width: 32px;
+  height: 32px;
+  max-height: none;
+  margin-inline: -2px;
+}
+.loto-sheet li > span {
+  gap: 1px;
+  display: grid;
+}
+.loto-sheet small {
+  color: var(--loto-gold);
+  font-size: 12px;
+}
+.loto-progress {
+  right: calc(var(--u) * 0.6);
+  bottom: calc(var(--u) * 0.5);
+  left: calc(var(--u) * 0.6);
+  height: max(4px, calc(var(--u) * 0.5));
+  background: var(--loto-navy);
+  pointer-events: none;
+  border-radius: 99px;
+  position: absolute;
+  overflow: hidden;
+}
+.loto-progress i {
+  background: var(--loto-red);
+  height: 100%;
+  transition: width 0.3s;
+  display: block;
+}
+.loto-seat[data-out] {
+  opacity: 0.45;
+}
+.loto-seat {
+  transition: filter 0.25s ease-out;
+}
+.loto-in .loto-seat[data-dim] {
+  filter: brightness(0.58) saturate(0.55);
+}
+.loto-seat[data-stunned] .table-seat {
+  animation: 0.35s linear 3 loto-shake;
+}
+.loto-seat-pick {
+  z-index: 1;
+  border: 2px solid var(--loto-gold);
+  border-radius: var(--ui-radius);
+  box-shadow: 0 0 0 calc(var(--u) * 0.3) #ffd16659;
+  cursor: pointer;
+  background: 0 0;
+  padding: 0;
+  position: absolute;
+  inset: 0;
+}
+.loto-seat-pick:focus-visible {
+  outline: 3px solid var(--loto-cream);
+}
+.loto-seat-bag {
+  left: 50%;
+  bottom: calc(100% - var(--u) * 0.5);
+  width: calc(var(--u) * 3.4);
+  position: absolute;
+  translate: -50%;
+}
+.loto-pot {
+  aspect-ratio: 1;
+  pointer-events: none;
+  width: 32px;
+  display: block;
+  position: relative;
+}
+.loto-pot img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  position: absolute;
+  inset: 0;
+}
+.loto-pot--in {
+  animation: 0.45s ease-in loto-flag-in;
+}
+.loto-pot-next {
+  animation: 0.8s step-end infinite loto-boil;
+}
+.loto-pot[data-wobble] {
+  animation:
+    0.45s ease-in loto-flag-in,
+    0.7s loto-wobble;
+}
+.loto-pot[data-pot="empty"] {
+  z-index: 3;
+  animation:
+    0.35s forwards loto-pot-open,
+    0.4s 2.2s forwards loto-fade;
+}
+.loto-pot[data-small][data-pot="empty"] {
+  --peak: 2.1;
+  --open: 2;
+}
+.loto-seat-flag {
+  position: absolute;
+  top: -28px;
+  right: -4px;
+}
+.loto-seat-flash {
+  z-index: 3;
+  background: var(--loto-red);
+  color: #fff;
+  white-space: nowrap;
+  pointer-events: none;
+  border-radius: 99px;
+  padding: 1px 8px;
+  font-size: 0.85em;
+  font-weight: 700;
+  animation: 2.6s ease-out forwards loto-flash;
+  position: absolute;
+  top: calc(100% - 4px);
+  left: 50%;
+  translate: -50%;
+}
+.loto-seat-flash[data-tone="good"] {
+  background: var(--loto-gold);
+  color: var(--loto-ink);
+}
+.loto-seat-flash[data-tone="warn"] {
+  background: #8a5a2a;
+}
+.loto-slip {
+  box-sizing: border-box;
+  width: 28px;
+  height: 24px;
+  color: var(--loto-cream);
+  font: 800 12px / 1 var(--font-body);
+  image-rendering: pixelated;
+  pointer-events: none;
+  background: 50%/100% 100% no-repeat;
+  place-items: center;
+  padding: 6px 4px 4px 0;
+  display: grid;
+  position: absolute;
+}
+.loto-seat-number {
+  top: -22px;
+  right: 26px;
+}
+.loto-seat:has(.loto-slip) .loto-seat-bag {
+  left: 20%;
+}
+.loto-seat-call {
+  z-index: 1;
+  border-radius: var(--ui-radius);
+  cursor: pointer;
+  background: 0 0;
+  border: 0;
+  padding: 0;
+  position: absolute;
+  inset: 0;
+}
+.loto-seat-call[data-can] {
+  border: 2px dashed var(--loto-gold);
+}
+.loto-seat-call[data-open] {
+  border: 2px solid var(--loto-gold);
+  box-shadow: 0 0 0 calc(var(--u) * 0.3) #ffd16659;
+}
+.loto-seat-call:focus-visible {
+  outline: 3px solid var(--loto-cream);
+}
+.loto-seats[data-small] .loto-seat {
+  width: calc(var(--u) * 11.4);
+}
+.loto-seats[data-small] .table-seat {
+  gap: calc(var(--u) * 0.5);
+  padding: calc(var(--u) * 0.4) calc(var(--u) * 0.4) calc(var(--u) * 1.1);
+}
+.loto-seats[data-small] .table-seat-avatar {
+  width: calc(var(--u) * 3.4);
+  height: calc(var(--u) * 3.4);
+}
+.loto-seats[data-small] .table-seat-name,
+.loto-seats[data-small] .table-seat-sub {
+  font-size: max(11px, calc(var(--u) * 1.05));
+}
+.loto-seats[data-small] .loto-chip {
+  top: calc(var(--u) * 2.8);
+  width: calc(var(--u) * 1.7);
+  height: calc(var(--u) * 1.2);
+}
+.loto-seats[data-small] .loto-seat-bag {
+  width: calc(var(--u) * 2.8);
+}
+.loto-mat {
+  width: min(116.7cqh, 96cqw);
+  margin-inline: auto;
+  position: absolute;
+  inset: 15.5% 0 35.6%;
+}
+.loto-mat > * {
+  position: absolute;
+}
+.loto-bag,
+.loto-bag-place {
+  width: calc(var(--u) * 8.4);
+  aspect-ratio: 1;
+  top: 43%;
+  left: 50%;
+  translate: -50% -50%;
+}
+.loto-bag img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.loto-bag-shake {
+  visibility: hidden;
+}
+button.loto-bag {
+  cursor: grab;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  transform: translate(var(--dx, 0px), var(--dy, 0px)) rotate(var(--tilt, 0deg));
+  background: 0 0;
+  border: 0;
+  border-radius: 8px;
+  padding: 0;
+  transition: transform 0.3s cubic-bezier(0.3, 1.6, 0.6, 1);
+}
+button.loto-bag[data-held] {
+  z-index: 6;
+  cursor: grabbing;
+  transition: transform 60ms linear;
+}
+button.loto-bag:not([data-held], [data-shaking]) {
+  animation: 1.2s ease-in-out infinite loto-breathe;
+}
+button.loto-bag:focus-visible {
+  outline: 3px solid var(--loto-gold);
+  outline-offset: 2px;
+}
+.loto-bag[data-shaking] {
+  animation: 0.4s linear infinite loto-rock;
+}
+.loto-bag[data-shaking] .loto-bag-still {
+  visibility: hidden;
+}
+.loto-bag[data-shaking] .loto-bag-shake--1 {
+  animation: 0.24s step-end infinite loto-shake-a;
+}
+.loto-bag[data-shaking] .loto-bag-shake--2 {
+  animation: 0.24s step-end infinite loto-shake-b;
+}
+.loto-bag[data-shaking]:after {
+  content: "lộc cộc";
+  color: var(--loto-ink);
+  white-space: nowrap;
+  font-weight: 800;
+  animation: 0.7s ease-out infinite loto-rise;
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  translate: -50%;
+}
+.loto-bag-count {
+  background: var(--loto-veil);
+  color: var(--loto-gold);
+  border-radius: 99px;
+  padding: 0 6px;
+  font-size: 0.9em;
+  font-weight: 700;
+  position: absolute;
+  top: -4%;
+  right: -6%;
+}
+.loto-tray {
+  width: calc(var(--u) * 6);
+  aspect-ratio: 1;
+  image-rendering: pixelated;
+  top: 46%;
+  left: 32%;
+  translate: -50% -50%;
+}
+.loto-tray[data-tray="1"] {
+  left: 68%;
+}
+.loto-tray[data-of="3"] {
+  left: 26%;
+}
+.loto-tray[data-of="3"][data-tray="1"] {
+  left: 50%;
+}
+.loto-tray[data-of="3"][data-tray="2"] {
+  left: 74%;
+}
+.loto-bag[data-away] {
+  visibility: hidden;
+}
+.loto-tray[data-dark] {
+  border: 3px solid var(--loto-navy);
+  box-sizing: border-box;
+  background: #3a3226;
+  border-radius: 50%;
+}
+.loto-mat:has(.loto-tray[data-dark]) {
+  box-shadow: inset 0 0 0 100vmax #12151f73;
+}
+.loto-tray[data-calling] {
+  z-index: 3;
+  animation: 2.5s ease-in-out both loto-call;
+}
+.loto-top {
+  z-index: 5;
+  pointer-events: none;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  width: max-content;
+  max-width: 96%;
+  display: flex;
+  top: max(3px, 5%);
+  left: 50%;
+  translate: -50%;
+}
+.loto-effects,
+.loto-recent {
+  gap: 4px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+.loto-effects li {
+  pointer-events: auto;
+}
+.loto-recent {
+  flex: none;
+}
+.loto-recent button {
+  height: max(24px, calc(var(--u) * 2.6));
+  border: 1px solid var(--loto-line-strong);
+  background: var(--loto-veil);
+  cursor: pointer;
+  pointer-events: auto;
+  border-radius: 6px;
+  align-items: center;
+  gap: 1px;
+  padding: 0 3px;
+  display: flex;
+}
+.loto-recent button[data-open] {
+  border-color: var(--loto-gold);
+}
+.loto-recent img {
+  height: max(20px, calc(var(--u) * 2.2));
+}
+.loto-recent-face {
+  width: max(16px, calc(var(--u) * 1.8));
+  height: max(16px, calc(var(--u) * 1.8));
+  border-radius: 4px;
+  font-size: 10px;
+  overflow: hidden;
+}
+.loto-recent-face img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.loto-effects li {
+  min-width: 0;
+  color: var(--loto-cream);
+  font-size: max(10px, calc(var(--u) * 1.05));
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background: #8a5a1c;
+  border-radius: 99px;
+  padding: 0 8px;
+  font-weight: 700;
+  overflow: hidden;
+}
+.loto-effects li[data-soon] {
+  opacity: 0.75;
+}
+.loto-plate {
+  z-index: 9;
+  box-sizing: border-box;
+  pointer-events: none;
+  background: #12151ff5;
+  border: 3px solid #ff6b61;
+  border-radius: 10px;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  animation: 0.25s ease-out loto-pop;
+  display: flex;
+  position: absolute;
+}
+.loto-plate[data-kind="table"] {
+  border-color: var(--loto-gold);
+}
+.loto-plate[data-kind="self"] {
+  border-color: #7bc67e;
+}
+.loto-plate[data-leaving] {
+  animation: 0.22s ease-in forwards loto-shrink;
+}
+.loto-plate img {
+  width: max(58px, calc(var(--u) * 6.4));
+  aspect-ratio: 73/113;
+  flex: none;
+}
+.loto-plate p {
+  min-width: 0;
+}
+.loto-plate :is(strong, small, span) {
+  display: block;
+}
+.loto-plate strong {
+  color: var(--loto-gold);
+  font-size: 1.3em;
+  line-height: 1.1;
+}
+.loto-plate small {
+  color: var(--loto-muted);
+}
+.loto-plate [data-first] {
+  display: none;
+}
+.loto-plate[data-size="tall"] {
+  width: max(190px, calc(var(--u) * 21));
+  text-align: center;
+  flex-direction: column;
+}
+.loto-plate[data-size="wide"] {
+  width: min(96cqw, 300px);
+}
+.loto-plate[data-table][data-size="wide"] {
+  width: min(96cqw, 420px);
+}
+.loto-plate[data-table][data-size="tall"] {
+  width: max(240px, calc(var(--u) * 28));
+}
+.loto-plate[data-size="slim"] {
+  border-width: 2px;
+  width: min(96cqw, 300px);
+  padding: 1px 5px;
+  line-height: 1.1;
+}
+.loto-plate[data-size="slim"] img {
+  width: 22px;
+}
+.loto-plate[data-size="slim"] :is(small, [data-full]) {
+  display: none;
+}
+.loto-plate[data-size="slim"] [data-first] {
+  font-size: 11px;
+  display: block;
+}
+.loto-plate[data-size="slim"] strong {
+  font-size: 15px;
+}
+.loto-previous {
+  width: calc(var(--u) * 4);
+  opacity: 0.75;
+  pointer-events: none;
+  justify-items: center;
+  display: grid;
+  top: 46%;
+  left: 13%;
+  translate: -50% -50%;
+}
+.loto-previous small {
+  background: var(--loto-veil);
+  font-size: max(10px, calc(var(--u) * 0.9));
+  white-space: nowrap;
+  border-radius: 99px;
+  padding: 0 4px;
+  line-height: 1.3;
+}
+.loto-previous i {
+  width: max(26px, calc(var(--u) * 3.4));
+  aspect-ratio: 1;
+  image-rendering: pixelated;
+}
+.loto-line {
+  z-index: 4;
+  width: max-content;
+  max-width: 96%;
+  padding: calc(var(--u) * 0.5) calc(var(--u) * 1.6);
+  background: var(--loto-veil);
+  font-size: max(15px, calc(var(--u) * 1.7));
+  text-align: center;
+  text-wrap: balance;
+  border-radius: 8px;
+  font-weight: 700;
+  animation: 0.25s ease-out loto-pop;
+  top: 76%;
+  left: 50%;
+  translate: -50% -50%;
+}
+.loto-line[data-phase="call"] {
+  top: 88%;
+}
+.loto-line[data-phase="choose"] {
+  top: 13%;
+}
+.loto-line small {
+  color: var(--loto-muted);
+  font-size: 0.75em;
+  font-weight: 400;
+  display: block;
+}
+.loto-timer {
+  width: calc(var(--u) * 30);
+  max-width: 90%;
+  height: max(8px, calc(var(--u) * 1));
+  background: var(--loto-navy);
+  border-radius: 99px;
+  top: 94%;
+  left: 50%;
+  translate: -50% -50%;
+}
+.loto-timer i {
+  border-radius: inherit;
+  background: var(--loto-gold);
+  transform-origin: 0;
+  height: 100%;
+  transition: transform 1s linear;
+  display: block;
+}
+@starting-style {
+  .loto-timer i {
+    transform: scaleX(1) !important;
+  }
+}
+.loto-timer[data-urgent] i {
+  background: var(--loto-red);
+}
+.loto-timer span {
+  background: var(--loto-veil);
+  font-variant-numeric: tabular-nums;
+  border-radius: 99px;
+  padding: 0 6px;
+  font-weight: 700;
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 8px);
+  translate: 0 -50%;
+}
+.loto-drawn {
+  z-index: 3;
+  width: max(48px, calc(var(--u) * 6.4));
+  aspect-ratio: 1;
+  background: 0 0;
+  border: 0;
+  padding: 0;
+  top: 76%;
+  left: 50%;
+  translate: -50% -50%;
+}
+.loto-drawn[data-place="0"] {
+  left: 30%;
+}
+.loto-drawn[data-place="2"] {
+  left: 70%;
+}
+button.loto-drawn {
+  cursor: pointer;
+}
+button.loto-drawn:hover .loto-token {
+  filter: brightness(1.12);
+}
+button.loto-drawn:focus-visible {
+  outline: 3px solid var(--loto-cream);
+  border-radius: 50%;
+}
+.loto-token {
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  animation: 0.5s ease-out both loto-jump;
+  display: block;
+}
+.loto-drawn[data-place="0"] .loto-token {
+  --from-x: 260%;
+}
+.loto-drawn[data-place="2"] .loto-token {
+  --from-x: -260%;
+}
+.loto-token--down {
+  border: 3px solid var(--loto-navy);
+  background: #e0a552;
+  border-radius: 50%;
+  scale: 0.8 0.68;
+  box-shadow: inset 0 -6px #a86f2c;
+}
+.loto-theme .btn {
+  background: var(--loto-panel);
+  color: var(--loto-cream);
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+.loto-theme .btn small {
+  font-size: 0.8em;
+  font-weight: 700;
+}
+.loto-theme .btn.loto-btn--gold,
+.loto-theme .btn.loto-cho[data-up] {
+  background: var(--loto-gold);
+  color: var(--loto-night);
+}
+.loto-hold {
+  color: var(--loto-gold);
+  white-space: nowrap;
+  text-shadow:
+    0 1px 0 var(--loto-night),
+    0 0 6px var(--loto-night);
+  pointer-events: none;
+  font-weight: 700;
+  top: 77%;
+  left: 50%;
+  translate: -50% -50%;
+}
+.loto-big {
+  z-index: 6;
+  color: var(--loto-gold);
+  font-size: max(44px, calc(var(--u) * 6));
+  white-space: nowrap;
+  pointer-events: none;
+  -webkit-text-stroke: 6px var(--loto-night);
+  paint-order: stroke fill;
+  font-weight: 800;
+  line-height: 1;
+  animation: 0.35s ease-out loto-pop;
+  top: 74%;
+  left: 50%;
+  translate: -50% -50%;
+}
+.loto-big--gone {
+  animation: 0.9s ease-out forwards loto-come-go;
+}
+.loto-big--line {
+  font-size: max(22px, calc(var(--u) * 2.8));
+}
+.loto-toast {
+  z-index: 6;
+  width: max-content;
+  max-width: 96%;
+  padding: calc(var(--u) * 0.7) calc(var(--u) * 1.4);
+  border: 2px solid var(--loto-gold);
+  background: var(--loto-veil);
+  text-align: center;
+  border-radius: 8px;
+  font-weight: 700;
+  animation: 0.25s ease-out loto-pop;
+  position: absolute;
+  bottom: -2%;
+  left: 50%;
+  translate: -50%;
+}
+.loto-grab {
+  z-index: 2;
+  inset: 0;
+}
+.loto-grab > .loto-big {
+  position: absolute;
+  top: 88%;
+}
+.loto-grab-grid {
+  width: min(92%, var(--u) * 66);
+  gap: calc(var(--u) * 1.2);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  place-content: center;
+  margin-inline: auto;
+  display: grid;
+  position: absolute;
+  inset: 7% 0 14%;
+}
+.loto-grab-grid[data-many] {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.loto-slot {
+  aspect-ratio: 148/52;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  background: 0 0;
+  border: 0;
+  padding: 0;
+  position: relative;
+}
+.loto-slot:disabled {
+  cursor: default;
+}
+.loto-slot-back,
+.loto-slot-ghost {
+  border-radius: 3px;
+  position: absolute;
+  inset: 0;
+}
+.loto-slot-back {
+  image-rendering: pixelated;
+  background: 50%/100% 100% no-repeat;
+}
+.loto-slot:not(:disabled):hover .loto-slot-back {
+  outline: 3px solid var(--loto-gold);
+}
+.loto-slot:focus-visible {
+  outline: 3px solid var(--loto-cream);
+}
+.loto-slot-ghost {
+  border: 2px dashed var(--loto-cream);
+  font-size: max(11px, calc(var(--u) * 1.1));
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background: #4a4a52;
+  place-items: center;
+  padding: 0 4px;
+  animation: 0.25s ease-out loto-pop;
+  display: grid;
+  overflow: hidden;
+}
+.loto-slot[data-late="0"] {
+  animation: 0.42s loto-late-a;
+}
+.loto-slot[data-late="1"] {
+  animation: 0.42s loto-late-b;
+}
+.loto-slot-dust {
+  opacity: 0;
+  pointer-events: none;
+  background: radial-gradient(closest-side, #f0e2c4cc, #f0e2c400);
+  border-radius: 50%;
+  position: absolute;
+  inset: -40% -14%;
+}
+.loto-big--count {
+  animation: 1s ease-out both loto-count;
+}
+.loto-grab[data-open] .loto-slot:not(:disabled) .loto-slot-back {
+  animation: loto-lift 1.3s ease-in-out calc(var(--i) * -0.17s) infinite;
+}
+.loto-veil {
+  background: var(--loto-focus-veil);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease-out;
+  position: absolute;
+  inset: 0;
+}
+.loto-room[data-focus] .loto-veil {
+  opacity: 1;
+}
+.loto-room[data-focus] .loto-mat {
+  box-shadow: inset 0 0 0 100vmax var(--loto-focus-veil);
+}
+.loto-room[data-focus] .loto-bottom:after {
+  content: "";
+  z-index: 1;
+  background: var(--loto-focus-veil);
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+.loto-room[data-focus="grab"] .loto-dock-hint,
+.loto-room[data-focus]
+  .loto-calls
+  > .btn:not(:disabled, [aria-disabled="true"]):is(:hover, :active, :focus-visible) {
+  z-index: 2;
+  position: relative;
+}
+.loto-room[data-focus]
+  :where(
+    .loto-seat,
+    .loto-mat
+      > :not(
+        .loto-grab,
+        .loto-timer,
+        .loto-line,
+        .loto-big,
+        .loto-info,
+        .loto-call-place,
+        .loto-peek
+      ),
+    .loto-left,
+    .loto-mine > :not(.loto-info, .loto-call-panel),
+    .loto-hand > :not(.loto-declare, .loto-call-panel),
+    .loto-done
+  ) {
+  filter: var(--loto-focus-dim);
+}
+.loto-room[data-focus="choose"] .loto-drawn,
+.loto-room[data-focus="hold"] :is(.loto-bag, .loto-hold),
+.loto-room[data-focus]
+  :is(.loto-charm, .loto-defence[data-filled], .loto-seat:has(.loto-seat-call[data-can])):is(
+    :hover,
+    :active,
+    :focus-visible
+  ) {
+  filter: none;
+}
+.loto-room[data-focus="target"] .loto-seat:has(.loto-seat-pick) {
+  filter: none;
+}
+.loto-room:is([data-focus="choose"], [data-focus="declare"]) .loto-mine > .loto-ticket {
+  filter: brightness(0.62) saturate(0.8);
+}
+.loto-room[data-focus="choose"] button.loto-drawn {
+  transition: transform 0.12s ease-out;
+  animation: 1.2s ease-in-out infinite loto-breathe;
+}
+.loto-room[data-focus="choose"] button.loto-drawn[data-place="1"] {
+  animation-delay: -0.4s;
+}
+.loto-room[data-focus="choose"] button.loto-drawn[data-place="2"] {
+  animation-delay: -0.8s;
+}
+.loto-room[data-focus="choose"] button.loto-drawn .loto-token {
+  filter: drop-shadow(0 0 2px var(--loto-gold)) drop-shadow(0 0 6px #ffd16699);
+  animation:
+    0.5s ease-out both loto-jump,
+    2s ease-in-out 0.6s infinite loto-token-hop;
+}
+.loto-room[data-focus="choose"] button.loto-drawn[data-place="1"] .loto-token {
+  animation-delay: 0s, 0.78s;
+}
+.loto-room[data-focus="choose"] button.loto-drawn[data-place="2"] .loto-token {
+  animation-delay: 0s, 0.96s;
+}
+.loto-room[data-focus="choose"] button.loto-drawn:is(:hover, :focus-visible) {
+  transform: translateY(-10%);
+}
+.loto-room[data-focus="choose"] button.loto-drawn:active {
+  transform: translateY(-4%) scale(0.96);
+}
+.loto-room[data-focus="choose"] button.loto-drawn:hover .loto-token {
+  filter: brightness(1.12) drop-shadow(0 0 3px var(--loto-gold)) drop-shadow(0 0 8px #ffd166bf);
+}
+.loto-room[data-focus="choose"] button.loto-drawn[data-hurry] .loto-token {
+  animation:
+    0.5s ease-out both loto-jump,
+    0.16s linear infinite loto-jitter;
+}
+.loto-bottom-area {
+  z-index: 3;
+  gap: calc(var(--u) * 1.4);
+  padding: 0 calc(var(--u) * 1);
+  pointer-events: none;
+  grid-template-columns: minmax(auto, 1fr) auto minmax(auto, 1fr);
+  align-items: center;
+  display: grid;
+  position: absolute;
+  inset: 66% 0 0;
+}
+.loto-bottom-area > * {
+  pointer-events: auto;
+}
+.loto-left {
+  justify-self: end;
+  align-items: center;
+  gap: calc(var(--u) * 1);
+  flex-direction: column;
+  display: flex;
+}
+.loto-bottom {
+  --u: 10px;
+}
+.loto-calls {
+  gap: 10px;
+  display: flex;
+}
+.loto-theme .btn.loto-cho,
+.loto-theme .btn.loto-kinh {
+  letter-spacing: 0.2px;
+  min-width: 96px;
+  font-size: 16px;
+}
+.loto-cho-short,
+.loto-kinh-short {
+  display: none;
+}
+.loto-cho-hint {
+  z-index: 2;
+  border: 1px solid var(--loto-gold);
+  width: max-content;
+  max-width: min(340px, 100% - 24px);
+  color: var(--loto-cream);
+  text-align: center;
+  text-wrap: balance;
+  pointer-events: none;
+  background: #12151ff0;
+  border-radius: 8px;
+  margin: 0;
+  padding: 6px 12px;
+  font-size: 13px;
+  line-height: 1.3;
+  animation: 0.25s ease-out loto-hint-in;
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  translate: -50%;
+}
+.loto-dock-status {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: calc(50% - 190px);
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  overflow: hidden;
+  translate: 0 -50%;
+}
+.loto-theme .btn.loto-kinh[data-ready] {
+  background: var(--loto-red);
+  animation: 0.45s ease-in-out infinite loto-throb;
+}
+.loto-beads {
+  align-items: center;
+  gap: calc(var(--u) * 0.4);
+  color: var(--loto-muted);
+  display: flex;
+}
+.loto-beads img {
+  width: 16px;
+}
+.loto-flag-slot {
+  width: calc(var(--u) * 8.4);
+  height: calc(var(--u) * 10);
+  padding-bottom: calc(var(--u) * 0.4);
+  border: 2px dashed var(--loto-muted);
+  color: var(--loto-muted);
+  font-size: max(11px, calc(var(--u) * 1.1));
+  text-align: center;
+  background: #12151f80;
+  border-radius: 8px;
+  place-items: end center;
+  line-height: 1.1;
+  display: grid;
+  position: relative;
+}
+.loto-flag-slot[data-on] {
+  border: 3px solid var(--loto-gold);
+  color: var(--loto-gold);
+  font-weight: 700;
+}
+.loto-flag-slot[data-soon] .loto-pot {
+  opacity: 0.4;
+}
+.loto-flag-slot .loto-pot {
+  position: absolute;
+  bottom: calc(2.4em + 6px);
+  left: 50%;
+  translate: -50%;
+}
+.loto-flag-number {
+  top: 4px;
+  right: 4px;
+}
+.loto-flag-beads {
+  color: var(--loto-gold);
+  font-style: normal;
+  font-weight: 800;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+}
+.loto-flag-pick {
+  border: 2px solid var(--loto-gold);
+  background: linear-gradient(transparent 60%, var(--loto-night) 62%);
+  color: var(--loto-gold);
+  font: 700 max(12px, calc(var(--u) * 1.2)) / 1.2 var(--font-body);
+  cursor: pointer;
+  border-radius: 6px;
+  place-items: end center;
+  padding: 0 0 2px;
+  display: grid;
+  position: absolute;
+  inset: 0;
+}
+.loto-flag-pick:focus-visible {
+  outline: 3px solid var(--loto-cream);
+}
+.loto-mine {
+  width: calc(var(--u) * 34);
+  position: relative;
+}
+.loto-in[data-set="90"] .loto-mine {
+  width: calc(var(--u) * 44);
+}
+.loto-mine > .loto-ticket {
+  animation: 0.66s loto-ticket-in;
+}
+.loto-mine[data-stunned] {
+  animation: 0.35s linear 2 loto-shake;
+}
+.loto-mine-bag {
+  right: calc(var(--u) * -1.6);
+  top: calc(var(--u) * -2.4);
+  width: calc(var(--u) * 4);
+  pointer-events: none;
+  position: absolute;
+}
+.loto-stun,
+.loto-ticket-note {
+  pointer-events: none;
+  position: absolute;
+}
+.loto-stun {
+  color: #ff6b61;
+  font-size: max(20px, calc(var(--u) * 2.2));
+  background: #12151fb8;
+  border-radius: 4px;
+  place-content: center;
+  justify-items: center;
+  font-weight: 800;
+  display: grid;
+  inset: 0;
+}
+.loto-stun[data-splash] {
+  animation: 0.1s 0.85s backwards loto-appear;
+}
+.loto-stun small {
+  color: var(--loto-cream);
+  font-size: 0.65em;
+  font-weight: 700;
+}
+.loto-ticket-note {
+  background: var(--loto-veil);
+  color: var(--loto-gold);
+  white-space: nowrap;
+  border-radius: 99px;
+  padding: 1px 10px;
+  font-size: 0.9em;
+  bottom: 100%;
+  left: 50%;
+  translate: -50% -2px;
+}
+.loto-side {
+  justify-self: start;
+  align-items: center;
+  gap: calc(var(--u) * 1);
+  flex-direction: column;
+  display: flex;
+  position: relative;
+}
+.loto-hand {
+  --card: calc(var(--u) * 5.2);
+  justify-content: center;
+  gap: calc(var(--u) * 0.6);
+  width: calc(var(--u) * 28.4);
+  display: flex;
+  position: relative;
+}
+.loto-hand:has(.loto-charm:nth-child(5)) {
+  gap: 1px;
+}
+.loto-charm {
+  flex: 0 1 var(--card);
+  cursor: pointer;
+  background: 0 0;
+  border: 0;
+  min-width: 0;
+  padding: 0;
+  transition: translate 0.15s;
+  position: relative;
+}
+:is(.loto-charm:has(+ .loto-defence), .loto-defence) {
+  width: var(--card);
+  flex: none;
+}
+.loto-charm img {
+  pointer-events: none;
+  max-width: none;
+  position: relative;
+}
+.loto-hand .loto-charm img {
+  width: var(--card);
+}
+.loto-charm img,
+.loto-defence img {
+  width: 100%;
+  display: block;
+}
+.loto-charm[data-idle] {
+  filter: brightness(0.7);
+}
+.loto-charm[data-idle][data-selected] {
+  filter: none;
+}
+.loto-charm[data-selected],
+.loto-defence[data-selected] {
+  z-index: 1;
+  translate: 0 -12%;
+}
+.loto-charm[data-selected] img,
+.loto-defence[data-selected] {
+  outline: 3px solid var(--loto-gold);
+}
+.loto-defence {
+  aspect-ratio: 73/113;
+  border: 2px dashed var(--loto-muted);
+  color: var(--loto-muted);
+  font-size: max(11px, calc(var(--u) * 1));
+  text-align: center;
+  border-radius: 6px;
+  place-items: center;
+  display: grid;
+}
+.loto-defence[data-filled] {
+  border: 2px solid var(--loto-blue);
+  cursor: pointer;
+  background: 0 0;
+  padding: 0;
+}
+.loto-theme .btn.loto-done {
+  min-width: calc(var(--u) * 12);
+}
+.loto-theme .btn.loto-done[data-done] {
+  opacity: 1;
+  background: #2f6f4f;
+}
+.loto-info {
+  z-index: 7;
+  gap: calc(var(--u) * 1);
+  box-sizing: border-box;
+  width: calc(var(--u) * 48);
+  max-height: 86%;
+  padding: calc(var(--u) * 0.7) calc(var(--u) * 1);
+  border: 2px solid var(--loto-gold);
+  background: #12151ff7;
+  border-radius: 8px;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  animation: 0.25s ease-out loto-pop;
+  display: grid;
+  bottom: 11%;
+  left: 50%;
+  overflow-y: auto;
+  translate: -50%;
+}
+.loto-mine .loto-info {
+  z-index: 3;
+  width: auto;
+  max-height: none;
+  position: absolute;
+  inset: 0;
+  translate: none;
+}
+.loto-info > img {
+  width: calc(var(--u) * 5.2);
+}
+.loto-info > .loto-pot {
+  width: 64px;
+}
+.loto-info-text {
+  flex-direction: column;
+  display: flex;
+}
+.loto-info b {
+  color: var(--loto-gold);
+  font-size: 1.25em;
+}
+.loto-info i {
+  color: #ff6b61;
+  font-size: 0.85em;
+  font-style: normal;
+  font-weight: 700;
+}
+.loto-info[data-kind="defence"] i {
+  color: #7bb6ff;
+}
+.loto-info[data-kind="table"] i {
+  color: var(--loto-gold);
+}
+.loto-info[data-kind="self"] i {
+  color: #7bc67e;
+}
+.loto-hand-locked {
+  z-index: 2;
+  background: var(--loto-veil);
+  color: #ff6b61;
+  pointer-events: none;
+  border-radius: 99px;
+  width: max-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 1px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  position: absolute;
+  inset: auto 0 0;
+}
+.loto-charm[data-let-go="picked"] img {
+  outline-style: solid !important;
+}
+.loto-charm[data-let-go] img {
+  outline: 2px dashed var(--loto-red);
+  outline-offset: -2px;
+}
+.loto-info u {
+  color: var(--loto-muted);
+  text-decoration: none;
+}
+.loto-info-actions {
+  flex-direction: column;
+  gap: 8px;
+  display: flex;
+}
+.loto-info[data-sheet] {
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: auto;
+  max-height: none;
+  padding: 14px;
+  font-size: 15px;
+  line-height: 1.4;
+  display: flex;
+  position: static;
+  translate: none;
+}
+.loto-info[data-sheet] > img {
+  width: 146px;
+  image-rendering: pixelated;
+}
+.loto-info-actions .btn {
+  min-height: 44px;
+}
+.loto-declare {
+  box-sizing: border-box;
+  z-index: 4;
+  border: 2px solid var(--loto-gold);
+  background: var(--loto-night);
+  border-radius: 8px;
+  flex-direction: column;
+  gap: 4px;
+  min-height: calc(100% + 8px);
+  padding: 4px 6px;
+  animation: 0.25s ease-out loto-pop;
+  display: flex;
+  position: absolute;
+  inset: auto -4px -4px;
+  overflow: hidden;
+}
+.loto-declare-head {
+  white-space: nowrap;
+  align-items: baseline;
+  gap: 8px;
+  display: flex;
+}
+.loto-declare-head b {
+  color: var(--loto-gold);
+  flex: 1 1 0;
+}
+.loto-declare small {
+  color: var(--loto-muted);
+  font-size: max(11px, calc(var(--u) * 1.05));
+  line-height: 1.1;
+}
+.loto-declare-head button {
+  color: var(--loto-muted);
+  font: 700 13px / 1.4 var(--font-body);
+  cursor: pointer;
+  background: 0 0;
+  border: 0;
+  margin: -6px -4px -6px 0;
+  padding: 8px;
+  text-decoration: underline;
+}
+.loto-declare-numbers {
+  flex: auto;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  grid-auto-rows: minmax(34px, 1fr);
+  gap: 4px;
+  display: grid;
+}
+.loto-declare-numbers button {
+  border: 2px solid var(--loto-line-strong);
+  background: var(--loto-cream);
+  min-width: 0;
+  color: var(--loto-ink);
+  font: 800 15px / 1 var(--font-body);
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 0;
+}
+.loto-declare-numbers button[data-real] {
+  border-color: #3d8f42;
+  box-shadow: 0 0 0 2px #7bc67e;
+}
+.loto-declare-numbers button[data-picked] {
+  border-color: var(--loto-red);
+  background: var(--loto-gold);
+}
+.loto-call-place {
+  z-index: 7;
+  width: calc(var(--u) * 23);
+  bottom: 9%;
+  left: 0;
+}
+.loto-call-place[data-side="right"] {
+  left: auto;
+  right: 0;
+}
+.loto-call-panel {
+  box-sizing: border-box;
+  padding: calc(var(--u) * 0.6);
+  border: 2px solid var(--loto-gold);
+  background: #12151ff7;
+  border-radius: 8px;
+  gap: 2px 6px;
+  animation: 0.25s ease-out loto-pop;
+  display: grid;
+}
+.loto-call-panel p {
+  color: var(--loto-cream);
+  font-size: max(11px, calc(var(--u) * 1.05));
+  line-height: 1.25;
+}
+.loto-theme .btn.loto-call-btn {
+  background: var(--loto-red);
+  height: auto;
+  min-height: 36px;
+  font-size: max(13px, calc(var(--u) * 1.25));
+  text-overflow: ellipsis;
+  padding: 2px 8px;
+  overflow: hidden;
+}
+.loto-call-close {
+  color: var(--loto-muted);
+  font: 700 12px / 1.4 var(--font-body);
+  cursor: pointer;
+  background: 0 0;
+  border: 0;
+  justify-self: end;
+  padding: 0 4px;
+  text-decoration: underline;
+}
+.loto-hand > .loto-call-panel {
+  z-index: 4;
+  min-height: calc(100% + 8px);
+  position: absolute;
+  inset: auto -4px -4px;
+}
+.loto-ticket {
+  border: 3px solid var(--loto-frame);
+  border-bottom-color: var(--loto-frame-shade);
+  outline: 2px solid var(--loto-navy);
+  background: var(--loto-frame);
+  box-sizing: border-box;
+  border-radius: 4px;
+  gap: 2px;
+  width: 100%;
+  padding: 2px;
+  display: grid;
+}
+.loto-ticket[data-small] {
+  max-width: 320px;
+  margin-inline: auto;
+}
+.loto-cell {
+  aspect-ratio: 1;
+  background: var(--loto-paper);
+  min-width: 0;
+  color: var(--loto-ink);
+  font: 700 max(15px, calc(var(--u) * 2)) / 1 var(--font-body);
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  border: 0;
+  border-radius: 1px;
+  place-items: center;
+  padding: 0;
+  display: grid;
+  position: relative;
+}
+.loto-ticket[data-columns="6"] .loto-cell {
+  font-size: max(20px, calc(var(--u) * 2.4));
+}
+.loto-ticket[data-small] .loto-cell {
+  font-size: 13px;
+}
+button.loto-cell {
+  cursor: pointer;
+}
+button.loto-cell:disabled {
+  cursor: default;
+}
+button.loto-cell:focus-visible {
+  outline: 3px solid var(--loto-gold);
+  outline-offset: -3px;
+}
+.loto-cell--blank {
+  background: var(--loto-blank);
+}
+.loto-ticket[data-blind] .loto-cell:not(.loto-cell--blank) {
+  background: repeating-linear-gradient(45deg, var(--loto-paper) 0 4px, var(--loto-blank) 4px 8px);
+}
+.loto-cell[data-pick] {
+  animation: 0.9s ease-in-out infinite alternate loto-glow;
+}
+.loto-cell[data-careless] {
+  animation: 0.3s steps(2, end) 4 loto-careless;
+}
+.loto-num[data-missed] {
+  color: var(--loto-red);
+  -webkit-text-decoration: underline wavy var(--loto-red);
+  text-decoration: underline wavy var(--loto-red);
+}
+.loto-num[data-held] {
+  color: #0000;
+}
+.loto-seed {
+  aspect-ratio: 1;
+  image-rendering: pixelated;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  margin: auto;
+  position: absolute;
+  inset: 14%;
+}
+.loto-ticket[data-playable] .loto-seed {
+  animation: 0.38s loto-seed-in;
+}
+.loto-ticket[data-playable] .loto-seed[data-hop] {
+  animation:
+    0.38s loto-seed-in,
+    0.3s loto-hop;
+}
+.loto-seed[data-pending] {
+  opacity: 0.45;
+}
+.loto-num-held {
+  --ring: var(--loto-navy);
+  z-index: 1;
+  color: var(--loto-cream);
+  font: 800 max(12px, 0.6em) / 1 var(--font-body);
+  letter-spacing: 1px;
+  text-shadow:
+    -2px -2px 0 var(--ring),
+    -1px -2px 0 var(--ring),
+    0 -2px 0 var(--ring),
+    1px -2px 0 var(--ring),
+    2px -2px 0 var(--ring),
+    -2px -1px 0 var(--ring),
+    2px -1px 0 var(--ring),
+    -2px 0 0 var(--ring),
+    2px 0 0 var(--ring),
+    -2px 1px 0 var(--ring),
+    2px 1px 0 var(--ring),
+    -2px 2px 0 var(--ring),
+    -1px 2px 0 var(--ring),
+    0 2px 0 var(--ring),
+    1px 2px 0 var(--ring),
+    2px 2px 0 var(--ring),
+    -1px -1px 0 var(--ring),
+    1px -1px 0 var(--ring),
+    -1px 1px 0 var(--ring),
+    1px 1px 0 var(--ring);
+  pointer-events: none;
+  position: absolute;
+  top: 3px;
+  left: 4px;
+}
+.loto-peek {
+  z-index: 5;
+  width: max(250px, calc(var(--u) * 30));
+  max-width: 96%;
+  padding: calc(var(--u) * 0.8);
+  border: 2px solid var(--loto-gold);
+  text-align: center;
+  background: #12151ff7;
+  border-radius: 8px;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+}
+.loto-peek p {
+  margin-bottom: 4px !important;
+}
+.loto-fx-layer {
+  z-index: 8;
+  font-size: var(--u);
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+.loto-fx-layer > * {
+  image-rendering: pixelated;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+.loto-fly-card {
+  aspect-ratio: 73/113;
+  width: max(40px, 5.6em);
+}
+.loto-fly-card--big {
+  z-index: 1;
+  width: max(56px, 8em);
+}
+.loto-fly-ticket {
+  aspect-ratio: 148/52;
+  width: max(90px, 13em);
+}
+.loto-fly-seed {
+  aspect-ratio: 1;
+  width: max(22px, 2.6em);
+}
+.loto-fly-bead {
+  aspect-ratio: 1;
+  width: 32px;
+}
+.loto-fly-token {
+  aspect-ratio: 1;
+  width: max(40px, 6em);
+}
+.loto-bit {
+  aspect-ratio: 1;
+  width: max(6px, 0.9em);
+}
+.loto-say-fx {
+  background: var(--loto-veil);
+  color: var(--loto-gold);
+  white-space: nowrap;
+  border-radius: 99px;
+  padding: 2px 10px;
+  font-size: max(14px, 1.7em);
+  font-weight: 800;
+}
+.loto-say-fx[data-tone="bad"] {
+  color: #ff6b61;
+}
+.loto-say-fx[data-tone="good"] {
+  color: #7bc67e;
+}
+.loto-notices {
+  z-index: 9;
+  pointer-events: none;
+  flex-direction: column;
+  gap: 4px;
+  width: max-content;
+  max-width: min(94%, 460px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  position: absolute;
+  top: 17%;
+  left: 50%;
+  translate: -50%;
+}
+.loto-notices li {
+  border: 2px solid var(--loto-line-strong);
+  background: #12151ff2;
+  border-radius: 8px;
+  padding: 6px 12px;
+  animation: 0.25s ease-out loto-pop;
+}
+.loto-notices .loto-refusal {
+  border-color: var(--loto-red);
+  animation: 0.25s ease-out loto-pop;
+}
+.loto-notices li[data-tone="good"] {
+  border-color: #7bc67e;
+}
+.loto-notices li[data-tone="bad"] {
+  border-color: var(--loto-red);
+}
+.loto-kinh-banner {
+  z-index: 10;
+  padding: calc(var(--u) * 1) calc(var(--u) * 4);
+  border: 5px solid var(--loto-gold);
+  background: var(--loto-red);
+  text-align: center;
+  pointer-events: none;
+  border-radius: 12px;
+  animation: 0.4s ease-in both loto-stamp;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  translate: -50% -50%;
+  rotate: -4deg;
+}
+.loto-kinh-banner strong {
+  font-size: max(48px, calc(var(--u) * 6));
+  font-weight: 800;
+  line-height: 1.1;
+  display: block;
+}
+.loto-kinh-banner span {
+  font-size: max(15px, calc(var(--u) * 1.6));
+  font-weight: 700;
+}
+.loto-in[data-win]:before {
+  content: "";
+  background: #0a0c149e;
+  position: absolute;
+  inset: 0;
+}
+.loto-in[data-win] :is(.loto-mat, .loto-bottom-area) {
+  filter: brightness(0.35);
+}
+.loto-in[data-win] .loto-seat:not([data-lit], :has(.loto-seat-regret)) {
+  filter: brightness(0.35);
+}
+.loto-in[data-win="1"]:not([data-kinh]) :is(.loto-mat, .loto-seat) {
+  filter: none;
+}
+.loto-seat[data-lit] {
+  z-index: 4;
+}
+.loto-seat[data-lit] .table-seat {
+  outline: 4px solid var(--loto-gold);
+  animation: 0.5s 3 loto-throb;
+}
+.loto-seat-regret {
+  z-index: 5;
+  background: var(--loto-veil);
+  color: #ff6b61;
+  text-align: center;
+  border-radius: 6px;
+  width: max-content;
+  max-width: calc(100% + 8px);
+  padding: 2px 6px;
+  font-weight: 800;
+  line-height: 1.1;
+  animation: 0.3s ease-out loto-pop;
+  position: absolute;
+  inset: 50% auto auto 50%;
+  translate: -50% -50%;
+}
+.loto-seat-regret b {
+  color: var(--loto-cream);
+  display: block;
+}
+.loto-win {
+  z-index: 10;
+  position: absolute;
+  inset: 0;
+}
+.loto-win-skip {
+  z-index: 1;
+  cursor: pointer;
+  background: 0 0;
+  border: 0;
+  padding: 0;
+  position: absolute;
+  inset: 0;
+}
+.loto-win-shout {
+  color: var(--loto-gold);
+  font-size: max(44px, calc(var(--u) * 6));
+  white-space: nowrap;
+  -webkit-text-stroke: 8px var(--loto-red);
+  paint-order: stroke fill;
+  line-height: 1;
+  animation: 0.4s ease-in both loto-stamp;
+  position: absolute;
+  translate: -50% -50%;
+}
+.loto-win-shout--all {
+  left: 50%;
+  top: calc(var(--mat-top, 20%) + 18%);
+  width: 94%;
+  font-size: max(26px, calc(var(--u) * 4));
+  text-align: center;
+  white-space: normal;
+}
+.loto-win-body {
+  inset: var(--mat-top, 20%) 0 0;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+  position: absolute;
+}
+.loto-win-tickets {
+  grid-template-columns: repeat(min(var(--n), var(--across, 3)), minmax(0, calc(var(--u) * 42)));
+  justify-content: center;
+  gap: 10px;
+  width: 94%;
+  transition: scale 0.3s;
+  display: grid;
+}
+.loto-win[data-beat="3"] .loto-win-tickets {
+  scale: 0.85;
+}
+.loto-win-ticket {
+  text-align: center;
+  position: relative;
+}
+.loto-win-ticket > span {
+  color: var(--loto-gold);
+  font-weight: 700;
+}
+.loto-win-ticket .loto-ticket {
+  max-width: none;
+  animation: 0.16s ease-out 0.72s backwards loto-win-face;
+}
+.loto-win-back {
+  z-index: 1;
+  width: 100%;
+  animation:
+    0.56s ease-in-out both loto-win-fly,
+    0.16s ease-in 0.56s forwards loto-win-turn;
+  position: absolute;
+  inset: 0;
+}
+.loto-cell[data-win] .loto-seed {
+  animation: loto-seed-in 0.4s calc(0.8s + var(--turn) * 0.4s) ease-out backwards;
+}
+.loto-cell[data-win="all"] .loto-seed {
+  animation-delay: calc(0.8s + var(--turn) * 0.11s);
+}
+.loto-cell em {
+  z-index: 2;
+  background: var(--loto-veil);
+  color: var(--loto-gold);
+  opacity: 0;
+  animation: loto-win-number 1s calc(0.8s + var(--turn) * 0.4s) ease-out;
+  border-radius: 99px;
+  padding: 0 6px;
+  font-size: max(16px, 1.1em);
+  font-style: normal;
+  position: absolute;
+  bottom: 70%;
+}
+.loto-win[data-beat="3"] :is(.loto-win-back, em) {
+  display: none;
+}
+.loto-win[data-beat="3"] :is(.loto-ticket, .loto-seed) {
+  animation: none !important;
+}
+.loto-win-honour {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 20px;
+  max-width: 96%;
+  display: flex;
+}
+.loto-win-name {
+  border: 3px solid var(--loto-gold);
+  background: var(--loto-veil);
+  color: var(--loto-gold);
+  font-size: max(22px, calc(var(--u) * 3.4));
+  border-radius: 10px;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 14px;
+  animation: 0.35s ease-out loto-pop;
+  display: flex;
+}
+.loto-win-avatar {
+  width: max(44px, calc(var(--u) * 5.6));
+  height: max(44px, calc(var(--u) * 5.6));
+  overflow: hidden;
+}
+.loto-win-avatar img,
+.loto-result-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.loto-win-name > img {
+  width: 64px;
+}
+.loto-in[data-win] .loto-win-mine {
+  background: var(--loto-veil);
+  color: #ff6b61;
+  font-size: max(18px, calc(var(--u) * 2));
+  border-radius: 99px;
+  padding: 4px 14px;
+  font-weight: 800;
+  animation: 0.3s ease-out 0.4s backwards loto-pop;
+}
+.loto-win[data-beat="3"] .loto-win-tickets[data-many] {
+  display: none;
+}
+.lobby-panel.loto-result {
+  border: 3px solid var(--loto-gold);
+  width: min(100% - 12px, 900px);
+  color: var(--loto-text);
+  background: #12151ff7;
+  font-size: 14px;
+}
+.loto-result :is(p, h5) {
+  margin: 0;
+}
+.loto-result h5 {
+  color: var(--loto-muted);
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+.loto-result-head {
+  border-bottom: 1px solid #ffffff1f;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  display: flex;
+}
+.loto-result-head p {
+  flex: 1;
+  min-width: 0;
+}
+.loto-result-head strong {
+  color: var(--loto-gold);
+  font-size: 24px;
+  line-height: 1.15;
+  display: block;
+}
+.loto-result-head span {
+  color: var(--loto-muted);
+}
+.loto-result-head .match-result-time {
+  justify-content: flex-start;
+  display: flex;
+}
+.loto-result-head > img {
+  width: 64px;
+  image-rendering: pixelated;
+}
+.loto-result-avatar {
+  flex: none;
+  width: 52px;
+  height: 52px;
+  overflow: hidden;
+}
+.lobby-panel > .loto-result-scroll {
+  --u: 5px;
+  overscroll-behavior: contain;
+  flex: 0 auto;
+  grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+  gap: 10px 16px;
+  min-height: 0;
+  padding: 10px 12px;
+  display: grid;
+  overflow: hidden auto;
+}
+.loto-result-tickets {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: 12px;
+  display: grid;
+}
+.loto-result-tickets > :only-child {
+  grid-column: 1/-1;
+}
+.loto-result-tickets .loto-ticket[data-small] {
+  max-width: none;
+}
+.loto-result-tickets p {
+  color: var(--loto-muted);
+  margin-top: 4px;
+  font-size: 12px;
+}
+.loto-result .loto-cell:has([data-missed]) {
+  box-shadow: inset 0 0 0 3px var(--loto-gold);
+}
+.loto-result .loto-num[data-missed] {
+  color: inherit;
+  text-decoration: none;
+}
+.loto-result-table .roster-row {
+  counter-increment: loto-rank;
+}
+.loto-result-table .roster-row:before {
+  content: counter(loto-rank);
+  width: 1.4em;
+  color: var(--loto-muted);
+  text-align: center;
+  flex: none;
+  font-weight: 700;
+}
+.loto-result-table .roster-row.is-me {
+  outline: 2px solid var(--loto-gold);
+  outline-offset: -2px;
+}
+.loto-result-titles,
+.loto-result-scroll > :not(.loto-result-tickets, .loto-result-table) {
+  grid-column: 1/-1;
+}
+.loto-result-titles {
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+.loto-result-titles li {
+  border: 1px solid var(--loto-line-strong);
+  background: var(--loto-panel);
+  border-radius: 99px;
+  padding: 3px 10px;
+}
+.loto-result-titles b {
+  color: var(--loto-gold);
+}
+.loto-result-actions {
+  justify-content: flex-end;
+}
+@container game-stage (width<=700px) {
+  .lobby-panel > .loto-result-scroll {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .loto-result-head strong {
+    font-size: 19px;
+  }
+  .loto-result-head > img {
+    width: 32px;
+  }
+  .loto-result-actions .btn {
+    flex: 1;
+  }
+}
+@container game-stage (width<=480px) {
+  .loto-result-tickets:has([data-columns="9"]) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.loto-dock-error,
+.loto-dock-hint {
+  text-align: center;
+  margin: 0;
+  font-size: 15px;
+}
+.loto-dock-error {
+  color: #ff6b5a;
+}
+.loto-dock-hint {
+  color: var(--loto-cream);
+}
+@container loto (aspect-ratio<=11/10) {
+  .loto-in {
+    --u: min(2.1cqw, 1.15cqh);
+    gap: calc(var(--u) * 1);
+    padding: max(18px, calc(var(--u) * 2.6)) 6px 8px;
+    background: #12151f8c;
+    flex-direction: column;
+    display: flex;
+  }
+  .loto-seats {
+    grid-template-columns: repeat(var(--loto-cols), minmax(0, 92px));
+    justify-content: center;
+    gap: calc(var(--u) * 1.8) 4px;
+    flex: none;
+    display: grid;
+    position: relative;
+    inset: auto;
+  }
+  .loto-seat,
+  .loto-seats[data-small] .loto-seat {
+    width: auto;
+    position: relative;
+    top: auto;
+    left: auto;
+    translate: none;
+  }
+  .loto-seat .table-seat,
+  .loto-seats[data-small] .table-seat {
+    text-align: center;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 1px;
+    padding: 4px 3px 9px;
+  }
+  .loto-seat .table-seat-avatar,
+  .loto-seats[data-small] .table-seat-avatar {
+    width: 38px;
+    height: 38px;
+  }
+  .loto-seat .table-seat-text {
+    justify-items: center;
+    width: 100%;
+  }
+  .loto-seat .table-seat-name,
+  .loto-seat .table-seat-sub,
+  .loto-seats[data-small] .table-seat-name,
+  .loto-seats[data-small] .table-seat-sub {
+    max-width: 100%;
+    font-size: 12px;
+    line-height: 1.2;
+  }
+  .loto-seat-stats {
+    gap: 4px;
+  }
+  .loto-chip,
+  .loto-seats[data-small] .loto-chip {
+    width: 18px;
+    height: 13px;
+    top: 31px;
+    left: calc(50% - 26px);
+  }
+  .loto-progress {
+    bottom: 3px;
+    left: 5px;
+    right: 5px;
+  }
+  .loto-seat-bag,
+  .loto-seats[data-small] .loto-seat-bag {
+    width: 26px;
+    top: -12px;
+    bottom: auto;
+    left: 2px;
+    translate: none;
+  }
+  .loto-seat:has(.loto-slip) .loto-seat-bag {
+    width: 26px;
+    top: -12px;
+    bottom: auto;
+    left: 2px;
+    translate: none;
+  }
+  .loto-seat-flag {
+    top: -14px;
+    right: -5px;
+  }
+  .loto-seat-number {
+    top: -14px;
+    right: 24px;
+  }
+  .loto-seat-flash {
+    padding: 1px 5px;
+    font-size: 10px;
+  }
+  .loto-seat-icon {
+    height: 16px;
+    padding: 1px 2px;
+    font-size: 10px;
+  }
+  .loto-seats:is([data-cols="5"], [data-cols="6"]) .loto-seat:has(.loto-slip) .loto-seat-bag {
+    top: 14px;
+    left: -5px;
+  }
+  .loto-mat {
+    border: calc(var(--u) * 0.8) solid #921c24;
+    background: #c4a86a var(--loto-bg) 50% 33% / auto 240% no-repeat;
+    min-height: 118px;
+    image-rendering: pixelated;
+    border-radius: 4px;
+    flex: 1 1 0;
+    position: relative;
+    inset: auto;
+  }
+  .loto-in[data-grab] .loto-mat {
+    flex: 3 1 0;
+  }
+  .loto-grab-grid,
+  .loto-grab-grid[data-many] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    width: auto;
+    inset: 3% 3% 12%;
+  }
+  .loto-previous {
+    top: 4px;
+    left: 25px;
+    translate: -50%;
+  }
+  .loto-previous small {
+    white-space: normal;
+    text-align: center;
+    line-height: 1;
+  }
+  .loto-tray {
+    left: 24%;
+  }
+  .loto-tray[data-tray="1"] {
+    left: 76%;
+  }
+  .loto-tray[data-of="3"] {
+    left: 30%;
+  }
+  .loto-tray[data-of="3"][data-tray="1"] {
+    left: 54%;
+  }
+  .loto-tray[data-of="3"][data-tray="2"] {
+    left: 78%;
+  }
+  .loto-bag,
+  .loto-bag-place {
+    top: 38%;
+  }
+  .loto-tray {
+    width: calc(var(--u) * 7);
+    top: 40%;
+  }
+  .loto-timer {
+    width: calc(100% - 160px);
+    max-width: none;
+    top: 92%;
+    left: 8px;
+    translate: 0 -50%;
+  }
+  .loto-bottom-area {
+    flex: none;
+    grid-template-columns: 104px minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: "slot hand hand" "mine mine mine" "done done done";
+    gap: 8px;
+    padding: 0 2px;
+    position: relative;
+    inset: auto;
+  }
+  .loto-left,
+  .loto-side {
+    display: contents;
+  }
+  .loto-flag-slot {
+    grid-area: slot;
+    width: auto;
+    height: 72.8219px;
+    padding-bottom: 2px;
+  }
+  .loto-flag-slot .loto-pot {
+    bottom: 20px;
+  }
+  .loto-hand {
+    --card: 44px;
+    --fan: 1;
+    grid-area: hand;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 4px;
+    width: auto;
+    min-width: 0;
+  }
+  .loto-hand[data-fan] .loto-charm img {
+    rotate: calc(var(--turn) * 3deg);
+    transform-origin: 50% 100%;
+  }
+  .loto-hand[data-spread] {
+    z-index: 4;
+    background: var(--loto-night);
+    outline: 2px solid var(--loto-gold);
+    border-radius: 8px;
+    grid-area: auto;
+    justify-content: center;
+    gap: 3px;
+    height: 78.8219px;
+    position: absolute;
+    inset: -3px 0 auto;
+  }
+  :is(
+    .loto-hand[data-spread] .loto-charm,
+    .loto-hand[data-spread] .loto-charm:has(+ .loto-defence)
+  ) {
+    flex: 0 0 var(--card);
+    width: var(--card);
+  }
+  .loto-hand[data-spread] .loto-defence {
+    display: none;
+  }
+  .loto-hand-close {
+    min-width: 0;
+    color: var(--loto-cream);
+    cursor: pointer;
+    background: 0 0;
+    border: 0;
+    flex: 0 40px;
+    align-self: stretch;
+    padding: 0;
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .loto-hand {
+    position: static;
+  }
+  .loto-declare {
+    grid-template-rows: 1fr 1fr 12px;
+    grid-template-columns: repeat(9, minmax(0, 1fr));
+    gap: 2px 3px;
+    height: 83.8219px;
+    min-height: 0;
+    padding: 2px 3px 1px;
+    display: grid;
+    inset: -4px 0 auto;
+  }
+  .loto-declare-head,
+  .loto-declare-numbers {
+    display: contents;
+  }
+  .loto-declare-head b {
+    text-align: center;
+    white-space: normal;
+    grid-column: span 2;
+    align-self: center;
+    font-size: 12px;
+    line-height: 1.1;
+  }
+  .loto-declare-head button {
+    margin: 0;
+    padding: 0;
+    font-size: 11px;
+  }
+  .loto-declare p,
+  .loto-declare small {
+    text-align: center;
+    white-space: nowrap;
+    grid-column: 1/-1;
+    font-size: 11px;
+  }
+  .loto-call-place {
+    top: calc(100% + var(--u) * 1.8 - 4px);
+    width: auto;
+    bottom: auto;
+    left: -8px;
+    right: -8px;
+  }
+  .loto-call-place[data-side="right"] {
+    left: -8px;
+  }
+  .loto-call-panel {
+    grid-template: 1fr auto/minmax(0, 0.8fr) minmax(0, 1.5fr);
+    align-items: center;
+    height: 83.8219px;
+    padding: 4px 6px;
+  }
+  .loto-hand > .loto-call-panel {
+    min-height: 0;
+    inset: -4px 0 auto;
+  }
+  .loto-call-panel p {
+    grid-area: 1/2/-1;
+  }
+  .loto-call-close {
+    grid-area: 2/1;
+    justify-self: center;
+  }
+  .loto-theme .btn.loto-call-btn {
+    white-space: normal;
+    min-height: 44px;
+    max-height: 100%;
+    font-size: 13px;
+    line-height: 1.15;
+  }
+  .loto-mine,
+  .loto-in[data-set="90"] .loto-mine {
+    grid-area: mine;
+    justify-self: center;
+    width: 100%;
+    max-width: 520px;
+  }
+  .loto-mine-bag {
+    width: 32px;
+    top: -20px;
+    right: -2px;
+  }
+  .loto-theme .btn.loto-done {
+    grid-area: done;
+    min-width: 0;
+  }
+  .loto-beads {
+    background: var(--loto-veil);
+    border-radius: 99px;
+    padding: 1px 8px;
+    position: absolute;
+    bottom: calc(100% + 4px);
+    right: 4px;
+  }
+  :is(
+    .loto-in[data-watching] .loto-bottom-area,
+    .loto-in[data-grab] .loto-bottom-area:not(:has(.loto-ticket))
+  ) {
+    min-height: 8px;
+  }
+  .loto-info {
+    gap: 8px;
+    width: calc(100% - 8px);
+    max-height: calc(100% - 34px);
+    padding: 4px 8px;
+    bottom: 32px;
+  }
+  .loto-info > img {
+    width: 48px;
+  }
+  .loto-notices {
+    top: 24%;
+  }
+  .loto-top {
+    display: contents;
+  }
+  .loto-effects,
+  .loto-recent {
+    z-index: 5;
+    position: absolute;
+    top: 3px;
+  }
+  .loto-effects {
+    width: max-content;
+    max-width: calc(100% - 108px);
+    left: 50%;
+    translate: -50%;
+  }
+  .loto-recent {
+    flex-direction: column;
+    gap: 2px;
+    right: 1px;
+  }
+  .loto-recent button {
+    justify-content: center;
+    width: 100%;
+    padding: 0 1px;
+  }
+  .loto-recent-face {
+    width: 14px;
+    height: 14px;
+  }
+  .loto-kinh-banner {
+    top: 34%;
+  }
+  .loto-win-tickets {
+    --across: 2;
+    grid-template-columns: repeat(min(var(--n), var(--across)), minmax(0, 380px));
+  }
+  .loto-win-tickets:has([data-columns="9"]) {
+    --across: 1;
+  }
+  .loto-win-tickets[data-many] {
+    --across: 2;
+  }
+  .loto-seat-regret {
+    padding: 2px;
+    font-size: 11px;
+  }
+}
+@container game-stage (width<=800px) {
+  .loto-dock-status {
+    display: none;
+  }
+  .loto-bottom .game-dock-bar,
+  .loto-bottom .game-dock-bar-row,
+  .loto-dock-play,
+  .loto-calls {
+    width: 100%;
+  }
+  .loto-calls {
+    justify-content: center;
+    gap: 8px;
+  }
+  .loto-theme .btn.loto-cho,
+  .loto-theme .btn.loto-kinh {
+    flex: 0 auto;
+    min-width: 0;
+    padding-inline: 12px;
+    font-size: 15px;
+  }
+  .loto-theme .btn.loto-kinh {
+    min-width: 84px;
+  }
+}
+@container game-stage (width<=419px) {
+  .loto-kinh-long {
+    display: none;
+  }
+  .loto-kinh-short {
+    display: inline;
+  }
+}
+@container game-stage (width<=359px) {
+  .loto-cho-long {
+    display: none;
+  }
+  .loto-cho-short {
+    display: inline;
+  }
+}
+@container loto (aspect-ratio<=11/10) and (height<=600px) {
+  .loto-in:has(.loto-seats[data-small]) {
+    padding-bottom: 2px;
+  }
+  .loto-seats[data-small] .table-seat {
+    padding: 1px 3px 6px;
+  }
+  .loto-seats[data-small] .table-seat-avatar {
+    width: 30px;
+    height: 30px;
+  }
+  .loto-seats[data-small] .loto-chip {
+    top: 22px;
+    left: calc(50% - 22px);
+  }
+  .loto-in:has(.loto-seats[data-small]) .loto-mat {
+    min-height: 110px;
+  }
+  .loto-theme .loto-in:has(.loto-seats[data-small]) .btn.loto-done {
+    height: 36px;
+  }
+}
+@container loto (aspect-ratio>=11/10) and (width>=1100px) and (height>=480px) {
+  .loto-flag-slot .loto-pot {
+    width: 64px;
+  }
+}
+@container loto (aspect-ratio>=11/10) and (width>=1100px) {
+  .loto-beads img {
+    width: 32px;
+  }
+}
+@container loto (aspect-ratio<=11/10) and (width<=345px) {
+  .loto-bottom-area {
+    grid-template-columns: 66px minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .loto-seats[data-cols="6"] .loto-seat-flash {
+    padding: 0 2px;
+    font-size: 9px;
+  }
+  .loto-call-panel p {
+    font-size: 10px;
+  }
+}
+@container loto (aspect-ratio<=11/10) and (width>=345px) {
+  .loto-hand[data-spread] {
+    --card: 48px;
+  }
+  .loto-flag-slot:has(.loto-pot) {
+    text-align: center;
+    place-items: end;
+    padding: 0 4px 4px 0;
+  }
+  .loto-flag-number {
+    top: 0;
+    right: 2px;
+  }
+  .loto-flag-slot:has(.loto-pot) > span:not(.loto-pot) {
+    width: 37px;
+    line-height: 1.1;
+  }
+  .loto-flag-slot .loto-pot {
+    width: 64px;
+    bottom: 2px;
+    left: 2px;
+    translate: none;
+  }
+}
+@container loto (aspect-ratio<=11/10) and (height<=690px) {
+  .loto-info > img,
+  .loto-info > .loto-pot {
+    display: none;
+  }
+  .loto-info {
+    grid-template-columns: minmax(0, 1fr) auto;
+    max-height: calc(100% - 4px);
+    font-size: 12px;
+    line-height: 1.2;
+    bottom: 2px;
+  }
+}
+@keyframes loto-pop {
+  0% {
+    scale: 0;
+  }
+  65% {
+    scale: 1.15;
+  }
+}
+@keyframes loto-win-fly {
+  0% {
+    translate: var(--from-x, 0) var(--from-y, 0);
+    scale: 0.3;
+  }
+}
+@keyframes loto-win-turn {
+  to {
+    transform: scaleX(0);
+  }
+}
+@keyframes loto-win-face {
+  0% {
+    transform: scaleX(0);
+  }
+}
+@keyframes loto-win-number {
+  0% {
+    opacity: 0;
+    translate: 0 60%;
+  }
+  20%,
+  80% {
+    opacity: 1;
+    translate: 0;
+  }
+}
+@keyframes loto-shrink {
+  to {
+    scale: 0;
+  }
+}
+@keyframes loto-pulse {
+  40% {
+    scale: 1.6;
+  }
+}
+@keyframes loto-throb {
+  50% {
+    scale: 1.1;
+  }
+}
+@keyframes loto-breathe {
+  50% {
+    scale: 1.06;
+  }
+}
+@keyframes loto-token-hop {
+  0%,
+  16%,
+  to {
+    translate: 0;
+  }
+  7% {
+    translate: 0 -16%;
+  }
+}
+@keyframes loto-jitter {
+  25% {
+    rotate: -9deg;
+  }
+  75% {
+    rotate: 9deg;
+  }
+}
+@keyframes loto-lift {
+  50% {
+    translate: 0 -2px;
+  }
+}
+@keyframes loto-count {
+  0% {
+    opacity: 0;
+    scale: 1.8;
+  }
+  25% {
+    opacity: 1;
+    scale: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.25;
+    scale: 0.9;
+  }
+}
+@keyframes loto-hint-in {
+  0% {
+    opacity: 0;
+    translate: -50% 6px;
+  }
+}
+@keyframes loto-shake {
+  0%,
+  to {
+    transform: translate(0);
+  }
+  25% {
+    transform: translate(-4px);
+  }
+  75% {
+    transform: translate(4px);
+  }
+}
+@keyframes loto-late-a {
+  0%,
+  to {
+    rotate: 0deg;
+  }
+  20%,
+  60% {
+    rotate: -5deg;
+  }
+  40%,
+  80% {
+    rotate: 5deg;
+  }
+}
+@keyframes loto-late-b {
+  0%,
+  to {
+    rotate: 0deg;
+  }
+  20%,
+  60% {
+    rotate: -5deg;
+  }
+  40%,
+  80% {
+    rotate: 5deg;
+  }
+}
+@keyframes loto-rock {
+  25% {
+    rotate: 6deg;
+  }
+  75% {
+    rotate: -6deg;
+  }
+}
+@keyframes loto-rise {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-120%);
+  }
+}
+@keyframes loto-shake-a {
+  0% {
+    visibility: visible;
+  }
+  50% {
+    visibility: hidden;
+  }
+}
+@keyframes loto-shake-b {
+  0% {
+    visibility: hidden;
+  }
+  50% {
+    visibility: visible;
+  }
+}
+@keyframes loto-glow {
+  to {
+    box-shadow: inset 0 0 0 3px var(--loto-gold);
+  }
+}
+@keyframes loto-appear {
+  0% {
+    opacity: 0;
+  }
+}
+@keyframes loto-wobble {
+  20%,
+  60% {
+    rotate: -9deg;
+  }
+  40%,
+  80% {
+    rotate: 9deg;
+  }
+}
+@keyframes loto-pot-open {
+  60% {
+    scale: var(--peak, 1.2);
+  }
+  to {
+    scale: var(--open, 1);
+  }
+}
+@keyframes loto-fade {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes loto-boil {
+  0% {
+    visibility: hidden;
+  }
+  50% {
+    visibility: visible;
+  }
+}
+@keyframes loto-flag-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-160%);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(8%);
+  }
+}
+@keyframes loto-flash {
+  0% {
+    opacity: 0;
+  }
+  10%,
+  80% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes loto-call {
+  0% {
+    top: 43%;
+    left: 50%;
+    scale: 0.5;
+  }
+  14%,
+  80% {
+    top: 46%;
+    left: 50%;
+    scale: 2.6;
+  }
+  96%,
+  to {
+    scale: 1;
+  }
+}
+@keyframes loto-jump {
+  0% {
+    transform: translate(var(--from-x, 0%), -60%) rotate(0deg) scale(0.4);
+  }
+  50% {
+    transform: translate(calc(var(--from-x, 0%) / 2), -190%) rotate(180deg) scale(0.8);
+  }
+  to {
+    transform: translate(0) rotate(360deg) scale(1);
+  }
+}
+@keyframes loto-come-go {
+  0% {
+    opacity: 1;
+    scale: 0;
+  }
+  25% {
+    scale: 1.2;
+  }
+  35%,
+  80% {
+    opacity: 1;
+    scale: 1;
+  }
+  to {
+    opacity: 0;
+    scale: 1;
+  }
+}
+@keyframes loto-ticket-in {
+  0%,
+  75% {
+    transform: scaleX(0);
+  }
+}
+@keyframes loto-seed-in {
+  0% {
+    opacity: 0;
+    translate: 0 -160%;
+  }
+  60% {
+    opacity: 1;
+    translate: 0;
+  }
+  80% {
+    translate: 0 -30%;
+  }
+}
+@keyframes loto-hop {
+  50% {
+    translate: 0 -30%;
+    scale: 1.6;
+  }
+}
+@keyframes loto-careless {
+  50% {
+    background: var(--loto-red);
+  }
+}
+@keyframes loto-stamp {
+  0% {
+    opacity: 0;
+    scale: 3;
+  }
+  70% {
+    opacity: 1;
+    scale: 0.9;
+  }
+}
